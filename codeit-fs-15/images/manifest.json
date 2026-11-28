@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1746,
+ "count": 1748,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -12227,6 +12227,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/9d415e117a64-8-01-memo-bug-integration-vs-e2e.png",
    "bytes": 511875,
    "sha1": "9d415e117a64d00633787ee81c3cb28c3ec9c250"
+  },
+  {
+   "source_path": "courses/41.Express에서 Jest로 테스트하기/검증/2026-11-29/삽화/2-03 stub과 mock이 값을 주고받는 방향.png",
+   "image_path": "codeit-fs-15/images/41/fe83fc462607-2-03-stub-mock-direction.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/fe83fc462607-2-03-stub-mock-direction.png",
+   "bytes": 430892,
+   "sha1": "fe83fc46260721a1fc50a3526d045086e04354eb"
+  },
+  {
+   "source_path": "courses/41.Express에서 Jest로 테스트하기/검증/2026-11-29/삽화/5-03 400과 409로 끝나는 두 실패 경로.png",
+   "image_path": "codeit-fs-15/images/41/60d949bf015d-5-03-400-409-failure-paths.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/60d949bf015d-5-03-400-409-failure-paths.png",
+   "bytes": 499349,
+   "sha1": "60d949bf015d54c5c06777170eeaa70355e93a20"
   }
  ]
 }
