@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1731,
+ "count": 1742,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -12122,6 +12122,83 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/380dbdcc4d69-2-05c-ssh-connection.png",
    "bytes": 93798,
    "sha1": "380dbdcc4d6979bbc5843294500089e83744fdc5"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01c IP 주소로 데이터를 보내는 방식.png",
+   "image_path": "codeit-fs-15/images/40/1d6a6485883f-2-01c-sending-data-by-ip.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1d6a6485883f-2-01c-sending-data-by-ip.png",
+   "bytes": 158403,
+   "sha1": "1d6a6485883f0198770a3f381cd96f13bd0bf056"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01d 옥텟 하나가 나타내는 값.png",
+   "image_path": "codeit-fs-15/images/40/509cd2c78801-2-01d-octet-values.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/509cd2c78801-2-01d-octet-values.png",
+   "bytes": 219417,
+   "sha1": "509cd2c78801533dde2d8bb66f8c07e92218b939"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01e 네트워크 영역과 호스트 영역.png",
+   "image_path": "codeit-fs-15/images/40/118698900c3a-2-01e-network-and-host-portions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/118698900c3a-2-01e-network-and-host-portions.png",
+   "bytes": 187510,
+   "sha1": "118698900c3a4694de2d65658a6bd6e85a120e01"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01f 네트워크 주소와 브로드캐스트 주소.png",
+   "image_path": "codeit-fs-15/images/40/e0edfaf6e6df-2-01f-network-and-broadcast-address.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e0edfaf6e6df-2-01f-network-and-broadcast-address.png",
+   "bytes": 209352,
+   "sha1": "e0edfaf6e6df2e91f8fdf6171582738a5919de0f"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01g 퍼블릭 IP 주소와 프라이빗 IP 주소.png",
+   "image_path": "codeit-fs-15/images/40/36f3335bc345-2-01g-public-and-private-ip.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/36f3335bc345-2-01g-public-and-private-ip.png",
+   "bytes": 169900,
+   "sha1": "36f3335bc3456208feb457e12a2dbf98ac9277c0"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02a 프리픽스 길이와 서브넷 마스크.png",
+   "image_path": "codeit-fs-15/images/40/724655d56a48-2-02a-prefix-length-and-subnet-mask.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/724655d56a48-2-02a-prefix-length-and-subnet-mask.png",
+   "bytes": 174526,
+   "sha1": "724655d56a488cad8bc52d2ae460e62c3d568fd3"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02b 프리픽스 25로 나눈 두 서브넷.png",
+   "image_path": "codeit-fs-15/images/40/e4bf8c4784c8-2-02b-two-subnets-with-prefix-25.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e4bf8c4784c8-2-02b-two-subnets-with-prefix-25.png",
+   "bytes": 226894,
+   "sha1": "e4bf8c4784c8152244ac01c72a2c931bf9f84de6"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02c 서브넷으로 나눈 회사 네트워크.png",
+   "image_path": "codeit-fs-15/images/40/a57af11d25e1-2-02c-company-network-subnets.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a57af11d25e1-2-02c-company-network-subnets.png",
+   "bytes": 201319,
+   "sha1": "a57af11d25e13e7c1c7617329d0c0ae0949da564"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02d 클래스 B를 쓸 때 남는 주소.png",
+   "image_path": "codeit-fs-15/images/40/0d735753d644-2-02d-class-b-unused-addresses.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0d735753d644-2-02d-class-b-unused-addresses.png",
+   "bytes": 141564,
+   "sha1": "0d735753d644fd3e444b00146c83488810068db8"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02e 2비트로 나눈 네 서브넷.png",
+   "image_path": "codeit-fs-15/images/40/2ffe4692c637-2-02e-four-subnets-with-2-bits.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2ffe4692c637-2-02e-four-subnets-with-2-bits.png",
+   "bytes": 228128,
+   "sha1": "2ffe4692c63794ca2fd04c2c5ea3689deafe3294"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02f 서브넷 수와 호스트 수.png",
+   "image_path": "codeit-fs-15/images/40/b04057a1b564-2-02f-subnets-vs-hosts.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b04057a1b564-2-02f-subnets-vs-hosts.png",
+   "bytes": 174165,
+   "sha1": "b04057a1b56443d9130083b32162245915afd40f"
   }
  ]
 }
