@@ -11621,10 +11621,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04a 인터넷 게이트웨이와 기본 경로.png",
-   "image_path": "codeit-fs-15/images/40/37615334b589-2-04a-internet-gateway-default-route.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/37615334b589-2-04a-internet-gateway-default-route.png",
-   "bytes": 211384,
-   "sha1": "37615334b589dd7cde2f41d7bdfaa606bf787ac3"
+   "image_path": "codeit-fs-15/images/40/a92314ab2e7a-2-04a-internet-gateway-default-route.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a92314ab2e7a-2-04a-internet-gateway-default-route.png",
+   "bytes": 228577,
+   "sha1": "a92314ab2e7a48488e911354125381af534f10aa"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04b NAT 게이트웨이로 나가는 요청.png",
@@ -11635,10 +11635,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04c 서브넷과 라우팅 테이블 연결.png",
-   "image_path": "codeit-fs-15/images/40/10890493bc63-2-04c-subnet-route-table-association.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/10890493bc63-2-04c-subnet-route-table-association.png",
-   "bytes": 182934,
-   "sha1": "10890493bc63b4c0579889b075c13ae8dd20424e"
+   "image_path": "codeit-fs-15/images/40/1aef14b7fd24-2-04c-subnet-route-table-association.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1aef14b7fd24-2-04c-subnet-route-table-association.png",
+   "bytes": 314436,
+   "sha1": "1aef14b7fd24515b34ba9f91f39430eef2ee269d"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04d 인터넷 게이트웨이가 없는 VPC.png",
@@ -11649,17 +11649,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04e NAT 게이트웨이 배치와 기본 경로.png",
-   "image_path": "codeit-fs-15/images/40/adda2d1b5665-2-04e-nat-gateway-placement-default-route.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/adda2d1b5665-2-04e-nat-gateway-placement-default-route.png",
-   "bytes": 241255,
-   "sha1": "adda2d1b5665407e764e94a90ee2ff23f48f8b3b"
+   "image_path": "codeit-fs-15/images/40/68a504390c5b-2-04e-nat-gateway-placement-default-route.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/68a504390c5b-2-04e-nat-gateway-placement-default-route.png",
+   "bytes": 279883,
+   "sha1": "68a504390c5b25deb35196dd8b3112b061836b4f"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04f 라우팅 테이블이 고르는 경로.png",
-   "image_path": "codeit-fs-15/images/40/29a348169a4e-2-04f-route-table-route-selection.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/29a348169a4e-2-04f-route-table-route-selection.png",
-   "bytes": 180570,
-   "sha1": "29a348169a4e01ae66aec165d88d0716f1eefb75"
+   "image_path": "codeit-fs-15/images/40/69f9516f0a0a-2-04f-route-table-route-selection.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/69f9516f0a0a-2-04f-route-table-route-selection.png",
+   "bytes": 260082,
+   "sha1": "69f9516f0a0adfd5c43e21ce6fbc61a461ac8f0c"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-05a 보안 그룹이 허용한 접속.png",
