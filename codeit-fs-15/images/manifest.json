@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1725,
+ "count": 1730,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -12080,6 +12080,41 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6871f45ca81f-aws-rds-6-06-01-databases.png",
    "bytes": 87514,
    "sha1": "6871f45ca81fcdef14a613df9f6308267401a9ba"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02a 루트 사용자가 다루는 범위.png",
+   "image_path": "codeit-fs-15/images/40/983cf91ed701-1-02a-root-user-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/983cf91ed701-1-02a-root-user-scope.png",
+   "bytes": 159953,
+   "sha1": "983cf91ed70131588348005b09b7485a4ff4eac5"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02b 암호만 확인하는 로그인.png",
+   "image_path": "codeit-fs-15/images/40/0b3a7f48711a-1-02b-password-only-login.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0b3a7f48711a-1-02b-password-only-login.png",
+   "bytes": 146081,
+   "sha1": "0b3a7f48711a0e98f4499e1ec3712669015a66a8"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02c MFA를 등록한 로그인.png",
+   "image_path": "codeit-fs-15/images/40/92f512831ce8-1-02c-login-with-mfa.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/92f512831ce8-1-02c-login-with-mfa.png",
+   "bytes": 175199,
+   "sha1": "92f512831ce8f6770db6ada27f2601ea3eaddf43"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02d 무료 플랜의 끝과 유료 플랜의 종량 요금.png",
+   "image_path": "codeit-fs-15/images/40/8070e21b6a4d-1-02d-free-plan-end-and-paid-plan-charges.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8070e21b6a4d-1-02d-free-plan-end-and-paid-plan-charges.png",
+   "bytes": 173581,
+   "sha1": "8070e21b6a4da6f107d06bb6c031c488f50d27fc"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02e 예산 알림이 하는 일.png",
+   "image_path": "codeit-fs-15/images/40/b226e5ef69d8-1-02e-what-budget-alerts-do.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b226e5ef69d8-1-02e-what-budget-alerts-do.png",
+   "bytes": 150037,
+   "sha1": "b226e5ef69d82400236d9acf29dfb466e8c1aa66"
   }
  ]
 }
