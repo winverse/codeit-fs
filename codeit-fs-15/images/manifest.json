@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1743,
+ "count": 1741,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -11751,20 +11751,6 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d45634db159b-7-03-choosing-s3-storage-class.png",
    "bytes": 372901,
    "sha1": "d45634db159bb285c1430f2780a6dc0727e23c3b"
-  },
-  {
-   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02a IPv4 주소 구조.png",
-   "image_path": "codeit-fs-15/images/40/ac9788f78d13-2-02a-ipv4-address-structure.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ac9788f78d13-2-02a-ipv4-address-structure.png",
-   "bytes": 272318,
-   "sha1": "ac9788f78d13f0855c0ac2ee19818c3eb828da4c"
-  },
-  {
-   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02b 프리픽스 24와 25 비교.png",
-   "image_path": "codeit-fs-15/images/40/4e7c26e6982f-2-02b-prefix-24-vs-25.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4e7c26e6982f-2-02b-prefix-24-vs-25.png",
-   "bytes": 319615,
-   "sha1": "4e7c26e6982f04f1067c8e0fe2d42fcc7d6fe38a"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-10 AWS 자격증 단계.png",
