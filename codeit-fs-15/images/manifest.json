@@ -11600,10 +11600,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-03a VPC와 리소스 구획.png",
-   "image_path": "codeit-fs-15/images/40/17d3b3ae5ec6-2-03a-vpc-resource-zones.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/17d3b3ae5ec6-2-03a-vpc-resource-zones.png",
-   "bytes": 131948,
-   "sha1": "17d3b3ae5ec649625971276bec8da3ee936919f5"
+   "image_path": "codeit-fs-15/images/40/b7d07f011e50-2-03a-vpc-resource-zones.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b7d07f011e50-2-03a-vpc-resource-zones.png",
+   "bytes": 133421,
+   "sha1": "b7d07f011e509b0151dd45791efd8656d4364444"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-03b 퍼블릭 서브넷과 프라이빗 서브넷.png",
@@ -11691,10 +11691,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-03a 루트 사용자와 IAM 사용자.png",
-   "image_path": "codeit-fs-15/images/40/737d516c67b6-3-03a-root-and-iam-users.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/737d516c67b6-3-03a-root-and-iam-users.png",
-   "bytes": 220002,
-   "sha1": "737d516c67b6ed1a69c0d98e5f0f903e0a6927ce"
+   "image_path": "codeit-fs-15/images/40/db50583cba11-3-03a-root-and-iam-users.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/db50583cba11-3-03a-root-and-iam-users.png",
+   "bytes": 169487,
+   "sha1": "db50583cba117970c327d3321cbc570c772b0d83"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-03b 그룹에 정책을 연결하는 방식.png",
@@ -12125,10 +12125,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01e 네트워크 영역과 호스트 영역.png",
-   "image_path": "codeit-fs-15/images/40/118698900c3a-2-01e-network-and-host-portions.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/118698900c3a-2-01e-network-and-host-portions.png",
-   "bytes": 187510,
-   "sha1": "118698900c3a4694de2d65658a6bd6e85a120e01"
+   "image_path": "codeit-fs-15/images/40/557b57e69413-2-01e-network-and-host-portions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/557b57e69413-2-01e-network-and-host-portions.png",
+   "bytes": 186782,
+   "sha1": "557b57e694139a5777c5418a15bfc65aae369d24"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01f 네트워크 주소와 브로드캐스트 주소.png",
@@ -12398,10 +12398,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-06c 서비스 모델에 따라 달라지는 책임 경계.png",
-   "image_path": "codeit-fs-15/images/40/a9a59648208a-1-06c-responsibility-boundary-by-service-model.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a9a59648208a-1-06c-responsibility-boundary-by-service-model.png",
-   "bytes": 331632,
-   "sha1": "a9a59648208ac5b45d527adbe7f0df019fcc0aea"
+   "image_path": "codeit-fs-15/images/40/6ae4fb6af62c-1-06c-responsibility-boundary-by-service-model.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6ae4fb6af62c-1-06c-responsibility-boundary-by-service-model.png",
+   "bytes": 331547,
+   "sha1": "6ae4fb6af62ce8b5e891540c978474d1d61f3606"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-07e 가용성을 판단하는 기준.png",
@@ -12496,10 +12496,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-02b EC2와 함께 설계하는 네트워크·저장소·권한.png",
-   "image_path": "codeit-fs-15/images/40/aa19c799d623-5-02b-network-storage-permissions-designed-with-ec2.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/aa19c799d623-5-02b-network-storage-permissions-designed-with-ec2.png",
-   "bytes": 221518,
-   "sha1": "aa19c799d6237188552a82251ab8900728dab7e1"
+   "image_path": "codeit-fs-15/images/40/571c291f25ff-5-02b-network-storage-permissions-designed-with-ec2.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/571c291f25ff-5-02b-network-storage-permissions-designed-with-ec2.png",
+   "bytes": 216996,
+   "sha1": "571c291f25ff2035c6d412c904c7de30e8e5a779"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-03a 같은 AMI로 시작한 인스턴스.png",
