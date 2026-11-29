@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1922,
+ "count": 1926,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13459,6 +13459,34 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6fae63ddb5f1-aws-vpc-2-09-01-vpc-dns-settings.png",
    "bytes": 160060,
    "sha1": "6fae63ddb5f169c0259a2ad58443e95f9e101832"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 4장.png",
+   "image_path": "codeit-fs-15/images/40/d1a8c8b96cb5-4-01a-overall-architecture-ch4.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d1a8c8b96cb5-4-01a-overall-architecture-ch4.png",
+   "bytes": 530499,
+   "sha1": "d1a8c8b96cb5200df136ba651b20e7b09d8fdb62"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 5장.png",
+   "image_path": "codeit-fs-15/images/40/5049e3ce5638-4-01a-overall-architecture-ch5.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5049e3ce5638-4-01a-overall-architecture-ch5.png",
+   "bytes": 531525,
+   "sha1": "5049e3ce56386ef4920377e9b4e611d503dd292f"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 6장.png",
+   "image_path": "codeit-fs-15/images/40/80cc5ba27f2d-4-01a-overall-architecture-ch6.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/80cc5ba27f2d-4-01a-overall-architecture-ch6.png",
+   "bytes": 530603,
+   "sha1": "80cc5ba27f2d9dfab8726183dbdb0e706c12f726"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 7장.png",
+   "image_path": "codeit-fs-15/images/40/cde926572832-4-01a-overall-architecture-ch7.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/cde926572832-4-01a-overall-architecture-ch7.png",
+   "bytes": 525914,
+   "sha1": "cde926572832c78a0f35f8862a561654be35570b"
   }
  ]
 }
