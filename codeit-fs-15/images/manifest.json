@@ -2,9 +2,9 @@
  "repository": "winverse/codeit-fs",
  "source_repository": "winverse/codeit-fs-15",
  "generated_at": "2026-10-06T08:33:18.000Z",
- "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41",
+ "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1926,
+ "count": 1927,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13487,6 +13487,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/cde926572832-4-01a-overall-architecture-ch7.png",
    "bytes": 525914,
    "sha1": "cde926572832c78a0f35f8862a561654be35570b"
+  },
+  {
+   "source_path": "courses/42.AI를 활용하기 위해 알아야 할 것들/검증/2026-11-30/삽화/2-02 에이전트에 더하는 다섯 층과 MCP.png",
+   "image_path": "codeit-fs-15/images/42/f60f546111b3-2-02-agent-five-layers-mcp.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/42/f60f546111b3-2-02-agent-five-layers-mcp.png",
+   "bytes": 396363,
+   "sha1": "f60f546111b3b0f843a4bde23378705c32b67978"
   }
  ]
 }
