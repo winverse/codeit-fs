@@ -11320,10 +11320,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-09-review-top",
-   "image_path": "codeit-fs-15/images/40/7ff800dc02dc-aws-budget-09-review-top-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7ff800dc02dc-aws-budget-09-review-top-masked.png",
-   "bytes": 159282,
-   "sha1": "7ff800dc02dcc7d6f49f956e11869bc9d38047e3"
+   "image_path": "codeit-fs-15/images/40/717682bb9e56-aws-budget-09-review-top-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/717682bb9e56-aws-budget-09-review-top-masked.png",
+   "bytes": 144413,
+   "sha1": "717682bb9e56852020e14fcbdaf7efb722faef21"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-10-review-create",
@@ -11796,17 +11796,17 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-27/5-06-sg-inbound-ssh-source",
-   "image_path": "codeit-fs-15/images/40/7d7dc4ac95d2-5-06-sg-inbound-ssh-source.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7d7dc4ac95d2-5-06-sg-inbound-ssh-source.png",
-   "bytes": 34098,
-   "sha1": "7d7dc4ac95d2a05f6772f1057f3b2e5862ffb3ca"
+   "image_path": "codeit-fs-15/images/40/f145f9b2ecfb-5-06-sg-inbound-ssh-source.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f145f9b2ecfb-5-06-sg-inbound-ssh-source.png",
+   "bytes": 26940,
+   "sha1": "f145f9b2ecfb9e5bc535ed726c6ae6b344d3f2a8"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-27/5-06-sg-inbound-http-https",
-   "image_path": "codeit-fs-15/images/40/157d3f33b817-5-06-sg-inbound-http-https.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/157d3f33b817-5-06-sg-inbound-http-https.png",
-   "bytes": 30530,
-   "sha1": "157d3f33b8178fad5affa2722fd73ebfaae0bf2f"
+   "image_path": "codeit-fs-15/images/40/0347f6f98986-5-06-sg-inbound-http-https.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0347f6f98986-5-06-sg-inbound-http-https.png",
+   "bytes": 24843,
+   "sha1": "0347f6f98986f05886b6d9cff49da579c9d8d1d7"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-27/5-06-sg-tags-cancel",
@@ -12545,10 +12545,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-04b 인스턴스 상태에 따른 데이터.png",
-   "image_path": "codeit-fs-15/images/40/b03a1873da07-5-04b-data-by-instance-state.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b03a1873da07-5-04b-data-by-instance-state.png",
-   "bytes": 165043,
-   "sha1": "b03a1873da07f752d8b7ae93fa87fc615f4dc3c8"
+   "image_path": "codeit-fs-15/images/40/1a2f16d32b4d-5-04b-data-by-instance-state.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1a2f16d32b4d-5-04b-data-by-instance-state.png",
+   "bytes": 123378,
+   "sha1": "1a2f16d32b4d3042a652cc47b2c8dea7206eef0a"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-04c 인스턴스와 따로 다루는 EBS 볼륨.png",
@@ -13119,10 +13119,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-04b 객체를 삭제할 때와 삭제 마커.png",
-   "image_path": "codeit-fs-15/images/40/8cccec4df856-7-04b-deleting-object-and-delete-marker.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8cccec4df856-7-04b-deleting-object-and-delete-marker.png",
-   "bytes": 247669,
-   "sha1": "8cccec4df856cf080a16d16840854a72cece9d33"
+   "image_path": "codeit-fs-15/images/40/30ab67de576a-7-04b-deleting-object-and-delete-marker.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/30ab67de576a-7-04b-deleting-object-and-delete-marker.png",
+   "bytes": 247193,
+   "sha1": "30ab67de576a0c088b9858d1875d432e7cdc2a76"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/7-04-console-bucket-versioning",
