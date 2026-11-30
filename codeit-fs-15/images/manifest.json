@@ -11026,66 +11026,66 @@
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-01-signup-start",
-   "image_path": "codeit-fs-15/images/40/1be61a051578-aws-signup-01-signup-start.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1be61a051578-aws-signup-01-signup-start.png",
-   "bytes": 164279,
-   "sha1": "1be61a051578d93f49560cfee75db8fe4b4ccb54"
+   "image_path": "codeit-fs-15/images/40/47dd3dd1a348-aws-signup-01-signup-start.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/47dd3dd1a348-aws-signup-01-signup-start.png",
+   "bytes": 91509,
+   "sha1": "47dd3dd1a348f89c39c1419a1a1301c3babdeaaf"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-02-email-account-name",
-   "image_path": "codeit-fs-15/images/40/99f5954a8058-aws-signup-02-email-account-name-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/99f5954a8058-aws-signup-02-email-account-name-masked.png",
-   "bytes": 166054,
-   "sha1": "99f5954a80584806de0861d22a12087100bb807f"
+   "image_path": "codeit-fs-15/images/40/a28deb99ca81-aws-signup-02-email-account-name-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a28deb99ca81-aws-signup-02-email-account-name-masked.png",
+   "bytes": 94114,
+   "sha1": "a28deb99ca8120c3b0477fdb4bc4d7b1473459ff"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-03-email-verification",
-   "image_path": "codeit-fs-15/images/40/92450f0a43e3-aws-signup-03-email-verification.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/92450f0a43e3-aws-signup-03-email-verification.png",
-   "bytes": 145978,
-   "sha1": "92450f0a43e3a6df10b7882069502133e9274144"
+   "image_path": "codeit-fs-15/images/40/0d9c3bc56f4d-aws-signup-03-email-verification.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0d9c3bc56f4d-aws-signup-03-email-verification.png",
+   "bytes": 60062,
+   "sha1": "0d9c3bc56f4d95c9b1a8d94ee50b8c3a522527fe"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-04-root-password",
-   "image_path": "codeit-fs-15/images/40/a297135e034e-aws-signup-04-root-password.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a297135e034e-aws-signup-04-root-password.png",
-   "bytes": 142155,
-   "sha1": "a297135e034e8c145363495c4bed8b1bfffeee2e"
+   "image_path": "codeit-fs-15/images/40/0a20147a1c13-aws-signup-04-root-password.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0a20147a1c13-aws-signup-04-root-password.png",
+   "bytes": 60867,
+   "sha1": "0a20147a1c134213273ee599d6c692180f9599a3"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-05-account-plan",
-   "image_path": "codeit-fs-15/images/40/3f3278c4a757-aws-signup-05-account-plan.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3f3278c4a757-aws-signup-05-account-plan.png",
-   "bytes": 156910,
-   "sha1": "3f3278c4a75732c003cd30228a62037c1777ab94"
+   "image_path": "codeit-fs-15/images/40/513c4090ad29-aws-signup-05-account-plan.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/513c4090ad29-aws-signup-05-account-plan.png",
+   "bytes": 107433,
+   "sha1": "513c4090ad296eb03e4bc6d796a0df42d526f9e4"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-06-account-plan-details",
-   "image_path": "codeit-fs-15/images/40/1e12d9bdfda0-aws-signup-06-account-plan-details.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1e12d9bdfda0-aws-signup-06-account-plan-details.png",
-   "bytes": 122742,
-   "sha1": "1e12d9bdfda0eaff1b20a37b7cef0e17d2672559"
+   "image_path": "codeit-fs-15/images/40/eb651d26aedf-aws-signup-06-account-plan-details.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/eb651d26aedf-aws-signup-06-account-plan-details.png",
+   "bytes": 120546,
+   "sha1": "eb651d26aedff5a51d9c66fbb5547911e43b52bc"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-07-contact-information",
-   "image_path": "codeit-fs-15/images/40/a6bba2b505c2-aws-signup-07-contact-information.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a6bba2b505c2-aws-signup-07-contact-information.png",
-   "bytes": 99800,
-   "sha1": "a6bba2b505c231e12001c8ff51f12ef020fdeeee"
+   "image_path": "codeit-fs-15/images/40/6c6e6874f1b8-aws-signup-07-contact-information.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6c6e6874f1b8-aws-signup-07-contact-information.png",
+   "bytes": 81472,
+   "sha1": "6c6e6874f1b89abcaca9597d903286df342aebb4"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-08-billing-information",
-   "image_path": "codeit-fs-15/images/40/56fd5acdca7c-aws-signup-08-billing-information.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/56fd5acdca7c-aws-signup-08-billing-information.png",
-   "bytes": 105932,
-   "sha1": "56fd5acdca7ced1809cc6e5be997092a00ecf808"
+   "image_path": "codeit-fs-15/images/40/6c0da7c20ec8-aws-signup-08-billing-information.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6c0da7c20ec8-aws-signup-08-billing-information.png",
+   "bytes": 97640,
+   "sha1": "6c0da7c20ec889c9fa30e13a82978217aecf5619"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-09-payment-verification",
-   "image_path": "codeit-fs-15/images/40/9048b4e70209-aws-signup-09-payment-verification.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9048b4e70209-aws-signup-09-payment-verification.png",
-   "bytes": 143685,
-   "sha1": "9048b4e70209bded19d63d9501488c94b1d91551"
+   "image_path": "codeit-fs-15/images/40/df53b05a0e97-aws-signup-09-payment-verification.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/df53b05a0e97-aws-signup-09-payment-verification.png",
+   "bytes": 87904,
+   "sha1": "df53b05a0e9765e1ca1729764cf3336816e5e3ad"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-10-credit-ineligibility",
@@ -11096,73 +11096,73 @@
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-11-support-plan",
-   "image_path": "codeit-fs-15/images/40/451bb9141b5a-aws-signup-11-support-plan.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/451bb9141b5a-aws-signup-11-support-plan.png",
-   "bytes": 168496,
-   "sha1": "451bb9141b5a1ee5cf3d2800c8c438622733d42b"
+   "image_path": "codeit-fs-15/images/40/e410b2ee52e7-aws-signup-11-support-plan.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e410b2ee52e7-aws-signup-11-support-plan.png",
+   "bytes": 110319,
+   "sha1": "e410b2ee52e7320478e9827912f0d362a887e835"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signup-12-registration-confirmation",
-   "image_path": "codeit-fs-15/images/40/bf337e696c82-aws-signup-12-registration-confirmation.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bf337e696c82-aws-signup-12-registration-confirmation.png",
-   "bytes": 208561,
-   "sha1": "bf337e696c82e6877303719224fc08aa1efb1fdb"
+   "image_path": "codeit-fs-15/images/40/6195f2b9ef3c-aws-signup-12-registration-confirmation.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6195f2b9ef3c-aws-signup-12-registration-confirmation.png",
+   "bytes": 163600,
+   "sha1": "6195f2b9ef3cc43e79b4c443717efb021beef100"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signin-mfa-01-signin-iam-default",
-   "image_path": "codeit-fs-15/images/40/e57b12af5086-aws-signin-mfa-01-signin-iam-default.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e57b12af5086-aws-signin-mfa-01-signin-iam-default.png",
-   "bytes": 310636,
-   "sha1": "e57b12af5086a9e387a72b16fc1c3279eeb302ae"
+   "image_path": "codeit-fs-15/images/40/740d585cdb82-aws-signin-mfa-01-signin-iam-default.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/740d585cdb82-aws-signin-mfa-01-signin-iam-default.png",
+   "bytes": 220078,
+   "sha1": "740d585cdb82ab6642f9754b1dc8db82b1c42d57"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signin-mfa-02-signin-root",
-   "image_path": "codeit-fs-15/images/40/3db618fc7d57-aws-signin-mfa-02-signin-root.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3db618fc7d57-aws-signin-mfa-02-signin-root.png",
-   "bytes": 298624,
-   "sha1": "3db618fc7d574ed63e27678c621e38b74de782c0"
+   "image_path": "codeit-fs-15/images/40/d70e302d1e44-aws-signin-mfa-02-signin-root.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d70e302d1e44-aws-signin-mfa-02-signin-root.png",
+   "bytes": 197293,
+   "sha1": "d70e302d1e44dc3a19cf4194d0cebfb9edc74fb0"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signin-mfa-03-signin-root-password",
-   "image_path": "codeit-fs-15/images/40/75e739e77d22-aws-signin-mfa-03-signin-root-password.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/75e739e77d22-aws-signin-mfa-03-signin-root-password.png",
-   "bytes": 274221,
-   "sha1": "75e739e77d220e0949215160f33837bca258bccf"
+   "image_path": "codeit-fs-15/images/40/204c27766ae5-aws-signin-mfa-03-signin-root-password.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/204c27766ae5-aws-signin-mfa-03-signin-root-password.png",
+   "bytes": 176539,
+   "sha1": "204c27766ae5026ab71e1695540778a3f4327d02"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signin-mfa-04-signin-root-email-verification",
-   "image_path": "codeit-fs-15/images/40/b71afe36d360-aws-signin-mfa-04-signin-root-email-verification.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b71afe36d360-aws-signin-mfa-04-signin-root-email-verification.png",
-   "bytes": 286661,
-   "sha1": "b71afe36d36070b718580b5142653a8aeb13c0fe"
+   "image_path": "codeit-fs-15/images/40/8876d357b719-aws-signin-mfa-04-signin-root-email-verification.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8876d357b719-aws-signin-mfa-04-signin-root-email-verification.png",
+   "bytes": 201398,
+   "sha1": "8876d357b71904a7d41d1989a5529c0fc28cfd3d"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signin-mfa-05-mfa-registration-options",
-   "image_path": "codeit-fs-15/images/40/bdb13a9c73ac-aws-signin-mfa-05-mfa-registration-options.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bdb13a9c73ac-aws-signin-mfa-05-mfa-registration-options.png",
-   "bytes": 108989,
-   "sha1": "bdb13a9c73acb292c022cb5267d6f60d0b029a6a"
+   "image_path": "codeit-fs-15/images/40/5af3c5c70164-aws-signin-mfa-05-mfa-registration-options.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5af3c5c70164-aws-signin-mfa-05-mfa-registration-options.png",
+   "bytes": 87817,
+   "sha1": "5af3c5c70164a6f9e5ac35ef2d1d621ee0751635"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signin-mfa-06-mfa-authenticator-selected",
-   "image_path": "codeit-fs-15/images/40/a062ad327889-aws-signin-mfa-06-mfa-authenticator-selected.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a062ad327889-aws-signin-mfa-06-mfa-authenticator-selected.png",
-   "bytes": 109897,
-   "sha1": "a062ad32788923dac3a826fcab6ae8569d4d6290"
+   "image_path": "codeit-fs-15/images/40/dc92a5a266dc-aws-signin-mfa-06-mfa-authenticator-selected.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/dc92a5a266dc-aws-signin-mfa-06-mfa-authenticator-selected.png",
+   "bytes": 115107,
+   "sha1": "dc92a5a266dc0e83be713885868f718274d3de3c"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-signin-mfa-07-mfa-authenticator-setup",
-   "image_path": "codeit-fs-15/images/40/e809d4e05bc8-aws-signin-mfa-07-mfa-authenticator-setup.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e809d4e05bc8-aws-signin-mfa-07-mfa-authenticator-setup.png",
-   "bytes": 94060,
-   "sha1": "e809d4e05bc83abc89185dd2320374e612861dbb"
+   "image_path": "codeit-fs-15/images/40/be1d54a522eb-aws-signin-mfa-07-mfa-authenticator-setup.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/be1d54a522eb-aws-signin-mfa-07-mfa-authenticator-setup.png",
+   "bytes": 89892,
+   "sha1": "be1d54a522eb17e6c56fa336f1175f0b375eeb6d"
   },
   {
    "source_path": "capture://www.pulumi.com@2026-11-26/pulumi-signup-01-pulumi-home",
-   "image_path": "codeit-fs-15/images/40/2bff21a68768-pulumi-signup-01-pulumi-home.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2bff21a68768-pulumi-signup-01-pulumi-home.png",
-   "bytes": 103606,
-   "sha1": "2bff21a6876837391e343d3a682e4e0742813cf4"
+   "image_path": "codeit-fs-15/images/40/f6cea2d24a51-pulumi-signup-01-pulumi-home.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f6cea2d24a51-pulumi-signup-01-pulumi-home.png",
+   "bytes": 68200,
+   "sha1": "f6cea2d24a51fe15093cbe9c24729d2d8b1bf9eb"
   },
   {
    "source_path": "capture://app.pulumi.com@2026-11-26/pulumi-signup-02-signup",
@@ -11173,17 +11173,17 @@
   },
   {
    "source_path": "capture://accounts.google.com@2026-11-26/pulumi-signup-03-google-account-chooser",
-   "image_path": "codeit-fs-15/images/40/92578bd0ac0b-pulumi-signup-03-google-account-chooser.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/92578bd0ac0b-pulumi-signup-03-google-account-chooser.png",
-   "bytes": 36548,
-   "sha1": "92578bd0ac0b9b08cca25bc68fd8598891937802"
+   "image_path": "codeit-fs-15/images/40/d3ad439b157e-pulumi-signup-03-google-account-chooser.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d3ad439b157e-pulumi-signup-03-google-account-chooser.png",
+   "bytes": 27849,
+   "sha1": "d3ad439b157e98f123f89e522fd3c8c2dd9b9419"
   },
   {
    "source_path": "capture://accounts.google.com@2026-11-26/pulumi-signup-04-google-consent",
-   "image_path": "codeit-fs-15/images/40/23202a577c2c-pulumi-signup-04-google-consent.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/23202a577c2c-pulumi-signup-04-google-consent.png",
-   "bytes": 54228,
-   "sha1": "23202a577c2c74cd08860d0c5af5ae43a1ce4f5b"
+   "image_path": "codeit-fs-15/images/40/ab1e2a8b627f-pulumi-signup-04-google-consent.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ab1e2a8b627f-pulumi-signup-04-google-consent.png",
+   "bytes": 61490,
+   "sha1": "ab1e2a8b627f178c650d420d04874009fe9e5ad8"
   },
   {
    "source_path": "capture://app.pulumi.com@2026-11-26/pulumi-signup-05-welcome-usage",
@@ -11194,178 +11194,178 @@
   },
   {
    "source_path": "capture://app.pulumi.com@2026-11-26/pulumi-signup-06-dashboard",
-   "image_path": "codeit-fs-15/images/40/4a4a0184cfde-pulumi-signup-06-dashboard.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4a4a0184cfde-pulumi-signup-06-dashboard.png",
-   "bytes": 109156,
-   "sha1": "4a4a0184cfde69d450c9feaece74b313ac0d2e51"
+   "image_path": "codeit-fs-15/images/40/c4f5e9680714-pulumi-signup-06-dashboard.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c4f5e9680714-pulumi-signup-06-dashboard.png",
+   "bytes": 108920,
+   "sha1": "c4f5e9680714afd99a1cab57b862ce0dc897e147"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-01-budgets-overview",
-   "image_path": "codeit-fs-15/images/40/2c5d87c67bb0-aws-budget-01-budgets-overview-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2c5d87c67bb0-aws-budget-01-budgets-overview-masked.png",
-   "bytes": 85929,
-   "sha1": "2c5d87c67bb03a28e6f1a819343050c9c17f3a87"
+   "image_path": "codeit-fs-15/images/40/4c4bd8818eb3-aws-budget-01-budgets-overview-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4c4bd8818eb3-aws-budget-01-budgets-overview-masked.png",
+   "bytes": 45351,
+   "sha1": "4c4bd8818eb3d045511805df783282a02340ee50"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-02-budget-type",
-   "image_path": "codeit-fs-15/images/40/c979147a5b62-aws-budget-02-budget-type-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c979147a5b62-aws-budget-02-budget-type-masked.png",
-   "bytes": 183537,
-   "sha1": "c979147a5b62c228ead1340f471b750d42893bbc"
+   "image_path": "codeit-fs-15/images/40/ac5c93ad175a-aws-budget-02-budget-type-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ac5c93ad175a-aws-budget-02-budget-type-masked.png",
+   "bytes": 220164,
+   "sha1": "ac5c93ad175a284380ebdc91b268aa168c583b42"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-03-budget-name-amount",
-   "image_path": "codeit-fs-15/images/40/c98a8994eb3b-aws-budget-03-budget-name-amount-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c98a8994eb3b-aws-budget-03-budget-name-amount-masked.png",
-   "bytes": 148445,
-   "sha1": "c98a8994eb3b68b4441011b8821c6048ab317e8f"
+   "image_path": "codeit-fs-15/images/40/0c3721516556-aws-budget-03-budget-name-amount-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0c3721516556-aws-budget-03-budget-name-amount-masked.png",
+   "bytes": 101071,
+   "sha1": "0c37215165562311995577e1871ee55a14eb2b90"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-04-budget-scope-next",
-   "image_path": "codeit-fs-15/images/40/ab50841caca2-aws-budget-04-budget-scope-next-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ab50841caca2-aws-budget-04-budget-scope-next-masked.png",
-   "bytes": 151335,
-   "sha1": "ab50841caca27dadf287aadeb5ad706599a87dc6"
+   "image_path": "codeit-fs-15/images/40/110b3a736b38-aws-budget-04-budget-scope-next-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/110b3a736b38-aws-budget-04-budget-scope-next-masked.png",
+   "bytes": 178278,
+   "sha1": "110b3a736b3827fa4395f66d24ba32dd4e0501a9"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-05-alerts-empty",
-   "image_path": "codeit-fs-15/images/40/2d0e65d9a93a-aws-budget-05-alerts-empty-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2d0e65d9a93a-aws-budget-05-alerts-empty-masked.png",
-   "bytes": 122340,
-   "sha1": "2d0e65d9a93a6f0eec1ab77a697db9ba39be3baf"
+   "image_path": "codeit-fs-15/images/40/c8510a87c643-aws-budget-05-alerts-empty-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c8510a87c643-aws-budget-05-alerts-empty-masked.png",
+   "bytes": 114459,
+   "sha1": "c8510a87c6434f0d23f0df5ba1cf82bbda6033eb"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-06-alerts-1-2",
-   "image_path": "codeit-fs-15/images/40/55f0891d4559-aws-budget-06-alerts-1-2-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/55f0891d4559-aws-budget-06-alerts-1-2-masked.png",
-   "bytes": 130279,
-   "sha1": "55f0891d4559faa05d9a6c191db2417910fe654c"
+   "image_path": "codeit-fs-15/images/40/ed1c7f5c5a45-aws-budget-06-alerts-1-2-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ed1c7f5c5a45-aws-budget-06-alerts-1-2-masked.png",
+   "bytes": 133503,
+   "sha1": "ed1c7f5c5a45ecbe45c84c2d2327cbd4ffc4ec15"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-07-alerts-2-3-next",
-   "image_path": "codeit-fs-15/images/40/d24db2f57370-aws-budget-07-alerts-2-3-next-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d24db2f57370-aws-budget-07-alerts-2-3-next-masked.png",
-   "bytes": 124938,
-   "sha1": "d24db2f573704e4192147b88c6b18ca9e30c746f"
+   "image_path": "codeit-fs-15/images/40/52b12af1fffc-aws-budget-07-alerts-2-3-next-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/52b12af1fffc-aws-budget-07-alerts-2-3-next-masked.png",
+   "bytes": 140998,
+   "sha1": "52b12af1fffc3ffae9fe999afb5b10d0fbc39901"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-08-actions-skip",
-   "image_path": "codeit-fs-15/images/40/bc7beb6adee5-aws-budget-08-actions-skip-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bc7beb6adee5-aws-budget-08-actions-skip-masked.png",
-   "bytes": 145525,
-   "sha1": "bc7beb6adee542baf73ac1ee57ab27e8a6b6be31"
+   "image_path": "codeit-fs-15/images/40/78ec12e70531-aws-budget-08-actions-skip-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/78ec12e70531-aws-budget-08-actions-skip-masked.png",
+   "bytes": 172466,
+   "sha1": "78ec12e70531e1ce1dd78a484176dcf0c6c219af"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-09-review-top",
-   "image_path": "codeit-fs-15/images/40/db986b16aa7f-aws-budget-09-review-top-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/db986b16aa7f-aws-budget-09-review-top-masked.png",
-   "bytes": 120076,
-   "sha1": "db986b16aa7fe7396c0adfd1e37ade48ddb17174"
+   "image_path": "codeit-fs-15/images/40/278bc60a0a74-aws-budget-09-review-top-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/278bc60a0a74-aws-budget-09-review-top-masked.png",
+   "bytes": 132414,
+   "sha1": "278bc60a0a74e9125e838961051818ffffbdfece"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-10-review-create",
-   "image_path": "codeit-fs-15/images/40/7fa1b24ec91e-aws-budget-10-review-create-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7fa1b24ec91e-aws-budget-10-review-create-masked.png",
-   "bytes": 110978,
-   "sha1": "7fa1b24ec91e95f6579b08a6b604781d4c47064a"
+   "image_path": "codeit-fs-15/images/40/a87396bfb0d4-aws-budget-10-review-create-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a87396bfb0d4-aws-budget-10-review-create-masked.png",
+   "bytes": 120028,
+   "sha1": "a87396bfb0d47023b71439809ed8ed052c8b0e15"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-11-budget-created",
-   "image_path": "codeit-fs-15/images/40/7df17e8ce116-aws-budget-11-budget-created-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7df17e8ce116-aws-budget-11-budget-created-masked.png",
-   "bytes": 102096,
-   "sha1": "7df17e8ce116f596ed176518205bbcb9d7c340eb"
+   "image_path": "codeit-fs-15/images/40/76d5b878f33d-aws-budget-11-budget-created-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/76d5b878f33d-aws-budget-11-budget-created-masked.png",
+   "bytes": 68509,
+   "sha1": "76d5b878f33d68e4afd7a0d7c47c5abf48d2efe3"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-budget-12-email-verification-pending",
-   "image_path": "codeit-fs-15/images/40/2b288cf1ac0c-aws-budget-12-email-verification-pending-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2b288cf1ac0c-aws-budget-12-email-verification-pending-masked.png",
-   "bytes": 140026,
-   "sha1": "2b288cf1ac0cf099bd63625756a375968a960bef"
+   "image_path": "codeit-fs-15/images/40/c08d54e44f73-aws-budget-12-email-verification-pending-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c08d54e44f73-aws-budget-12-email-verification-pending-masked.png",
+   "bytes": 157320,
+   "sha1": "c08d54e44f73df35825a1f6e0a7595e1305b5afc"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-27/aws-budget-13-email-verified",
-   "image_path": "codeit-fs-15/images/40/49fb38f2fd39-aws-budget-13-email-verified.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/49fb38f2fd39-aws-budget-13-email-verified.png",
-   "bytes": 124584,
-   "sha1": "49fb38f2fd3941824b6b3aeaca166cc8f623e998"
+   "image_path": "codeit-fs-15/images/40/b880b1f7fa78-aws-budget-13-email-verified.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b880b1f7fa78-aws-budget-13-email-verified.png",
+   "bytes": 134038,
+   "sha1": "b880b1f7fa782ea858bbad8c69109686580802e0"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-vpc-4-06-01-vpcs",
-   "image_path": "codeit-fs-15/images/40/fdf22f46e048-aws-vpc-4-06-01-vpcs-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fdf22f46e048-aws-vpc-4-06-01-vpcs-masked.png",
-   "bytes": 106787,
-   "sha1": "fdf22f46e048578087a0fb6a5e081b8b828432f4"
+   "image_path": "codeit-fs-15/images/40/a6e0909a7689-aws-vpc-4-06-01-vpcs-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a6e0909a7689-aws-vpc-4-06-01-vpcs-masked.png",
+   "bytes": 113744,
+   "sha1": "a6e0909a7689eb58e55f4d22d59d9b5a09169978"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-vpc-4-06-02-subnets",
-   "image_path": "codeit-fs-15/images/40/869166ce0760-aws-vpc-4-06-02-subnets-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/869166ce0760-aws-vpc-4-06-02-subnets-masked.png",
-   "bytes": 127255,
-   "sha1": "869166ce0760f5e718055873ad934ed19463f1f9"
+   "image_path": "codeit-fs-15/images/40/837c5763cf0c-aws-vpc-4-06-02-subnets-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/837c5763cf0c-aws-vpc-4-06-02-subnets-masked.png",
+   "bytes": 141125,
+   "sha1": "837c5763cf0c90a1461bcc41ae84a5522e57befa"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-vpc-4-06-03-route-tables",
-   "image_path": "codeit-fs-15/images/40/01130fcf380c-aws-vpc-4-06-03-route-tables-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/01130fcf380c-aws-vpc-4-06-03-route-tables-masked.png",
-   "bytes": 120237,
-   "sha1": "01130fcf380cbb61e5085304d5775ee3240efb8c"
+   "image_path": "codeit-fs-15/images/40/466cfe8da71f-aws-vpc-4-06-03-route-tables-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/466cfe8da71f-aws-vpc-4-06-03-route-tables-masked.png",
+   "bytes": 132588,
+   "sha1": "466cfe8da71fa4087eda871a30447cd02a0f6bd6"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-vpc-4-06-04-internet-gateways",
-   "image_path": "codeit-fs-15/images/40/622672e99898-aws-vpc-4-06-04-internet-gateways-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/622672e99898-aws-vpc-4-06-04-internet-gateways-masked.png",
-   "bytes": 106828,
-   "sha1": "622672e99898d6faa51354d8ce10694d6adc240c"
+   "image_path": "codeit-fs-15/images/40/62ef1029464b-aws-vpc-4-06-04-internet-gateways-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/62ef1029464b-aws-vpc-4-06-04-internet-gateways-masked.png",
+   "bytes": 113826,
+   "sha1": "62ef1029464b3321c99159ad878e042223801df5"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-s3-7-07-01-object-versions",
-   "image_path": "codeit-fs-15/images/40/d57642ada3c5-aws-s3-7-07-01-object-versions-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d57642ada3c5-aws-s3-7-07-01-object-versions-masked.png",
-   "bytes": 114803,
-   "sha1": "d57642ada3c533010e7fe16e501fc11bce680455"
+   "image_path": "codeit-fs-15/images/40/176204956acf-aws-s3-7-07-01-object-versions-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/176204956acf-aws-s3-7-07-01-object-versions-masked.png",
+   "bytes": 128398,
+   "sha1": "176204956acf6b920301834d7a91e8353074e2e8"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-mfa-01-security-credentials-mfa",
-   "image_path": "codeit-fs-15/images/40/7ba7c88cd591-aws-iam-mfa-01-security-credentials-mfa-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7ba7c88cd591-aws-iam-mfa-01-security-credentials-mfa-masked.png",
-   "bytes": 169467,
-   "sha1": "7ba7c88cd591a578bbad272727b1c926a8baf963"
+   "image_path": "codeit-fs-15/images/40/0c9d25a44895-aws-iam-mfa-01-security-credentials-mfa-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0c9d25a44895-aws-iam-mfa-01-security-credentials-mfa-masked.png",
+   "bytes": 126447,
+   "sha1": "0c9d25a44895ea565c12b5e982cfd74f72817b70"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-mfa-02-device-name-authenticator",
-   "image_path": "codeit-fs-15/images/40/06c6a2fd58bf-aws-iam-mfa-02-device-name-authenticator-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/06c6a2fd58bf-aws-iam-mfa-02-device-name-authenticator-masked.png",
-   "bytes": 99372,
-   "sha1": "06c6a2fd58bf8268d3d069e86449420c2e9e233c"
+   "image_path": "codeit-fs-15/images/40/0cbd78142344-aws-iam-mfa-02-device-name-authenticator-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0cbd78142344-aws-iam-mfa-02-device-name-authenticator-masked.png",
+   "bytes": 110068,
+   "sha1": "0cbd78142344eb9f71a32140f2ffd366f8e95812"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-mfa-03-device-setup-before-qr",
-   "image_path": "codeit-fs-15/images/40/0b5a47bf0357-aws-iam-mfa-03-device-setup-before-qr-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0b5a47bf0357-aws-iam-mfa-03-device-setup-before-qr-masked.png",
-   "bytes": 86212,
-   "sha1": "0b5a47bf0357f8b1dc24f27c876dd067226bc6aa"
+   "image_path": "codeit-fs-15/images/40/74a33265c5dd-aws-iam-mfa-03-device-setup-before-qr-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/74a33265c5dd-aws-iam-mfa-03-device-setup-before-qr-masked.png",
+   "bytes": 91008,
+   "sha1": "74a33265c5ddf69d9569c3f44714977685863a4c"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-mfa-04-mfa-assigned",
-   "image_path": "codeit-fs-15/images/40/24a1771a2c32-aws-iam-mfa-04-mfa-assigned-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/24a1771a2c32-aws-iam-mfa-04-mfa-assigned-masked.png",
-   "bytes": 174067,
-   "sha1": "24a1771a2c322bf38f09aeb17b8d65a0bb652b97"
+   "image_path": "codeit-fs-15/images/40/bb1a340e6456-aws-iam-mfa-04-mfa-assigned-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bb1a340e6456-aws-iam-mfa-04-mfa-assigned-masked.png",
+   "bytes": 143360,
+   "sha1": "bb1a340e64569143ef257d58a58220688d53a39d"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-login-01-login-options",
-   "image_path": "codeit-fs-15/images/40/9c0d8cd2b6ea-aws-login-01-login-options.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9c0d8cd2b6ea-aws-login-01-login-options.png",
-   "bytes": 73982,
-   "sha1": "9c0d8cd2b6eaea926eb97eba5248c647f30f7643"
+   "image_path": "codeit-fs-15/images/40/d862cc195d2e-aws-login-01-login-options.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d862cc195d2e-aws-login-01-login-options.png",
+   "bytes": 43074,
+   "sha1": "d862cc195d2ecfc89d35f3816ed34565cf11008d"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-login-02-iam-user-signin",
-   "image_path": "codeit-fs-15/images/40/9cde960b1ec7-aws-login-02-iam-user-signin.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9cde960b1ec7-aws-login-02-iam-user-signin.png",
-   "bytes": 318214,
-   "sha1": "9cde960b1ec7a858bac1a5f0ae4b29f1ea1cf148"
+   "image_path": "codeit-fs-15/images/40/6302a389adf1-aws-login-02-iam-user-signin.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6302a389adf1-aws-login-02-iam-user-signin.png",
+   "bytes": 222162,
+   "sha1": "6302a389adf171c5e45517b904309917d65da2ce"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-login-03-credentials-shared",
@@ -11376,66 +11376,66 @@
   },
   {
    "source_path": "capture://app.pulumi.com@2026-11-26/pulumi-login-01-cli-connected",
-   "image_path": "codeit-fs-15/images/40/c4315682dfa9-pulumi-login-01-cli-connected.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c4315682dfa9-pulumi-login-01-cli-connected.png",
-   "bytes": 47805,
-   "sha1": "c4315682dfa99d38987ad42d4d4fdf30d04d4469"
+   "image_path": "codeit-fs-15/images/40/25c983d87d06-pulumi-login-01-cli-connected.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/25c983d87d06-pulumi-login-01-cli-connected.png",
+   "bytes": 26839,
+   "sha1": "25c983d87d066f1dec75c4a72c0a21d077715af7"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-user-01-iam-users",
-   "image_path": "codeit-fs-15/images/40/5de3643a8859-aws-iam-user-01-iam-users-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5de3643a8859-aws-iam-user-01-iam-users-masked.png",
-   "bytes": 87196,
-   "sha1": "5de3643a88595b640a444d76e0787d8eecc9448a"
+   "image_path": "codeit-fs-15/images/40/b9196644e0c3-aws-iam-user-01-iam-users-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b9196644e0c3-aws-iam-user-01-iam-users-masked.png",
+   "bytes": 54961,
+   "sha1": "b9196644e0c3ac5913ba040d7553889da3514e3e"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-user-02-user-details",
-   "image_path": "codeit-fs-15/images/40/710f5c99566f-aws-iam-user-02-user-details-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/710f5c99566f-aws-iam-user-02-user-details-masked.png",
-   "bytes": 127056,
-   "sha1": "710f5c99566f6d9f7cd802f849b77e1b6052723f"
+   "image_path": "codeit-fs-15/images/40/f7ed24da6294-aws-iam-user-02-user-details-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f7ed24da6294-aws-iam-user-02-user-details-masked.png",
+   "bytes": 152388,
+   "sha1": "f7ed24da6294a37b6dd060c6346ee536ea7343ac"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-user-04-create-group",
-   "image_path": "codeit-fs-15/images/40/e289f6b12c63-aws-iam-user-04-create-group-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e289f6b12c63-aws-iam-user-04-create-group-masked.png",
-   "bytes": 112854,
-   "sha1": "e289f6b12c6346f1173a1ffb7b063cb781921bd8"
+   "image_path": "codeit-fs-15/images/40/2b2f82403899-aws-iam-user-04-create-group-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2b2f82403899-aws-iam-user-04-create-group-masked.png",
+   "bytes": 126693,
+   "sha1": "2b2f82403899eaf8302e747789be434019ed6d23"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-user-05-select-group",
-   "image_path": "codeit-fs-15/images/40/a816d2b928ee-aws-iam-user-05-select-group-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a816d2b928ee-aws-iam-user-05-select-group-masked.png",
-   "bytes": 102609,
-   "sha1": "a816d2b928ee3d05d8436f4c58c4fb142ae30bce"
+   "image_path": "codeit-fs-15/images/40/bd0d50c6a2c1-aws-iam-user-05-select-group-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bd0d50c6a2c1-aws-iam-user-05-select-group-masked.png",
+   "bytes": 113542,
+   "sha1": "bd0d50c6a2c1a4e5e17767a9eb1ab03b0ae404d0"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-user-06-review-create",
-   "image_path": "codeit-fs-15/images/40/312ed2fdf064-aws-iam-user-06-review-create-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/312ed2fdf064-aws-iam-user-06-review-create-masked.png",
-   "bytes": 91069,
-   "sha1": "312ed2fdf064310c710b84aeed070dc172a7b6df"
+   "image_path": "codeit-fs-15/images/40/4a8544faa8c5-aws-iam-user-06-review-create-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4a8544faa8c5-aws-iam-user-06-review-create-masked.png",
+   "bytes": 98438,
+   "sha1": "4a8544faa8c50f67d39f4c2347920ea726df27b3"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-iam-user-07-user-created",
-   "image_path": "codeit-fs-15/images/40/3d9e69943a60-aws-iam-user-07-user-created-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3d9e69943a60-aws-iam-user-07-user-created-masked.png",
-   "bytes": 83225,
-   "sha1": "3d9e69943a6000df37971141bc93f56af8105b08"
+   "image_path": "codeit-fs-15/images/40/8e7e27588fc8-aws-iam-user-07-user-created-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8e7e27588fc8-aws-iam-user-07-user-created-masked.png",
+   "bytes": 87251,
+   "sha1": "8e7e27588fc8d4cb0c8d5d0e4d4854b967de220e"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-login-04-mfa-code",
-   "image_path": "codeit-fs-15/images/40/beb40b3613f9-aws-login-04-mfa-code.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/beb40b3613f9-aws-login-04-mfa-code.png",
-   "bytes": 282387,
-   "sha1": "beb40b3613f90dcef627903f535787415deb7d9b"
+   "image_path": "codeit-fs-15/images/40/c8be210026ba-aws-login-04-mfa-code.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c8be210026ba-aws-login-04-mfa-code.png",
+   "bytes": 180923,
+   "sha1": "c8be210026ba5f9f5a4391cf6a33f2fcad2c5759"
   },
   {
    "source_path": "capture://signin.aws.amazon.com@2026-11-26/aws-login-05-continue-active-session",
-   "image_path": "codeit-fs-15/images/40/a9671fc4e328-aws-login-05-continue-active-session.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a9671fc4e328-aws-login-05-continue-active-session.png",
-   "bytes": 64323,
-   "sha1": "a9671fc4e32877586691ab004118efdcec1d1317"
+   "image_path": "codeit-fs-15/images/40/faae7e7406aa-aws-login-05-continue-active-session.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/faae7e7406aa-aws-login-05-continue-active-session.png",
+   "bytes": 29763,
+   "sha1": "faae7e7406aa1ffc38eb7bc801be0f1d5416574a"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-03_15.47.40.png",
@@ -11789,10 +11789,10 @@
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_23.25.35.png",
-   "image_path": "codeit-fs-15/images/40/25285be567f5-aws-original-065-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/25285be567f5-aws-original-065-masked.png",
-   "bytes": 77066,
-   "sha1": "25285be567f5e12b7a22f37fb920e54644d5f3f8"
+   "image_path": "codeit-fs-15/images/40/f8506c464569-aws-original-065-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f8506c464569-aws-original-065-masked.png",
+   "bytes": 115535,
+   "sha1": "f8506c464569e33a105538c76492bc096fd81ab4"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-14_11.13.20.png",
@@ -11810,10 +11810,10 @@
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_23.26.18.png",
-   "image_path": "codeit-fs-15/images/40/8061e7ed3d19-aws-original-066-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8061e7ed3d19-aws-original-066-masked.png",
-   "bytes": 56470,
-   "sha1": "8061e7ed3d1902f3d7f73544fb9e63b71a2a57d3"
+   "image_path": "codeit-fs-15/images/40/b95398164998-aws-original-066-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b95398164998-aws-original-066-masked.png",
+   "bytes": 33276,
+   "sha1": "b9539816499888874e8a57878061faf44e4577c6"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-14_10.06.25.png",
@@ -11852,10 +11852,10 @@
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_14.29.08.png",
-   "image_path": "codeit-fs-15/images/40/546f99c8cf0e-5-09-account-menu-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/546f99c8cf0e-5-09-account-menu-masked.png",
-   "bytes": 40611,
-   "sha1": "546f99c8cf0ea5b5a3129ee0f2ffb450ad1d373b"
+   "image_path": "codeit-fs-15/images/40/3f94d0ad1c6c-5-09-account-menu-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3f94d0ad1c6c-5-09-account-menu-masked.png",
+   "bytes": 41045,
+   "sha1": "3f94d0ad1c6ced8523ad7c208177ced716852bda"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_14.06.10.png",
@@ -11887,10 +11887,10 @@
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_23.18.18.png",
-   "image_path": "codeit-fs-15/images/40/f056721b2213-aws-original-061-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f056721b2213-aws-original-061-masked.png",
-   "bytes": 49790,
-   "sha1": "f056721b2213a503e7c3dd39657e15377bb1da3f"
+   "image_path": "codeit-fs-15/images/40/39383daf4633-aws-original-061-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/39383daf4633-aws-original-061-masked.png",
+   "bytes": 64172,
+   "sha1": "39383daf4633bd98bf0f81b3a8f0aa2b3b3e6852"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_22.48.11.png",
@@ -11971,10 +11971,10 @@
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_15.10.28.png",
-   "image_path": "codeit-fs-15/images/40/5c2beaf1a0e8-aws-original-027-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5c2beaf1a0e8-aws-original-027-masked.png",
-   "bytes": 167007,
-   "sha1": "5c2beaf1a0e8f13e2dcc5e95ff2d79af495b28f9"
+   "image_path": "codeit-fs-15/images/40/8dda855da8ac-aws-original-027-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8dda855da8ac-aws-original-027-masked.png",
+   "bytes": 186131,
+   "sha1": "8dda855da8acf0f0b17503adf65c60b8fe5039e7"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_15.08.45.png",
@@ -11992,17 +11992,17 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-26/aws-ec2-5-07-01-instances",
-   "image_path": "codeit-fs-15/images/40/16c28bc39ea3-aws-ec2-5-07-01-instances-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/16c28bc39ea3-aws-ec2-5-07-01-instances-masked.png",
-   "bytes": 139865,
-   "sha1": "16c28bc39ea31bfa98fd38c2c03a0f6986320ee9"
+   "image_path": "codeit-fs-15/images/40/ec826919d762-aws-ec2-5-07-01-instances-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ec826919d762-aws-ec2-5-07-01-instances-masked.png",
+   "bytes": 160418,
+   "sha1": "ec826919d7627be91cbc111f2f2ee79b05010246"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-28/aws-rds-6-06-01-databases",
-   "image_path": "codeit-fs-15/images/40/013b843bd2c9-aws-rds-6-06-01-databases-masked.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/013b843bd2c9-aws-rds-6-06-01-databases-masked.png",
-   "bytes": 75271,
-   "sha1": "013b843bd2c936356c26b4854059034f2d0add4d"
+   "image_path": "codeit-fs-15/images/40/86f85d2d1830-aws-rds-6-06-01-databases-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/86f85d2d1830-aws-rds-6-06-01-databases-masked.png",
+   "bytes": 55592,
+   "sha1": "86f85d2d18302b73f15f6093dccbad7d6dc3ac54"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02a 루트 사용자가 다루는 범위.png",
@@ -12202,10 +12202,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/1-01-console-services-menu",
-   "image_path": "codeit-fs-15/images/40/b00273b1bd3d-1-01-console-services-menu.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b00273b1bd3d-1-01-console-services-menu.png",
-   "bytes": 63317,
-   "sha1": "b00273b1bd3d16315097f28f0ee26a7b037bc621"
+   "image_path": "codeit-fs-15/images/40/9c35b12b7610-1-01-console-services-menu.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9c35b12b7610-1-01-console-services-menu.png",
+   "bytes": 75697,
+   "sha1": "9c35b12b761087c1f9247c6be58e0323655ebb25"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-01d 아마존 안에서 시작한 AWS.png",
@@ -12552,10 +12552,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/5-06-console-subnet-auto-assign-ip",
-   "image_path": "codeit-fs-15/images/40/098d9640a5ca-5-06-console-subnet-auto-assign-ip.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/098d9640a5ca-5-06-console-subnet-auto-assign-ip.png",
-   "bytes": 125146,
-   "sha1": "098d9640a5ca2310c7f5c5f62bc42a3d8c121b21"
+   "image_path": "codeit-fs-15/images/40/c64319de6523-5-06-console-subnet-auto-assign-ip.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c64319de6523-5-06-console-subnet-auto-assign-ip.png",
+   "bytes": 125776,
+   "sha1": "c64319de65235cb3273694ae17e3b44fc3d5dda0"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06a 재부팅과 중지 후 시작의 자동 퍼블릭 IP.png",
@@ -12580,10 +12580,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/5-06-console-elastic-ip",
-   "image_path": "codeit-fs-15/images/40/59875b62b220-5-06-console-elastic-ip.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/59875b62b220-5-06-console-elastic-ip.png",
-   "bytes": 57477,
-   "sha1": "59875b62b2202c4568c31d2236354cb5cb6e21df"
+   "image_path": "codeit-fs-15/images/40/fdf045208594-5-06-console-elastic-ip.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fdf045208594-5-06-console-elastic-ip.png",
+   "bytes": 75007,
+   "sha1": "fdf0452085946abc89fb0067e38fc188238e8987"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06d 주소로 허용하는 방화벽과 DNS 이름.png",
@@ -12664,10 +12664,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/3-01-console-iam-dashboard",
-   "image_path": "codeit-fs-15/images/40/d0845e40141e-3-01-console-iam-dashboard.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d0845e40141e-3-01-console-iam-dashboard.png",
-   "bytes": 119429,
-   "sha1": "d0845e40141ea96bc493ffab680eb30e3afa5a4b"
+   "image_path": "codeit-fs-15/images/40/17a110e334df-3-01-console-iam-dashboard.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/17a110e334df-3-01-console-iam-dashboard.png",
+   "bytes": 80937,
+   "sha1": "17a110e334dfd7634ce30e5ec83c5cde6ae762d2"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-02b IAM이 확인하는 AWS API 요청.png",
@@ -12699,10 +12699,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/3-03-console-group-create-form",
-   "image_path": "codeit-fs-15/images/40/9f6de1f974c8-3-03-console-group-create-form.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9f6de1f974c8-3-03-console-group-create-form.png",
-   "bytes": 110889,
-   "sha1": "9f6de1f974c8df8cbe18286aa45cdeffea210427"
+   "image_path": "codeit-fs-15/images/40/8200de95d259-3-03-console-group-create-form.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8200de95d259-3-03-console-group-create-form.png",
+   "bytes": 127956,
+   "sha1": "8200de95d259e6394c7eb3f368c9d87025cf7938"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/3-03-console-user-permission-options",
@@ -12902,10 +12902,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/6-03-console-db-subnet-group",
-   "image_path": "codeit-fs-15/images/40/3b87ff146622-6-03-console-db-subnet-group.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3b87ff146622-6-03-console-db-subnet-group.png",
-   "bytes": 68601,
-   "sha1": "3b87ff146622a481f536af93b61a628f196840b6"
+   "image_path": "codeit-fs-15/images/40/bbb86a6cf4e1-6-03-console-db-subnet-group.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bbb86a6cf4e1-6-03-console-db-subnet-group.png",
+   "bytes": 72665,
+   "sha1": "bbb86a6cf4e1711632a341d2a814595f24b27649"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03c 프라이빗 RDS를 이루는 세 설정.png",
@@ -12916,10 +12916,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/6-03-console-connectivity",
-   "image_path": "codeit-fs-15/images/40/50ef136c02a8-6-03-console-connectivity.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/50ef136c02a8-6-03-console-connectivity.png",
-   "bytes": 105212,
-   "sha1": "50ef136c02a8d3651537f403b6c882deb0903b13"
+   "image_path": "codeit-fs-15/images/40/c03bd995f32f-6-03-console-connectivity.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c03bd995f32f-6-03-console-connectivity.png",
+   "bytes": 155338,
+   "sha1": "c03bd995f32f0b490fa4ad9f1abb6cb5319a798e"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04a 목적이 다른 두 경로.png",
@@ -13098,10 +13098,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/7-05-console-permissions",
-   "image_path": "codeit-fs-15/images/40/da1c487caa44-7-05-console-permissions.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/da1c487caa44-7-05-console-permissions.png",
-   "bytes": 122564,
-   "sha1": "da1c487caa4442a168819a6ae306d783389ccf5f"
+   "image_path": "codeit-fs-15/images/40/de7ce2bdd940-7-05-console-permissions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/de7ce2bdd940-7-05-console-permissions.png",
+   "bytes": 178200,
+   "sha1": "de7ce2bdd940472c1337a1f8a791576df9f344ae"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-05c 같은 계정과 다른 계정에서 버킷에 접근할 때.png",
@@ -13112,10 +13112,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-console-4-02-01-vpc-create",
-   "image_path": "codeit-fs-15/images/40/7a979e5e4d75-aws-vpc-console-4-02-01-vpc-create.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7a979e5e4d75-aws-vpc-console-4-02-01-vpc-create.png",
-   "bytes": 66420,
-   "sha1": "7a979e5e4d7554075e5bb3008f87f5bf6d43e0c8"
+   "image_path": "codeit-fs-15/images/40/ed6b40e20ed6-aws-vpc-console-4-02-01-vpc-create.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ed6b40e20ed6-aws-vpc-console-4-02-01-vpc-create.png",
+   "bytes": 87201,
+   "sha1": "ed6b40e20ed657071a135c98ce85163653692031"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-console-4-02-02-vpc-dns-before",
@@ -13133,10 +13133,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-console-4-02-04-subnet-public",
-   "image_path": "codeit-fs-15/images/40/34180474916a-aws-vpc-console-4-02-04-subnet-public.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/34180474916a-aws-vpc-console-4-02-04-subnet-public.png",
-   "bytes": 66854,
-   "sha1": "34180474916a634b7bf5331a0d605df238dd1509"
+   "image_path": "codeit-fs-15/images/40/5612bc422dac-aws-vpc-console-4-02-04-subnet-public.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5612bc422dac-aws-vpc-console-4-02-04-subnet-public.png",
+   "bytes": 97541,
+   "sha1": "5612bc422dac8642f0278a4ec4db9869557ae22a"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-console-4-02-05-subnet-private",
@@ -13238,10 +13238,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-ec2-console-5-09-01-ami-type",
-   "image_path": "codeit-fs-15/images/40/3f32aad17bd6-aws-ec2-console-5-09-01-ami-type.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3f32aad17bd6-aws-ec2-console-5-09-01-ami-type.png",
-   "bytes": 112344,
-   "sha1": "3f32aad17bd6a035a60abc7da032cbf21b679146"
+   "image_path": "codeit-fs-15/images/40/3206ca642fd6-aws-ec2-console-5-09-01-ami-type.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3206ca642fd6-aws-ec2-console-5-09-01-ami-type.png",
+   "bytes": 161545,
+   "sha1": "3206ca642fd6ca6a8bbf103b2ae580d3c74fc879"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-ec2-console-5-09-02-key-pair",
@@ -13252,10 +13252,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-ec2-console-5-09-03-network",
-   "image_path": "codeit-fs-15/images/40/8e0406390073-aws-ec2-console-5-09-03-network.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8e0406390073-aws-ec2-console-5-09-03-network.png",
-   "bytes": 87491,
-   "sha1": "8e0406390073b9ecffa205127e15ca12bb601d02"
+   "image_path": "codeit-fs-15/images/40/8281459d4d51-aws-ec2-console-5-09-03-network.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8281459d4d51-aws-ec2-console-5-09-03-network.png",
+   "bytes": 113717,
+   "sha1": "8281459d4d517fce0cba50b97d06cd7ae7429b8b"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-ec2-console-5-09-04-iam-profile",
@@ -13266,10 +13266,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-ec2-console-5-09-05-summary-cancel",
-   "image_path": "codeit-fs-15/images/40/ba975ec21099-aws-ec2-console-5-09-05-summary-cancel.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ba975ec21099-aws-ec2-console-5-09-05-summary-cancel.png",
-   "bytes": 22417,
-   "sha1": "ba975ec21099da81ab14a7a50be7c6a76a9f1593"
+   "image_path": "codeit-fs-15/images/40/2a82893ea955-aws-ec2-console-5-09-05-summary-cancel.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2a82893ea955-aws-ec2-console-5-09-05-summary-cancel.png",
+   "bytes": 28539,
+   "sha1": "2a82893ea955058df20f29622bf72c839d85c69e"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-rds-console-6-06-01-template",
@@ -13357,10 +13357,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-06-01-default-vpc",
-   "image_path": "codeit-fs-15/images/40/cc3a1064cdd2-aws-vpc-2-06-01-default-vpc.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/cc3a1064cdd2-aws-vpc-2-06-01-default-vpc.png",
-   "bytes": 125094,
-   "sha1": "cc3a1064cdd2a94015512805ced46325792c0957"
+   "image_path": "codeit-fs-15/images/40/ed0f418ad500-aws-vpc-2-06-01-default-vpc.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ed0f418ad500-aws-vpc-2-06-01-default-vpc.png",
+   "bytes": 113458,
+   "sha1": "ed0f418ad500fa9f9c67e16f9f7ac455762caa2f"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-06-02-default-subnets",
@@ -13371,17 +13371,17 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-07-01-default-igw",
-   "image_path": "codeit-fs-15/images/40/e8fc0f3e9757-aws-vpc-2-07-01-default-igw.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e8fc0f3e9757-aws-vpc-2-07-01-default-igw.png",
-   "bytes": 94390,
-   "sha1": "e8fc0f3e9757e0295862e18bd5d89c0b108b073f"
+   "image_path": "codeit-fs-15/images/40/50e48cf518cf-aws-vpc-2-07-01-default-igw.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/50e48cf518cf-aws-vpc-2-07-01-default-igw.png",
+   "bytes": 75600,
+   "sha1": "50e48cf518cf56ad04f0eb23597b167a020d8b4f"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-07-02-default-route-table",
-   "image_path": "codeit-fs-15/images/40/20166e93aa0f-aws-vpc-2-07-02-default-route-table.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/20166e93aa0f-aws-vpc-2-07-02-default-route-table.png",
-   "bytes": 107296,
-   "sha1": "20166e93aa0ffe6c67f47f95f52efbb48077e793"
+   "image_path": "codeit-fs-15/images/40/0d71c52c971a-aws-vpc-2-07-02-default-route-table.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0d71c52c971a-aws-vpc-2-07-02-default-route-table.png",
+   "bytes": 95091,
+   "sha1": "0d71c52c971a4dfc11c6ea0faea3ca4077c92bac"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-08-01-default-sg-inbound",
@@ -13392,10 +13392,10 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-09-01-vpc-dns-settings",
-   "image_path": "codeit-fs-15/images/40/af86c8ea18bd-aws-vpc-2-09-01-vpc-dns-settings.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/af86c8ea18bd-aws-vpc-2-09-01-vpc-dns-settings.png",
-   "bytes": 124997,
-   "sha1": "af86c8ea18bdfffef69a7732e1b66b4227a657f8"
+   "image_path": "codeit-fs-15/images/40/c105f447c682-aws-vpc-2-09-01-vpc-dns-settings.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c105f447c682-aws-vpc-2-09-01-vpc-dns-settings.png",
+   "bytes": 88948,
+   "sha1": "c105f447c6822295c0d0bae4e55da3ed258d9ec2"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 4장.png",
@@ -13525,31 +13525,31 @@
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-30/aws-console-1-08-03-ec2-dashboard-menu",
-   "image_path": "codeit-fs-15/images/40/02aa2bbda46c-aws-console-1-08-03-ec2-dashboard-menu.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/02aa2bbda46c-aws-console-1-08-03-ec2-dashboard-menu.png",
-   "bytes": 237945,
-   "sha1": "02aa2bbda46c21a24435c8341e806148808742b3"
+   "image_path": "codeit-fs-15/images/40/32d5a9db01b4-aws-console-1-08-03-ec2-dashboard-menu.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/32d5a9db01b4-aws-console-1-08-03-ec2-dashboard-menu.png",
+   "bytes": 157941,
+   "sha1": "32d5a9db01b45d1fc87195a8927dc7a7555f49a9"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-30/aws-console-1-08-04-az-names",
-   "image_path": "codeit-fs-15/images/40/fc0d1de34eb1-aws-console-1-08-04-az-names.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fc0d1de34eb1-aws-console-1-08-04-az-names.png",
-   "bytes": 238036,
-   "sha1": "fc0d1de34eb1f9cfa139253cf3cfc269c4e9a601"
+   "image_path": "codeit-fs-15/images/40/7eed539ceafc-aws-console-1-08-04-az-names.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7eed539ceafc-aws-console-1-08-04-az-names.png",
+   "bytes": 252650,
+   "sha1": "7eed539ceafc364620f7bec62e563d55c876c0db"
   },
   {
    "source_path": "resized-from:codeit-fs-15/images/38/55c2dfc16d0b-aws-original-060.png",
-   "image_path": "codeit-fs-15/images/40/b027d0935702-aws-original-060.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b027d0935702-aws-original-060.png",
-   "bytes": 64953,
-   "sha1": "b027d0935702c862f9c9da13b01b1bb2367d1478"
+   "image_path": "codeit-fs-15/images/40/55c2dfc16d0b-aws-original-060.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/55c2dfc16d0b-aws-original-060.png",
+   "bytes": 108635,
+   "sha1": "55c2dfc16d0beaec105987db395a7b335feac49e"
   },
   {
    "source_path": "resized-from:codeit-fs-15/images/38/418293d8b50d-aws-original-062.png",
-   "image_path": "codeit-fs-15/images/40/6242bca0c114-aws-original-062.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6242bca0c114-aws-original-062.png",
-   "bytes": 32506,
-   "sha1": "6242bca0c114088ee704744299d796b6c620ceee"
+   "image_path": "codeit-fs-15/images/40/418293d8b50d-aws-original-062.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/418293d8b50d-aws-original-062.png",
+   "bytes": 55252,
+   "sha1": "418293d8b50de083f69e3a012c81866cdc7eaac3"
   },
   {
    "source_path": "capture://docs.aws.amazon.com@2026-11-30/aws-cli-install-macos",
