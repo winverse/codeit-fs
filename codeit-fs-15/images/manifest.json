@@ -12314,24 +12314,24 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-04a IaaS의 책임 경계.png",
-   "image_path": "codeit-fs-15/images/40/13ecde96a9b0-1-04a-iaas-responsibility-boundary.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/13ecde96a9b0-1-04a-iaas-responsibility-boundary.png",
-   "bytes": 286114,
-   "sha1": "13ecde96a9b0e00ef048d05304ac4854617a44c5"
+   "image_path": "codeit-fs-15/images/40/0bfbe00b5b26-1-04a-iaas-responsibility-boundary.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0bfbe00b5b26-1-04a-iaas-responsibility-boundary.png",
+   "bytes": 290055,
+   "sha1": "0bfbe00b5b269c86b9b65027c3e57f6bcb2d9219"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-04b PaaS의 책임 경계.png",
-   "image_path": "codeit-fs-15/images/40/ca5b64ebdbd2-1-04b-paas-responsibility-boundary.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ca5b64ebdbd2-1-04b-paas-responsibility-boundary.png",
-   "bytes": 282674,
-   "sha1": "ca5b64ebdbd2f39f7cd3cfdcaf04c31bdb0dd622"
+   "image_path": "codeit-fs-15/images/40/2fc0ea91081f-1-04b-paas-responsibility-boundary.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2fc0ea91081f-1-04b-paas-responsibility-boundary.png",
+   "bytes": 303131,
+   "sha1": "2fc0ea91081ffeb68ea4a8056e186d8e3421ee1f"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-04c SaaS의 책임 경계.png",
-   "image_path": "codeit-fs-15/images/40/f1c2b28c230b-1-04c-saas-responsibility-boundary.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f1c2b28c230b-1-04c-saas-responsibility-boundary.png",
-   "bytes": 221362,
-   "sha1": "f1c2b28c230b454b86a1da1c47e8422bcbb5d855"
+   "image_path": "codeit-fs-15/images/40/6e34b009f587-1-04c-saas-responsibility-boundary.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6e34b009f587-1-04c-saas-responsibility-boundary.png",
+   "bytes": 252240,
+   "sha1": "6e34b009f587e8942558871e5b3b6906b493c0e7"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-04d 관리형 서비스에서 나뉘는 책임.png",
@@ -12384,24 +12384,24 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-06a 클라우드로 옮겨도 남는 책임.png",
-   "image_path": "codeit-fs-15/images/40/5a70dd451e14-1-06a-responsibilities-left-after-moving-to-cloud.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5a70dd451e14-1-06a-responsibilities-left-after-moving-to-cloud.png",
-   "bytes": 213046,
-   "sha1": "5a70dd451e145025be617fd10c08b45c35c54774"
+   "image_path": "codeit-fs-15/images/40/9daa9f55f039-1-06a-responsibilities-left-after-moving-to-cloud.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9daa9f55f039-1-06a-responsibilities-left-after-moving-to-cloud.png",
+   "bytes": 242923,
+   "sha1": "9daa9f55f0399f29a5e6b3314a335d60cd5191fc"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-06b security of the cloud와 security in the cloud.png",
-   "image_path": "codeit-fs-15/images/40/90a6fef5859c-1-06b-security-of-vs-in-the-cloud.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/90a6fef5859c-1-06b-security-of-vs-in-the-cloud.png",
-   "bytes": 327170,
-   "sha1": "90a6fef5859c03e520c07f1ded3f26846c376cd3"
+   "image_path": "codeit-fs-15/images/40/d8f8c1d9d1c8-1-06b-security-of-vs-in-the-cloud.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d8f8c1d9d1c8-1-06b-security-of-vs-in-the-cloud.png",
+   "bytes": 352672,
+   "sha1": "d8f8c1d9d1c8577bda107e24abae358c8b2b2ade"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-06c 서비스 모델에 따라 달라지는 책임 경계.png",
-   "image_path": "codeit-fs-15/images/40/6ae4fb6af62c-1-06c-responsibility-boundary-by-service-model.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6ae4fb6af62c-1-06c-responsibility-boundary-by-service-model.png",
-   "bytes": 331547,
-   "sha1": "6ae4fb6af62ce8b5e891540c978474d1d61f3606"
+   "image_path": "codeit-fs-15/images/40/97423ba5ad84-1-06c-responsibility-boundary-by-service-model.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/97423ba5ad84-1-06c-responsibility-boundary-by-service-model.png",
+   "bytes": 349288,
+   "sha1": "97423ba5ad84716b748b04c302e73f8c3230fdfa"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-07e 가용성을 판단하는 기준.png",
