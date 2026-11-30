@@ -11481,10 +11481,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05b 서울 리전 안의 여러 AZ.png",
-   "image_path": "codeit-fs-15/images/40/18e989f7556d-1-05b-azs-in-seoul-region.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/18e989f7556d-1-05b-azs-in-seoul-region.png",
-   "bytes": 171559,
-   "sha1": "18e989f7556da72e27c22b7c824cfc6a15ee6b4e"
+   "image_path": "codeit-fs-15/images/40/1eb64dd53298-1-05b-azs-in-seoul-region.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1eb64dd53298-1-05b-azs-in-seoul-region.png",
+   "bytes": 171497,
+   "sha1": "1eb64dd53298747edf2758e65e61b971117262ea"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05c Edge Location에서 콘텐츠 전달.png",
@@ -11537,66 +11537,66 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-03a VPC와 리소스 구획.png",
-   "image_path": "codeit-fs-15/images/40/b7d07f011e50-2-03a-vpc-resource-zones.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b7d07f011e50-2-03a-vpc-resource-zones.png",
-   "bytes": 133421,
-   "sha1": "b7d07f011e509b0151dd45791efd8656d4364444"
+   "image_path": "codeit-fs-15/images/40/eeedfcf8dd8e-2-03a-vpc-resource-zones.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/eeedfcf8dd8e-2-03a-vpc-resource-zones.png",
+   "bytes": 133418,
+   "sha1": "eeedfcf8dd8e0fba337e41d2bc35e5f048700124"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-03b 퍼블릭 서브넷과 프라이빗 서브넷.png",
-   "image_path": "codeit-fs-15/images/40/2cace7005b2f-2-03b-public-vs-private-subnet.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2cace7005b2f-2-03b-public-vs-private-subnet.png",
-   "bytes": 175794,
-   "sha1": "2cace7005b2ff677069d87ab3173c28eb0332a9a"
+   "image_path": "codeit-fs-15/images/40/752669a2c7ce-2-03b-public-vs-private-subnet.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/752669a2c7ce-2-03b-public-vs-private-subnet.png",
+   "bytes": 175768,
+   "sha1": "752669a2c7ceece2f95c13a45c575871b680975b"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-03c 가용 영역마다 놓인 서브넷.png",
-   "image_path": "codeit-fs-15/images/40/27c8bcce4a7b-2-03c-subnets-per-az.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/27c8bcce4a7b-2-03c-subnets-per-az.png",
-   "bytes": 119567,
-   "sha1": "27c8bcce4a7b51ac8f102a0b4909a68978f32e80"
+   "image_path": "codeit-fs-15/images/40/dc5bd24139d0-2-03c-subnets-per-az.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/dc5bd24139d0-2-03c-subnets-per-az.png",
+   "bytes": 119656,
+   "sha1": "dc5bd24139d0c03b0fd2f4f0024f8b30699116fa"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04a 인터넷 게이트웨이와 기본 경로.png",
-   "image_path": "codeit-fs-15/images/40/a92314ab2e7a-2-04a-internet-gateway-default-route.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a92314ab2e7a-2-04a-internet-gateway-default-route.png",
-   "bytes": 228577,
-   "sha1": "a92314ab2e7a48488e911354125381af534f10aa"
+   "image_path": "codeit-fs-15/images/40/e89a8480d375-2-04a-internet-gateway-default-route.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e89a8480d375-2-04a-internet-gateway-default-route.png",
+   "bytes": 228544,
+   "sha1": "e89a8480d3755458aa70d52c7d76d003b73413fa"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04b NAT 게이트웨이로 나가는 요청.png",
-   "image_path": "codeit-fs-15/images/40/06a70366a9f8-2-04b-nat-gateway-outbound.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/06a70366a9f8-2-04b-nat-gateway-outbound.png",
-   "bytes": 215791,
-   "sha1": "06a70366a9f80a8962eb3311d291eb7728ff0b90"
+   "image_path": "codeit-fs-15/images/40/1f8f84f3738a-2-04b-nat-gateway-outbound.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1f8f84f3738a-2-04b-nat-gateway-outbound.png",
+   "bytes": 215478,
+   "sha1": "1f8f84f3738a1f6e61cac09176711c0b0449250b"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04c 서브넷과 라우팅 테이블 연결.png",
-   "image_path": "codeit-fs-15/images/40/1aef14b7fd24-2-04c-subnet-route-table-association.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1aef14b7fd24-2-04c-subnet-route-table-association.png",
-   "bytes": 314436,
-   "sha1": "1aef14b7fd24515b34ba9f91f39430eef2ee269d"
+   "image_path": "codeit-fs-15/images/40/06ed15a0f521-2-04c-subnet-route-table-association.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/06ed15a0f521-2-04c-subnet-route-table-association.png",
+   "bytes": 314397,
+   "sha1": "06ed15a0f52106b9233765d51899acb9fc0f4f68"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04d 인터넷 게이트웨이가 없는 VPC.png",
-   "image_path": "codeit-fs-15/images/40/7ad05923fa44-2-04d-vpc-without-internet-gateway.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7ad05923fa44-2-04d-vpc-without-internet-gateway.png",
-   "bytes": 98917,
-   "sha1": "7ad05923fa4475b63aea379ea2f93943a4a8e5c9"
+   "image_path": "codeit-fs-15/images/40/4e32e9902df4-2-04d-vpc-without-internet-gateway.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4e32e9902df4-2-04d-vpc-without-internet-gateway.png",
+   "bytes": 98754,
+   "sha1": "4e32e9902df4796700b1cbfd09fe873b1155a01a"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04e NAT 게이트웨이 배치와 기본 경로.png",
-   "image_path": "codeit-fs-15/images/40/68a504390c5b-2-04e-nat-gateway-placement-default-route.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/68a504390c5b-2-04e-nat-gateway-placement-default-route.png",
-   "bytes": 279883,
-   "sha1": "68a504390c5b25deb35196dd8b3112b061836b4f"
+   "image_path": "codeit-fs-15/images/40/71d7720c712d-2-04e-nat-gateway-placement-default-route.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/71d7720c712d-2-04e-nat-gateway-placement-default-route.png",
+   "bytes": 279984,
+   "sha1": "71d7720c712de59f59fc0cb6f1720fd808e2d9b1"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-04f 라우팅 테이블이 고르는 경로.png",
-   "image_path": "codeit-fs-15/images/40/69f9516f0a0a-2-04f-route-table-route-selection.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/69f9516f0a0a-2-04f-route-table-route-selection.png",
-   "bytes": 260082,
-   "sha1": "69f9516f0a0adfd5c43e21ce6fbc61a461ac8f0c"
+   "image_path": "codeit-fs-15/images/40/a53f11719d0e-2-04f-route-table-route-selection.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a53f11719d0e-2-04f-route-table-route-selection.png",
+   "bytes": 260042,
+   "sha1": "a53f11719d0efad247fbfbda2a1aeedf8e7c7aeb"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-05a 보안 그룹이 허용한 접속.png",
@@ -11628,10 +11628,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-03a 루트 사용자와 IAM 사용자.png",
-   "image_path": "codeit-fs-15/images/40/db50583cba11-3-03a-root-and-iam-users.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/db50583cba11-3-03a-root-and-iam-users.png",
-   "bytes": 169487,
-   "sha1": "db50583cba117970c327d3321cbc570c772b0d83"
+   "image_path": "codeit-fs-15/images/40/699c216bb2bc-3-03a-root-and-iam-users.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/699c216bb2bc-3-03a-root-and-iam-users.png",
+   "bytes": 169551,
+   "sha1": "699c216bb2bc446eef71bdb5ecdb31cbfc0b5263"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-03b 그룹에 정책을 연결하는 방식.png",
@@ -11670,17 +11670,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06 인터넷을 통한 EC2 직접 접속.png",
-   "image_path": "codeit-fs-15/images/40/a0c53c787bed-5-06-direct-ec2-access-over-internet.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a0c53c787bed-5-06-direct-ec2-access-over-internet.png",
-   "bytes": 152670,
-   "sha1": "a0c53c787bed32b231ddb992771d804c0a0d4d2c"
+   "image_path": "codeit-fs-15/images/40/f44a5768a5e4-5-06-direct-ec2-access-over-internet.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f44a5768a5e4-5-06-direct-ec2-access-over-internet.png",
+   "bytes": 152746,
+   "sha1": "f44a5768a5e46413de5da7257a0166a4183736c0"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04 EC2에서 프라이빗 RDS로 접속.png",
-   "image_path": "codeit-fs-15/images/40/96b37eebf992-6-04-ec2-to-private-rds.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/96b37eebf992-6-04-ec2-to-private-rds.png",
-   "bytes": 188933,
-   "sha1": "96b37eebf992c7b2b78fcd4bd499faa016853229"
+   "image_path": "codeit-fs-15/images/40/b9fc0343a347-6-04-ec2-to-private-rds.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b9fc0343a347-6-04-ec2-to-private-rds.png",
+   "bytes": 189072,
+   "sha1": "b9fc0343a3475d46e4da0de4a18fed5cd79ea6d7"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-03 S3 스토리지 클래스 고르기.png",
@@ -12006,10 +12006,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02a 루트 사용자가 다루는 범위.png",
-   "image_path": "codeit-fs-15/images/40/983cf91ed701-1-02a-root-user-scope.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/983cf91ed701-1-02a-root-user-scope.png",
-   "bytes": 159953,
-   "sha1": "983cf91ed70131588348005b09b7485a4ff4eac5"
+   "image_path": "codeit-fs-15/images/40/f142efffb34c-1-02a-root-user-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f142efffb34c-1-02a-root-user-scope.png",
+   "bytes": 160043,
+   "sha1": "f142efffb34c24e1d1cb310d72555f1ea1e73f2b"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-02b 암호만 확인하는 로그인.png",
@@ -12188,17 +12188,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-01b AWS에서 빌려 쓰는 인프라 자원.png",
-   "image_path": "codeit-fs-15/images/40/86b3ce535354-1-01b-infrastructure-rented-from-aws.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/86b3ce535354-1-01b-infrastructure-rented-from-aws.png",
-   "bytes": 146804,
-   "sha1": "86b3ce535354766fa01cb93197d54a4a4c0c92d4"
+   "image_path": "codeit-fs-15/images/40/801698aee94d-1-01b-infrastructure-rented-from-aws.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/801698aee94d-1-01b-infrastructure-rented-from-aws.png",
+   "bytes": 146796,
+   "sha1": "801698aee94db0e276a43a843c35fb53c9e20b77"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-01c 골라 조합하는 AWS 서비스.png",
-   "image_path": "codeit-fs-15/images/40/5b24441043e7-1-01c-combining-aws-services.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5b24441043e7-1-01c-combining-aws-services.png",
-   "bytes": 236425,
-   "sha1": "5b24441043e70d42c2c5e595efdf810f96a538cc"
+   "image_path": "codeit-fs-15/images/40/ca34f183d25f-1-01c-combining-aws-services.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ca34f183d25f-1-01c-combining-aws-services.png",
+   "bytes": 236538,
+   "sha1": "ca34f183d25f8df290261051cf647b3ab227300b"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/1-01-console-services-menu",
@@ -12272,17 +12272,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-04d 관리형 서비스에서 나뉘는 책임.png",
-   "image_path": "codeit-fs-15/images/40/979e35c7552c-1-04d-managed-service-responsibility-split.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/979e35c7552c-1-04d-managed-service-responsibility-split.png",
-   "bytes": 217582,
-   "sha1": "979e35c7552cbfa2300124879c9760b3ca486e25"
+   "image_path": "codeit-fs-15/images/40/3e59dfb06837-1-04d-managed-service-responsibility-split.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3e59dfb06837-1-04d-managed-service-responsibility-split.png",
+   "bytes": 217557,
+   "sha1": "3e59dfb06837151fb270e574c9a11bf53db900f5"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05e 리전에 따라 달라지는 것.png",
-   "image_path": "codeit-fs-15/images/40/d06dfacdf6ac-1-05e-what-changes-by-region.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d06dfacdf6ac-1-05e-what-changes-by-region.png",
-   "bytes": 236385,
-   "sha1": "d06dfacdf6ac281442e112eac184329c8c3c521f"
+   "image_path": "codeit-fs-15/images/40/d655c2cccff5-1-05e-what-changes-by-region.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d655c2cccff5-1-05e-what-changes-by-region.png",
+   "bytes": 236401,
+   "sha1": "d655c2cccff5e3fd31592fe7d2989298cf868d67"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/1-06-console-az-list",
@@ -12293,31 +12293,31 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05f 한 AZ에만 둘 때와 여러 AZ에 나눌 때.png",
-   "image_path": "codeit-fs-15/images/40/ed74abff22c0-1-05f-single-az-vs-multi-az.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ed74abff22c0-1-05f-single-az-vs-multi-az.png",
-   "bytes": 294841,
-   "sha1": "ed74abff22c0ac23d94d2a79c49eb0ec2b1701e0"
+   "image_path": "codeit-fs-15/images/40/94b35e4c3c44-1-05f-single-az-vs-multi-az.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/94b35e4c3c44-1-05f-single-az-vs-multi-az.png",
+   "bytes": 294718,
+   "sha1": "94b35e4c3c44c1d39df78aa72236014c72eb019b"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05c Edge Location에서 콘텐츠 전달.png",
-   "image_path": "codeit-fs-15/images/40/bfdb22988677-1-05c-edge-location-delivery.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bfdb22988677-1-05c-edge-location-delivery.png",
-   "bytes": 301598,
-   "sha1": "bfdb2298867702d533dcab2d113b997eee9840a3"
+   "image_path": "codeit-fs-15/images/40/9270c832a437-1-05c-edge-location-delivery.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9270c832a437-1-05c-edge-location-delivery.png",
+   "bytes": 301584,
+   "sha1": "9270c832a437773942a4976e6dffea31ba6b1ad1"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05g 캐시가 없을 때와 있을 때의 왕복.png",
-   "image_path": "codeit-fs-15/images/40/fe51dd4f25ac-1-05g-round-trip-without-and-with-cache.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fe51dd4f25ac-1-05g-round-trip-without-and-with-cache.png",
-   "bytes": 318741,
-   "sha1": "fe51dd4f25acd00f868fb840d146f7c5e85e1624"
+   "image_path": "codeit-fs-15/images/40/1f567c59909c-1-05g-round-trip-without-and-with-cache.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1f567c59909c-1-05g-round-trip-without-and-with-cache.png",
+   "bytes": 318833,
+   "sha1": "1f567c59909c6943b53a5c6841a840f752298e7b"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05h 원본 배치와 전달.png",
-   "image_path": "codeit-fs-15/images/40/85e81569842f-1-05h-origin-placement-and-delivery.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/85e81569842f-1-05h-origin-placement-and-delivery.png",
-   "bytes": 233591,
-   "sha1": "85e81569842f85f02bdb1d421bab970f614bf51a"
+   "image_path": "codeit-fs-15/images/40/80daf1a191df-1-05h-origin-placement-and-delivery.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/80daf1a191df-1-05h-origin-placement-and-delivery.png",
+   "bytes": 233617,
+   "sha1": "80daf1a191df4eda8a4dee885a7fc5e4ceab8711"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-06a 클라우드로 옮겨도 남는 책임.png",
@@ -12398,17 +12398,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-09c BCP가 가정하는 장애 범위.png",
-   "image_path": "codeit-fs-15/images/40/d12b19cc29ef-1-09c-failure-scope-assumed-by-bcp.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d12b19cc29ef-1-09c-failure-scope-assumed-by-bcp.png",
-   "bytes": 212308,
-   "sha1": "d12b19cc29efee040afaa8c8a08c1c47338a65c2"
+   "image_path": "codeit-fs-15/images/40/a95800052bb3-1-09c-failure-scope-assumed-by-bcp.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a95800052bb3-1-09c-failure-scope-assumed-by-bcp.png",
+   "bytes": 212266,
+   "sha1": "a95800052bb3009c2328961ccb5272361b3c9fd4"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-09d 다른 리전에 준비한 DR 환경.png",
-   "image_path": "codeit-fs-15/images/40/357be2e830a5-1-09d-dr-environment-in-another-region.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/357be2e830a5-1-09d-dr-environment-in-another-region.png",
-   "bytes": 193913,
-   "sha1": "357be2e830a5627529aa0f0db170c4fa4abed45f"
+   "image_path": "codeit-fs-15/images/40/657db86ff51f-1-09d-dr-environment-in-another-region.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/657db86ff51f-1-09d-dr-environment-in-another-region.png",
+   "bytes": 193809,
+   "sha1": "657db86ff51fb8396e3fe3c20a0bac5827a64802"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-01a 4장 네트워크에 놓는 EC2 인스턴스.png",
@@ -12433,10 +12433,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-02b EC2와 함께 설계하는 네트워크·저장소·권한.png",
-   "image_path": "codeit-fs-15/images/40/571c291f25ff-5-02b-network-storage-permissions-designed-with-ec2.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/571c291f25ff-5-02b-network-storage-permissions-designed-with-ec2.png",
-   "bytes": 216996,
-   "sha1": "571c291f25ff2035c6d412c904c7de30e8e5a779"
+   "image_path": "codeit-fs-15/images/40/b11284a8b6fb-5-02b-network-storage-permissions-designed-with-ec2.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b11284a8b6fb-5-02b-network-storage-permissions-designed-with-ec2.png",
+   "bytes": 217354,
+   "sha1": "b11284a8b6fbcde2e4c69a44d8b1637dfd7fd794"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-03a 같은 AMI로 시작한 인스턴스.png",
@@ -12517,17 +12517,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-05a 보안 그룹을 통과해도 남는 로그인 단계.png",
-   "image_path": "codeit-fs-15/images/40/57adfbff7a16-5-05a-login-step-after-security-group.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/57adfbff7a16-5-05a-login-step-after-security-group.png",
-   "bytes": 193717,
-   "sha1": "57adfbff7a16c4bebcaf85b76b636baf8418bbfd"
+   "image_path": "codeit-fs-15/images/40/7b26d1b599f0-5-05a-login-step-after-security-group.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7b26d1b599f0-5-05a-login-step-after-security-group.png",
+   "bytes": 193672,
+   "sha1": "7b26d1b599f011006c4f8096aa7f2a82393ed572"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-05b 키 페어로 하는 로그인.png",
-   "image_path": "codeit-fs-15/images/40/5735b0c1a98f-5-05b-login-with-key-pair.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5735b0c1a98f-5-05b-login-with-key-pair.png",
-   "bytes": 237947,
-   "sha1": "5735b0c1a98fa6574ba62460b68a7fda7f0b3d27"
+   "image_path": "codeit-fs-15/images/40/b708552bc179-5-05b-login-with-key-pair.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b708552bc179-5-05b-login-with-key-pair.png",
+   "bytes": 237858,
+   "sha1": "b708552bc1791e6575d89d3d83b3291051b4d3fa"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-05c 키 알고리즘과 인스턴스 운영체제.png",
@@ -12573,10 +12573,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06c 자동 퍼블릭 IP와 Elastic IP.png",
-   "image_path": "codeit-fs-15/images/40/e9c882733d36-5-06c-auto-public-ip-vs-elastic-ip.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e9c882733d36-5-06c-auto-public-ip-vs-elastic-ip.png",
-   "bytes": 258690,
-   "sha1": "e9c882733d363df5d299890e4ccd2590ee1e6e27"
+   "image_path": "codeit-fs-15/images/40/8feae125f03e-5-06c-auto-public-ip-vs-elastic-ip.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8feae125f03e-5-06c-auto-public-ip-vs-elastic-ip.png",
+   "bytes": 258606,
+   "sha1": "8feae125f03e574a3a54c09a2564eea13d2d4b72"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/5-06-console-elastic-ip",
@@ -12594,38 +12594,38 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06e 접속 상황별 인바운드 소스.png",
-   "image_path": "codeit-fs-15/images/40/79f9c6f25385-5-06e-inbound-source-by-access-case.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/79f9c6f25385-5-06e-inbound-source-by-access-case.png",
-   "bytes": 298802,
-   "sha1": "79f9c6f25385faf82dafcdfec6f26d5bc36b086f"
+   "image_path": "codeit-fs-15/images/40/472105c68567-5-06e-inbound-source-by-access-case.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/472105c68567-5-06e-inbound-source-by-access-case.png",
+   "bytes": 298392,
+   "sha1": "472105c6856769aed789a1901f2af935bdbb7f39"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06f EIC Endpoint로 여는 SSH 경로.png",
-   "image_path": "codeit-fs-15/images/40/e53a0bd0b9bd-5-06f-ssh-path-via-eic-endpoint.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e53a0bd0b9bd-5-06f-ssh-path-via-eic-endpoint.png",
-   "bytes": 255329,
-   "sha1": "e53a0bd0b9bd727b30c007c01e9f7b70e026e108"
+   "image_path": "codeit-fs-15/images/40/d7b2f2a63161-5-06f-ssh-path-via-eic-endpoint.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d7b2f2a63161-5-06f-ssh-path-via-eic-endpoint.png",
+   "bytes": 255466,
+   "sha1": "d7b2f2a63161144d57c7f44ba8c8b6d26678a726"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06g Session Manager 세션 경로.png",
-   "image_path": "codeit-fs-15/images/40/37c0587cc6a3-5-06g-session-manager-session-path.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/37c0587cc6a3-5-06g-session-manager-session-path.png",
-   "bytes": 235963,
-   "sha1": "37c0587cc6a3777d80c7448e37a70ac5f92ee538"
+   "image_path": "codeit-fs-15/images/40/a4aa68dff34b-5-06g-session-manager-session-path.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a4aa68dff34b-5-06g-session-manager-session-path.png",
+   "bytes": 235769,
+   "sha1": "a4aa68dff34b844491407cd37d7e46a6272f0afe"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06h 인스턴스 프로파일로 붙이는 역할.png",
-   "image_path": "codeit-fs-15/images/40/ba329c28d610-5-06h-role-attached-via-instance-profile.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ba329c28d610-5-06h-role-attached-via-instance-profile.png",
-   "bytes": 263484,
-   "sha1": "ba329c28d61027e4f86da7607d81940af28e06db"
+   "image_path": "codeit-fs-15/images/40/744401c80356-5-06h-role-attached-via-instance-profile.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/744401c80356-5-06h-role-attached-via-instance-profile.png",
+   "bytes": 263387,
+   "sha1": "744401c80356cd99572d1bdaf66dedf391c3b4f2"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-06i 직접 SSH 명령이 가리키는 곳.png",
-   "image_path": "codeit-fs-15/images/40/e35d0ea4d293-5-06i-where-direct-ssh-command-points.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e35d0ea4d293-5-06i-where-direct-ssh-command-points.png",
-   "bytes": 247352,
-   "sha1": "e35d0ea4d293c09d3f211c13a5770516268f342a"
+   "image_path": "codeit-fs-15/images/40/fdb5dd884be4-5-06i-where-direct-ssh-command-points.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fdb5dd884be4-5-06i-where-direct-ssh-command-points.png",
+   "bytes": 247107,
+   "sha1": "fdb5dd884be4dc7f34241211ca584f111ddde9b4"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-09a 중지와 종료 뒤 남는 요금.png",
@@ -12671,10 +12671,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-02b IAM이 확인하는 AWS API 요청.png",
-   "image_path": "codeit-fs-15/images/40/34ca5c1b3104-3-02b-iam-checks-aws-api-request.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/34ca5c1b3104-3-02b-iam-checks-aws-api-request.png",
-   "bytes": 296991,
-   "sha1": "34ca5c1b3104b63177b484b4b58db1759b380b5c"
+   "image_path": "codeit-fs-15/images/40/90c12bd273ab-3-02b-iam-checks-aws-api-request.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/90c12bd273ab-3-02b-iam-checks-aws-api-request.png",
+   "bytes": 297025,
+   "sha1": "90c12bd273ab859275fe3f4a58e5e2df79687473"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-02c EC2에서 RDS로 여는 SQL 연결.png",
@@ -12888,17 +12888,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03a EC2는 서브넷 하나, RDS는 서브넷 묶음.png",
-   "image_path": "codeit-fs-15/images/40/0df8b504da2b-6-03a-ec2-one-subnet-rds-subnet-group.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0df8b504da2b-6-03a-ec2-one-subnet-rds-subnet-group.png",
-   "bytes": 177135,
-   "sha1": "0df8b504da2bc9541a57bf6d5183be7a7c593080"
+   "image_path": "codeit-fs-15/images/40/99fe6bf9b028-6-03a-ec2-one-subnet-rds-subnet-group.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/99fe6bf9b028-6-03a-ec2-one-subnet-rds-subnet-group.png",
+   "bytes": 177004,
+   "sha1": "99fe6bf9b028107f66fc53edf8ea7931bc867857"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03b 프라이빗 서브넷 두 개로 만든 DB Subnet Group.png",
-   "image_path": "codeit-fs-15/images/40/ac56b665a694-6-03b-db-subnet-group-with-two-private-subnets.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ac56b665a694-6-03b-db-subnet-group-with-two-private-subnets.png",
-   "bytes": 249039,
-   "sha1": "ac56b665a6945de1590192f4c5f526ae38bee248"
+   "image_path": "codeit-fs-15/images/40/ecc46562ee48-6-03b-db-subnet-group-with-two-private-subnets.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ecc46562ee48-6-03b-db-subnet-group-with-two-private-subnets.png",
+   "bytes": 249035,
+   "sha1": "ecc46562ee483263f2938763195afeebef9c07a4"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/6-03-console-db-subnet-group",
@@ -12909,10 +12909,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03c 프라이빗 RDS를 이루는 세 설정.png",
-   "image_path": "codeit-fs-15/images/40/01e1c9264810-6-03c-three-settings-of-private-rds.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/01e1c9264810-6-03c-three-settings-of-private-rds.png",
-   "bytes": 321848,
-   "sha1": "01e1c92648104f5615db4d46ec079510cef4b4a3"
+   "image_path": "codeit-fs-15/images/40/a6ebdad91dee-6-03c-three-settings-of-private-rds.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a6ebdad91dee-6-03c-three-settings-of-private-rds.png",
+   "bytes": 321978,
+   "sha1": "a6ebdad91deed6182004bbbac1cf7722bfed0c75"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/6-03-console-connectivity",
@@ -12923,10 +12923,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04a 목적이 다른 두 경로.png",
-   "image_path": "codeit-fs-15/images/40/645cd85c6310-6-04a-two-paths-with-different-purposes.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/645cd85c6310-6-04a-two-paths-with-different-purposes.png",
-   "bytes": 249710,
-   "sha1": "645cd85c6310c387d05d47101b6c236c463cf763"
+   "image_path": "codeit-fs-15/images/40/7affc6f96901-6-04a-two-paths-with-different-purposes.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7affc6f96901-6-04a-two-paths-with-different-purposes.png",
+   "bytes": 250012,
+   "sha1": "7affc6f969012742e73f2ea2d930fe81b9f0b139"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04b 엔드포인트로 연결되는 세 조건.png",
@@ -12937,17 +12937,17 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04c 포트 포워딩이 연결을 전달하는 길.png",
-   "image_path": "codeit-fs-15/images/40/e688c632d3ab-6-04c-port-forwarding-path.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e688c632d3ab-6-04c-port-forwarding-path.png",
-   "bytes": 211931,
-   "sha1": "e688c632d3abc852bc12f52f6506c3cf52a1da26"
+   "image_path": "codeit-fs-15/images/40/54e42eed8077-6-04c-port-forwarding-path.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/54e42eed8077-6-04c-port-forwarding-path.png",
+   "bytes": 212152,
+   "sha1": "54e42eed807755e4b6ccdcfaeb1de56c36ab45ec"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04d 인터넷에 직접 노출한 RDS.png",
-   "image_path": "codeit-fs-15/images/40/4e0ecac9ea56-6-04d-rds-exposed-to-internet.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4e0ecac9ea56-6-04d-rds-exposed-to-internet.png",
-   "bytes": 248279,
-   "sha1": "4e0ecac9ea56869e5292c93f6d61c83ffe8709fb"
+   "image_path": "codeit-fs-15/images/40/c1f81426e476-6-04d-rds-exposed-to-internet.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c1f81426e476-6-04d-rds-exposed-to-internet.png",
+   "bytes": 248406,
+   "sha1": "c1f81426e47677189c076d7469bdfafbb63fc80b"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-01a 관계형 테이블에 넣기 어려운 파일.png",
@@ -12972,10 +12972,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-01d S3 Standard와 EBS의 복제 범위.png",
-   "image_path": "codeit-fs-15/images/40/b57aed4b2907-7-01d-s3-standard-vs-ebs-replication-scope.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b57aed4b2907-7-01d-s3-standard-vs-ebs-replication-scope.png",
-   "bytes": 244161,
-   "sha1": "b57aed4b2907bdabbf93cf12c1cb3282e4263f7c"
+   "image_path": "codeit-fs-15/images/40/fc475b0ffde5-7-01d-s3-standard-vs-ebs-replication-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fc475b0ffde5-7-01d-s3-standard-vs-ebs-replication-scope.png",
+   "bytes": 244150,
+   "sha1": "fc475b0ffde5bfa9d80c616165abbfd5366f3acc"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/7-02-console-bucket-list",
@@ -13042,10 +13042,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-03b 가용 영역 하나가 소실될 때 Standard와 One Zone-IA.png",
-   "image_path": "codeit-fs-15/images/40/b55eb5a2f7f7-7-03b-az-loss-standard-vs-one-zone-ia.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b55eb5a2f7f7-7-03b-az-loss-standard-vs-one-zone-ia.png",
-   "bytes": 248408,
-   "sha1": "b55eb5a2f7f7216a2feb7c3473827c5f572ba55d"
+   "image_path": "codeit-fs-15/images/40/f5a564b81830-7-03b-az-loss-standard-vs-one-zone-ia.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f5a564b81830-7-03b-az-loss-standard-vs-one-zone-ia.png",
+   "bytes": 248113,
+   "sha1": "f5a564b818306800fdd037a27e27192d797e4b2c"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-04a 같은 키로 다시 올릴 때.png",
@@ -13084,10 +13084,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-05a S3 접근 제어 세 요소가 붙는 곳.png",
-   "image_path": "codeit-fs-15/images/40/8723bee9191a-7-05a-where-s3-access-controls-attach.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8723bee9191a-7-05a-where-s3-access-controls-attach.png",
-   "bytes": 152504,
-   "sha1": "8723bee9191a38c7fa8fe6229bff5ea0b401e9ef"
+   "image_path": "codeit-fs-15/images/40/b048eb87d64f-7-05a-where-s3-access-controls-attach.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b048eb87d64f-7-05a-where-s3-access-controls-attach.png",
+   "bytes": 152331,
+   "sha1": "b048eb87d64f295f701e411bfaeb2c0e3756c017"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-05b Public Access Block이 막는 공개 설정 실수.png",
@@ -13105,10 +13105,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-05c 같은 계정과 다른 계정에서 버킷에 접근할 때.png",
-   "image_path": "codeit-fs-15/images/40/4194950fc9e8-7-05c-bucket-access-same-vs-other-account.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4194950fc9e8-7-05c-bucket-access-same-vs-other-account.png",
-   "bytes": 207155,
-   "sha1": "4194950fc9e844a0aa43219f4b926bba090c601a"
+   "image_path": "codeit-fs-15/images/40/c2106eda7d9f-7-05c-bucket-access-same-vs-other-account.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c2106eda7d9f-7-05c-bucket-access-same-vs-other-account.png",
+   "bytes": 206900,
+   "sha1": "c2106eda7d9f8cb05d0733548636dfcd7dc1c9f0"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-console-4-02-01-vpc-create",
