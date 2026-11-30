@@ -11614,10 +11614,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-01 IAM이 사용자마다 권한을 나누는 방식.png",
-   "image_path": "codeit-fs-15/images/40/9f033fb05340-3-01-iam-per-user-permissions.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9f033fb05340-3-01-iam-per-user-permissions.png",
-   "bytes": 128065,
-   "sha1": "9f033fb05340a3eb79dd223262618a1872e96bba"
+   "image_path": "codeit-fs-15/images/40/20e07f9034d6-3-01-iam-per-user-permissions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/20e07f9034d6-3-01-iam-per-user-permissions.png",
+   "bytes": 128960,
+   "sha1": "20e07f9034d6a1de6480bd1c0b7850395c0ecf78"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-02 IAM이 작동하는 웹 서비스 구조.png",
@@ -11628,10 +11628,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-03a 루트 사용자와 IAM 사용자.png",
-   "image_path": "codeit-fs-15/images/40/699c216bb2bc-3-03a-root-and-iam-users.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/699c216bb2bc-3-03a-root-and-iam-users.png",
-   "bytes": 169551,
-   "sha1": "699c216bb2bc446eef71bdb5ecdb31cbfc0b5263"
+   "image_path": "codeit-fs-15/images/40/2a759fb175c9-3-03a-root-and-iam-users.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2a759fb175c9-3-03a-root-and-iam-users.png",
+   "bytes": 170919,
+   "sha1": "2a759fb175c9aa4de01874d8d72c90278fba83fc"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-03b 그룹에 정책을 연결하는 방식.png",
@@ -12657,10 +12657,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-01a 루트 사용자 하나로 일할 때.png",
-   "image_path": "codeit-fs-15/images/40/45b6bfb361bc-3-01a-root-user-only-work.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/45b6bfb361bc-3-01a-root-user-only-work.png",
-   "bytes": 171079,
-   "sha1": "45b6bfb361bc57deee331657a855b087097be458"
+   "image_path": "codeit-fs-15/images/40/b609ed36b2d0-3-01a-root-user-only-work.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b609ed36b2d0-3-01a-root-user-only-work.png",
+   "bytes": 171858,
+   "sha1": "b609ed36b2d00877bb589b3dcf00b327d4210dd0"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/3-01-console-iam-dashboard",
