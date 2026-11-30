@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1952,
+ "count": 1961,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13669,6 +13669,69 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/277767209bc2-6-06a-ssh-tunnel-path.png",
    "bytes": 189743,
    "sha1": "277767209bc2c7880dc357b8abfa9f4752cf6d56"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03a EC2는 서브넷 하나, RDS는 서브넷 묶음.png",
+   "image_path": "codeit-fs-15/images/40/781ab10e139d-6-03a-ec2-one-subnet-rds-group-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/781ab10e139d-6-03a-ec2-one-subnet-rds-group-ko.png",
+   "bytes": 175312,
+   "sha1": "781ab10e139d588987eb13e4e1619d69967c3054"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03b 프라이빗 서브넷 두 개로 만든 DB Subnet Group.png",
+   "image_path": "codeit-fs-15/images/40/b5a9b276b2bb-6-03b-db-subnet-group-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b5a9b276b2bb-6-03b-db-subnet-group-ko.png",
+   "bytes": 246738,
+   "sha1": "b5a9b276b2bb7293857c2bb6acb2e9109e7a5409"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03c 프라이빗 RDS를 이루는 세 설정.png",
+   "image_path": "codeit-fs-15/images/40/d6e62b530353-6-03c-private-rds-three-settings-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d6e62b530353-6-03c-private-rds-three-settings-ko.png",
+   "bytes": 320037,
+   "sha1": "d6e62b530353c9d13e81ed0e8a5a0c9c70a315a3"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04d 인터넷에 직접 노출한 RDS.png",
+   "image_path": "codeit-fs-15/images/40/180f19213dca-6-04d-public-rds-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/180f19213dca-6-04d-public-rds-ko.png",
+   "bytes": 246165,
+   "sha1": "180f19213dca719d406f96b47e154bc2a04effb8"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-02b 콘솔의 폴더와 실제로 저장된 키.png",
+   "image_path": "codeit-fs-15/images/40/4d11ebb96709-7-02b-folder-vs-key-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4d11ebb96709-7-02b-folder-vs-key-ko.png",
+   "bytes": 162188,
+   "sha1": "4d11ebb96709e37cd51f3fb3dc475f0c9aac25e0"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-04c Lifecycle 현재 객체 만료와 Noncurrent Version Expiration.png",
+   "image_path": "codeit-fs-15/images/40/e8ab1cd171b6-7-04c-lifecycle-expiration-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e8ab1cd171b6-7-04c-lifecycle-expiration-ko.png",
+   "bytes": 204383,
+   "sha1": "e8ab1cd171b6ae480b9311c6837361894e590277"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-05a S3 접근 제어 세 요소가 붙는 곳.png",
+   "image_path": "codeit-fs-15/images/40/1211b7e4f0d8-7-05a-access-control-three-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1211b7e4f0d8-7-05a-access-control-three-ko.png",
+   "bytes": 150178,
+   "sha1": "1211b7e4f0d84ad10ba14972b4a2b398d3af0071"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-05b Public Access Block이 막는 공개 설정 실수.png",
+   "image_path": "codeit-fs-15/images/40/af62a2109b91-7-05b-public-access-block-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/af62a2109b91-7-05b-public-access-block-ko.png",
+   "bytes": 267892,
+   "sha1": "af62a2109b9143c61778aaecfc9503926b93eeb7"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-05c 같은 계정과 다른 계정에서 버킷에 접근할 때.png",
+   "image_path": "codeit-fs-15/images/40/f8bc762a07bc-7-05c-same-other-account-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f8bc762a07bc-7-05c-same-other-account-ko.png",
+   "bytes": 203807,
+   "sha1": "f8bc762a07bc212c4f9cf1ebbea3d8c8d802b643"
   }
  ]
 }
