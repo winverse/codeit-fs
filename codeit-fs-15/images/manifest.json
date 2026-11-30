@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1943,
+ "count": 1944,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13606,6 +13606,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/22b0967f67a6-4-03a-network-area-and-host-area.png",
    "bytes": 278837,
    "sha1": "22b0967f67a6d305894058ca260f3a2b67dfd2e2"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/4-03b 브로드캐스트 주소로 보낸 데이터가 닿는 범위.png",
+   "image_path": "codeit-fs-15/images/40/75bd93270cdf-4-03b-broadcast-reach.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/75bd93270cdf-4-03b-broadcast-reach.png",
+   "bytes": 226323,
+   "sha1": "75bd93270cdfe84a124d05ef8ba25e1dbbef7902"
   }
  ]
 }
