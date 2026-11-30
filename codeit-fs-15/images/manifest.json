@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1951,
+ "count": 1952,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13662,6 +13662,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/00798ff297f2-4-13e-security-group-added.png",
    "bytes": 460712,
    "sha1": "00798ff297f226f8e4c910a1610c9411f6a11042"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/6-06a SSH 터널링으로 RDS에 접속하는 경로.png",
+   "image_path": "codeit-fs-15/images/40/277767209bc2-6-06a-ssh-tunnel-path.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/277767209bc2-6-06a-ssh-tunnel-path.png",
+   "bytes": 189743,
+   "sha1": "277767209bc2c7880dc357b8abfa9f4752cf6d56"
   }
  ]
 }
