@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1961,
+ "count": 1963,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13732,6 +13732,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f8bc762a07bc-7-05c-same-other-account-ko.png",
    "bytes": 203807,
    "sha1": "f8bc762a07bc212c4f9cf1ebbea3d8c8d802b643"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/7-07a 콘솔로 만든 버킷.png",
+   "image_path": "codeit-fs-15/images/40/dcbd84482efb-7-07a-console-bucket-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/dcbd84482efb-7-07a-console-bucket-created.png",
+   "bytes": 140674,
+   "sha1": "dcbd84482efb8940779a7b74951f35cf7f3066f1"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/7-07b 객체를 올린 버킷.png",
+   "image_path": "codeit-fs-15/images/40/7f4140f6f1be-7-07b-console-object-uploaded.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7f4140f6f1be-7-07b-console-object-uploaded.png",
+   "bytes": 144501,
+   "sha1": "7f4140f6f1be0beec0305b7f87780ed54b6734d0"
   }
  ]
 }
