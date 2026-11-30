@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1937,
+ "count": 1928,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -9905,13 +9905,6 @@
    "sha1": "18ab0aef1343cc6b3b9f13f9e3c01d8dc4763a64"
   },
   {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-14_14.52.12.png",
-   "image_path": "codeit-fs-15/images/38/1b52949d8a53-aws-original-089.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/1b52949d8a53-aws-original-089.png",
-   "bytes": 48047,
-   "sha1": "1b52949d8a53069a4d827a13183c2230a40d8c05"
-  },
-  {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-14_13.36.19.png",
    "image_path": "codeit-fs-15/images/38/22ec20c993c2-aws-original-077.png",
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/22ec20c993c2-aws-original-077.png",
@@ -9952,20 +9945,6 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/35a0cc0e9030-aws-original-012.png",
    "bytes": 113062,
    "sha1": "35a0cc0e9030ac085da6c64898eec0ca716fe2ec"
-  },
-  {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_14.07.05.png",
-   "image_path": "codeit-fs-15/images/38/368599414343-aws-original-111.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/368599414343-aws-original-111.png",
-   "bytes": 112344,
-   "sha1": "36859941434384d57d9fc5a6762156afedf0dd3e"
-  },
-  {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-14_14.49.37.png",
-   "image_path": "codeit-fs-15/images/38/36c0eb6c738d-aws-original-086.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/36c0eb6c738d-aws-original-086.png",
-   "bytes": 62086,
-   "sha1": "36c0eb6c738de76c05972acba8a96b0c332914af"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-03_14.50.55.png",
@@ -10017,13 +9996,6 @@
    "sha1": "55e6ceb1d6e098c9fb6f5b9ec95f35ebb9c665f5"
   },
   {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_12.22.24.png",
-   "image_path": "codeit-fs-15/images/38/5ab22d220021-aws-original-100.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/5ab22d220021-aws-original-100.png",
-   "bytes": 77047,
-   "sha1": "5ab22d22002114bdaf5921ad07696f99c5e4a573"
-  },
-  {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_23.12.54.png",
    "image_path": "codeit-fs-15/images/38/5abf63685719-aws-original-058.png",
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/5abf63685719-aws-original-058.png",
@@ -10031,25 +10003,11 @@
    "sha1": "5abf636857198cceed7f7ae8a9959f3245a0aefd"
   },
   {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-14_14.44.55.png",
-   "image_path": "codeit-fs-15/images/38/5b69147b7265-aws-original-083.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/5b69147b7265-aws-original-083.png",
-   "bytes": 47667,
-   "sha1": "5b69147b726550fbea6badd89484a0458a8f9052"
-  },
-  {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_22.20.28.png",
    "image_path": "codeit-fs-15/images/38/610f76209305-aws-original-046.png",
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/610f76209305-aws-original-046.png",
    "bytes": 250624,
    "sha1": "610f762093050de4d8b1cdf93ab75c4e4f0409d0"
-  },
-  {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_12.43.35.png",
-   "image_path": "codeit-fs-15/images/38/63bb019f7906-aws-original-104.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/63bb019f7906-aws-original-104.png",
-   "bytes": 58616,
-   "sha1": "63bb019f79065f7486e231d19c3cf01f32984c22"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_17.00.32.png",
@@ -10106,13 +10064,6 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/7165ea2c2f2d-aws-original-074.png",
    "bytes": 185230,
    "sha1": "7165ea2c2f2d712a9426758402913a858b847fb9"
-  },
-  {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_12.46.27.png",
-   "image_path": "codeit-fs-15/images/38/728dbec89b53-aws-original-105.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/728dbec89b53-aws-original-105.png",
-   "bytes": 107771,
-   "sha1": "728dbec89b539910fc43ff687d492ca9eca1ff0c"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_18.16.32.png",
@@ -10225,13 +10176,6 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/904384dc003e-aws-original-094.png",
    "bytes": 64938,
    "sha1": "904384dc003e11bf320103d83aa08f16169920c2"
-  },
-  {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_12.41.09.png",
-   "image_path": "codeit-fs-15/images/38/9355626aa5aa-aws-original-108.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/9355626aa5aa-aws-original-108.png",
-   "bytes": 105802,
-   "sha1": "9355626aa5aa193ff30e87f28c83f9e93b235587"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-13_15.04.32.png",
@@ -10428,13 +10372,6 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/cdff6c620cd8-aws-original-036.png",
    "bytes": 1212052,
    "sha1": "cdff6c620cd8af2f127dcfc9f25806c46cd6e418"
-  },
-  {
-   "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-15_14.17.02.png",
-   "image_path": "codeit-fs-15/images/38/ce28b9fd6164-aws-original-101.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/38/ce28b9fd6164-aws-original-101.png",
-   "bytes": 75016,
-   "sha1": "ce28b9fd6164f5440f32736cb6a0bcf601ec98bf"
   },
   {
    "source_path": "references/raw/notion/36.클라우드와 AWS 기본기/36 클라우드와 AWS 기본기/스크린샷_2026-04-05_11.47.47.png",
