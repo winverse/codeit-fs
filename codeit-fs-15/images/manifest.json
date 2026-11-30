@@ -12083,10 +12083,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02a 프리픽스 길이와 서브넷 마스크.png",
-   "image_path": "codeit-fs-15/images/40/724655d56a48-2-02a-prefix-length-and-subnet-mask.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/724655d56a48-2-02a-prefix-length-and-subnet-mask.png",
-   "bytes": 174526,
-   "sha1": "724655d56a488cad8bc52d2ae460e62c3d568fd3"
+   "image_path": "codeit-fs-15/images/40/0a6ec5b03b86-2-02a-prefix-length-and-subnet-mask.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0a6ec5b03b86-2-02a-prefix-length-and-subnet-mask.png",
+   "bytes": 176852,
+   "sha1": "0a6ec5b03b861ae3998ed94abda5598d8ebfed79"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-02b 프리픽스 25로 나눈 두 서브넷.png",
