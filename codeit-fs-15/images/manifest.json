@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1936,
+ "count": 1937,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -11537,10 +11537,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05a 여러 권역에 있는 리전.png",
-   "image_path": "codeit-fs-15/images/40/6515d161af67-1-05a-regions-in-separate-areas.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6515d161af67-1-05a-regions-in-separate-areas.png",
-   "bytes": 149748,
-   "sha1": "6515d161af67badcad4adb3c96ddfa2295ddbc5a"
+   "image_path": "codeit-fs-15/images/40/3e7b4a85775d-1-05a-regions-in-separate-areas.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3e7b4a85775d-1-05a-regions-in-separate-areas.png",
+   "bytes": 296516,
+   "sha1": "3e7b4a85775dd874e41f34a4685432dd5670dfcf"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/1-05b 서울 리전 안의 여러 AZ.png",
@@ -13557,6 +13557,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ea0cb75df130-aws-original-101.png",
    "bytes": 64624,
    "sha1": "ea0cb75df130cae476cc94e433df4f7e6f6e62c1"
+  },
+  {
+   "source_path": "masked-from:codeit-fs-15/images/38/6a245470b4bc-aws-original-030.png",
+   "image_path": "codeit-fs-15/images/40/9768227050be-aws-original-030.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9768227050be-aws-original-030.png",
+   "bytes": 181302,
+   "sha1": "9768227050be3f4e245a724be33fd3eb16735675"
   }
  ]
 }
