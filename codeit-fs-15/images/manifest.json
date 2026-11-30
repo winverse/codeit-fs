@@ -12692,10 +12692,10 @@
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/3-03b 그룹에 정책을 연결하는 방식.png",
-   "image_path": "codeit-fs-15/images/40/af166542f824-3-03b-attach-policy-to-group.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/af166542f824-3-03b-attach-policy-to-group.png",
-   "bytes": 204609,
-   "sha1": "af166542f82451a3c8245ca63d8b7e840bae062a"
+   "image_path": "codeit-fs-15/images/40/9fcb0757a3e9-3-03b-attach-policy-to-group.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9fcb0757a3e9-3-03b-attach-policy-to-group.png",
+   "bytes": 406213,
+   "sha1": "9fcb0757a3e9a1253e46bf28213fea1ed4bf78ab"
   },
   {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/3-03-console-group-create-form",
