@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1935,
+ "count": 1937,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13550,6 +13550,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6242bca0c114-aws-original-062.png",
    "bytes": 32506,
    "sha1": "6242bca0c114088ee704744299d796b6c620ceee"
+  },
+  {
+   "source_path": "capture://docs.aws.amazon.com@2026-11-30/aws-cli-install-macos",
+   "image_path": "codeit-fs-15/images/40/47c334e0879b-aws-cli-install-macos.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/47c334e0879b-aws-cli-install-macos.png",
+   "bytes": 108089,
+   "sha1": "47c334e0879bdafa00ba2899b5baa8b4a658d638"
+  },
+  {
+   "source_path": "capture://docs.aws.amazon.com@2026-11-30/aws-cli-install-windows",
+   "image_path": "codeit-fs-15/images/40/f05fa3633189-aws-cli-install-windows.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f05fa3633189-aws-cli-install-windows.png",
+   "bytes": 99758,
+   "sha1": "f05fa3633189eb75df49e84d55125747eaa3d166"
   }
  ]
 }
