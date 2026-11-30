@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1940,
+ "count": 1942,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13585,6 +13585,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e88f7fb5ab55-3-04a-same-code-per-stack.png",
    "bytes": 305929,
    "sha1": "e88f7fb5ab556ab02a2640ff282ec54d88f987ad"
+  },
+  {
+   "source_path": "courses/42.AI를 활용하기 위해 알아야 할 것들/검증/2026-12-01/삽화/3-01a 소프트웨어 1.0·2.0·3.0.png",
+   "image_path": "codeit-fs-15/images/42/22edb3f5678b-3-01a-software-1-2-3.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/42/22edb3f5678b-3-01a-software-1-2-3.png",
+   "bytes": 293500,
+   "sha1": "22edb3f5678b0e6e91aa237e50f3ae90a0d4f1f6"
+  },
+  {
+   "source_path": "courses/42.AI를 활용하기 위해 알아야 할 것들/검증/2026-12-01/삽화/3-01b 바이브 코딩에서 에이전틱 엔지니어링까지.png",
+   "image_path": "codeit-fs-15/images/42/0efa95198907-3-01b-vibe-to-agentic-engineering.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/42/0efa95198907-3-01b-vibe-to-agentic-engineering.png",
+   "bytes": 376974,
+   "sha1": "0efa9519890736e58a58e4bee6dd729649877c49"
   }
  ]
 }
