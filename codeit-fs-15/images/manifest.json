@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 1966,
+ "count": 2018,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13767,6 +13767,370 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/23327a5ba6c4-7-04c-lifecycle-versioning-ko.png",
    "bytes": 204473,
    "sha1": "23327a5ba6c41aa24135b184c27a2175a6b1a2f4"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-4-15-destroy-confirm",
+   "image_path": "codeit-fs-15/images/40/36bbf456efa3-pulumi-4-15-destroy-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/36bbf456efa3-pulumi-4-15-destroy-confirm.png",
+   "bytes": 34551,
+   "sha1": "36bbf456efa347942313b27e8218fe4ff6a60c99"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-4-15-destroy-deleted",
+   "image_path": "codeit-fs-15/images/40/bfcab43b25db-pulumi-4-15-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bfcab43b25db-pulumi-4-15-destroy-deleted.png",
+   "bytes": 129060,
+   "sha1": "bfcab43b25db369b33dea67396bc8bbc82e157f0"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-4-15-preview",
+   "image_path": "codeit-fs-15/images/40/dbfa3c90b340-pulumi-4-15-preview.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/dbfa3c90b340-pulumi-4-15-preview.png",
+   "bytes": 101019,
+   "sha1": "dbfa3c90b34009c5bc67d34e5fb38c5704f9ca63"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-4-15-up-confirm",
+   "image_path": "codeit-fs-15/images/40/8e29fd49d83d-pulumi-4-15-up-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8e29fd49d83d-pulumi-4-15-up-confirm.png",
+   "bytes": 34546,
+   "sha1": "8e29fd49d83d890701f3ae7e199191444803f768"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-4-15-up-created",
+   "image_path": "codeit-fs-15/images/40/e6e51de52078-pulumi-4-15-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e6e51de52078-pulumi-4-15-up-created.png",
+   "bytes": 124370,
+   "sha1": "e6e51de52078901be833e1f30c09c453a5fb2ef8"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-5-12-destroy-confirm",
+   "image_path": "codeit-fs-15/images/40/7f2cf477761c-pulumi-5-12-destroy-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7f2cf477761c-pulumi-5-12-destroy-confirm.png",
+   "bytes": 34526,
+   "sha1": "7f2cf477761c64aa6f4dfc28448032d02341ee69"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-5-12-destroy-deleted",
+   "image_path": "codeit-fs-15/images/40/01d6970e9504-pulumi-5-12-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/01d6970e9504-pulumi-5-12-destroy-deleted.png",
+   "bytes": 193050,
+   "sha1": "01d6970e95044bad7388d97c72eb81a01feba2a6"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-5-12-preview",
+   "image_path": "codeit-fs-15/images/40/9ad3408d294c-pulumi-5-12-preview.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9ad3408d294c-pulumi-5-12-preview.png",
+   "bytes": 156070,
+   "sha1": "9ad3408d294c68e136daf59d27fa19bba27bbda0"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-5-12-ssm-check",
+   "image_path": "codeit-fs-15/images/40/d886d58cc59a-pulumi-5-12-ssm-check.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d886d58cc59a-pulumi-5-12-ssm-check.png",
+   "bytes": 141752,
+   "sha1": "d886d58cc59a2155bfa3512e271a9ba34f5ff39f"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-5-12-ssm-start",
+   "image_path": "codeit-fs-15/images/40/b4e3c7fc7018-pulumi-5-12-ssm-start.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b4e3c7fc7018-pulumi-5-12-ssm-start.png",
+   "bytes": 35042,
+   "sha1": "b4e3c7fc70183f30b5ac56b3d9e0425a67e5a094"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-5-12-up-confirm",
+   "image_path": "codeit-fs-15/images/40/a22f0c3ae40b-pulumi-5-12-up-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a22f0c3ae40b-pulumi-5-12-up-confirm.png",
+   "bytes": 34751,
+   "sha1": "a22f0c3ae40b232117ee1c2f70ef67a5e252e2a0"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-5-12-up-created",
+   "image_path": "codeit-fs-15/images/40/9f3834febc77-pulumi-5-12-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9f3834febc77-pulumi-5-12-up-created.png",
+   "bytes": 196072,
+   "sha1": "9f3834febc7736c1c094f2a1eb8ffc72454c5f19"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-destroy-confirm",
+   "image_path": "codeit-fs-15/images/40/7c1b714ba4d0-pulumi-6-09-destroy-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7c1b714ba4d0-pulumi-6-09-destroy-confirm.png",
+   "bytes": 34588,
+   "sha1": "7c1b714ba4d0ad7ccf81a2740be09167b65e96c7"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-destroy-deleted",
+   "image_path": "codeit-fs-15/images/40/15a50d124660-pulumi-6-09-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/15a50d124660-pulumi-6-09-destroy-deleted.png",
+   "bytes": 248458,
+   "sha1": "15a50d124660367cb0abacb6e913c5f4b92394d1"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-dnf",
+   "image_path": "codeit-fs-15/images/40/9f328d31b66d-pulumi-6-09-dnf.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9f328d31b66d-pulumi-6-09-dnf.png",
+   "bytes": 132949,
+   "sha1": "9f328d31b66dda993c8980ad248df4d9030596f3"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-preview",
+   "image_path": "codeit-fs-15/images/40/47f8ecd909b1-pulumi-6-09-preview.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/47f8ecd909b1-pulumi-6-09-preview.png",
+   "bytes": 206211,
+   "sha1": "47f8ecd909b197cf49ac1fd5c3a2f4ebab568866"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-psql-memos",
+   "image_path": "codeit-fs-15/images/40/143516990aa0-pulumi-6-09-psql-memos.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/143516990aa0-pulumi-6-09-psql-memos.png",
+   "bytes": 82299,
+   "sha1": "143516990aa0eb1a8afa6d6d0ec75e24fdd943fa"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-psql-version",
+   "image_path": "codeit-fs-15/images/40/b7a6ba82eb8a-pulumi-6-09-psql-version.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b7a6ba82eb8a-pulumi-6-09-psql-version.png",
+   "bytes": 107417,
+   "sha1": "b7a6ba82eb8a004bba2824f052a09d13b87efed1"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-ssm-start",
+   "image_path": "codeit-fs-15/images/40/39604095b8c0-pulumi-6-09-ssm-start.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/39604095b8c0-pulumi-6-09-ssm-start.png",
+   "bytes": 46942,
+   "sha1": "39604095b8c01add0a76a0e23db1fdb4e558fad1"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-up-confirm",
+   "image_path": "codeit-fs-15/images/40/19beee2c67ad-pulumi-6-09-up-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/19beee2c67ad-pulumi-6-09-up-confirm.png",
+   "bytes": 34762,
+   "sha1": "19beee2c67adb92fa69401f273b1259f550b5805"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-6-09-up-created",
+   "image_path": "codeit-fs-15/images/40/12befd834f96-pulumi-6-09-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/12befd834f96-pulumi-6-09-up-created.png",
+   "bytes": 264202,
+   "sha1": "12befd834f960c4120b0994658d70f02cee02019"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-08-preview",
+   "image_path": "codeit-fs-15/images/40/e3d45b762697-pulumi-7-08-preview.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e3d45b762697-pulumi-7-08-preview.png",
+   "bytes": 79752,
+   "sha1": "e3d45b7626978d951068415803f0f76223bd5634"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-08-up-confirm",
+   "image_path": "codeit-fs-15/images/40/a8c8888cc429-pulumi-7-08-up-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a8c8888cc429-pulumi-7-08-up-confirm.png",
+   "bytes": 34581,
+   "sha1": "a8c8888cc4290a930e02952af554052e7a585237"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-08-up-created",
+   "image_path": "codeit-fs-15/images/40/40acf90ddc45-pulumi-7-08-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/40acf90ddc45-pulumi-7-08-up-created.png",
+   "bytes": 101301,
+   "sha1": "40acf90ddc4579aeabb7280395fb17c776664caf"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-08-versioning",
+   "image_path": "codeit-fs-15/images/40/fd9297647c32-pulumi-7-08-versioning.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fd9297647c32-pulumi-7-08-versioning.png",
+   "bytes": 31463,
+   "sha1": "fd9297647c32fe93e95ef55daed793b4329d22a1"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-08-versions",
+   "image_path": "codeit-fs-15/images/40/c54ed58c72c7-pulumi-7-08-versions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/c54ed58c72c7-pulumi-7-08-versions.png",
+   "bytes": 241131,
+   "sha1": "c54ed58c72c75eac680968ae280c3de608255a62"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-09-destroy-confirm",
+   "image_path": "codeit-fs-15/images/40/8af05a44abaf-pulumi-7-09-destroy-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8af05a44abaf-pulumi-7-09-destroy-confirm.png",
+   "bytes": 34406,
+   "sha1": "8af05a44abaf91e416b766b128e47e70e39b384f"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-09-destroy-deleted",
+   "image_path": "codeit-fs-15/images/40/bf068551dc11-pulumi-7-09-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bf068551dc11-pulumi-7-09-destroy-deleted.png",
+   "bytes": 262266,
+   "sha1": "bf068551dc1113d08cb816199ef041a0a1c7a0ef"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-09-preview",
+   "image_path": "codeit-fs-15/images/40/4467ed3538a9-pulumi-7-09-preview.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4467ed3538a9-pulumi-7-09-preview.png",
+   "bytes": 179463,
+   "sha1": "4467ed3538a90e6893c91d0200397d00ad50e396"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-09-s3",
+   "image_path": "codeit-fs-15/images/40/3bd23ee4049b-pulumi-7-09-s3.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3bd23ee4049b-pulumi-7-09-s3.png",
+   "bytes": 137153,
+   "sha1": "3bd23ee4049bea6261aaa9f87be7cbd338d6a105"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-09-ssm-start",
+   "image_path": "codeit-fs-15/images/40/b4e3c7fc7018-pulumi-7-09-ssm-start.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b4e3c7fc7018-pulumi-7-09-ssm-start.png",
+   "bytes": 35042,
+   "sha1": "b4e3c7fc70183f30b5ac56b3d9e0425a67e5a094"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-09-up-confirm",
+   "image_path": "codeit-fs-15/images/40/4eafdf87aa93-pulumi-7-09-up-confirm.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4eafdf87aa93-pulumi-7-09-up-confirm.png",
+   "bytes": 38880,
+   "sha1": "4eafdf87aa936b87da60e98fbe3e0fdb889402a8"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-7-09-up-created",
+   "image_path": "codeit-fs-15/images/40/8d5c5d68f01f-pulumi-7-09-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8d5c5d68f01f-pulumi-7-09-up-created.png",
+   "bytes": 231595,
+   "sha1": "8d5c5d68f01fd3532045b220caf37504644289fb"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-vpc-console-4-15-01-vpc",
+   "image_path": "codeit-fs-15/images/40/0876ae4c9c76-aws-vpc-console-4-15-01-vpc.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0876ae4c9c76-aws-vpc-console-4-15-01-vpc.png",
+   "bytes": 113945,
+   "sha1": "0876ae4c9c768c7d41fcbac2e40520bfb2d6e0ec"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-vpc-console-4-15-02-subnets",
+   "image_path": "codeit-fs-15/images/40/a944c0ffae78-aws-vpc-console-4-15-02-subnets.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a944c0ffae78-aws-vpc-console-4-15-02-subnets.png",
+   "bytes": 154136,
+   "sha1": "a944c0ffae78336479604b56cfd783a33d400659"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-vpc-console-4-15-03-route-tables",
+   "image_path": "codeit-fs-15/images/40/1f24e43885bf-aws-vpc-console-4-15-03-route-tables.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1f24e43885bf-aws-vpc-console-4-15-03-route-tables.png",
+   "bytes": 128589,
+   "sha1": "1f24e43885bf6979d5e8b665747b018e9e73e128"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-vpc-console-4-15-04-igw",
+   "image_path": "codeit-fs-15/images/40/35368c5ca039-aws-vpc-console-4-15-04-igw.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/35368c5ca039-aws-vpc-console-4-15-04-igw.png",
+   "bytes": 117910,
+   "sha1": "35368c5ca039e747d97a8d5e5a9075cc7626db9a"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-ec2-console-5-12-01-instances",
+   "image_path": "codeit-fs-15/images/40/669a8cbbdbd1-aws-ec2-console-5-12-01-instances.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/669a8cbbdbd1-aws-ec2-console-5-12-01-instances.png",
+   "bytes": 161782,
+   "sha1": "669a8cbbdbd161a9406e684e25d4dc79cab2d1b8"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-ec2-console-5-11-storage",
+   "image_path": "codeit-fs-15/images/40/a34a8f4a6bb6-aws-ec2-console-5-11-storage.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a34a8f4a6bb6-aws-ec2-console-5-11-storage.png",
+   "bytes": 24823,
+   "sha1": "a34a8f4a6bb649b39166a046aab92e19d1a6b9e2"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-rds-console-6-07-01-engine",
+   "image_path": "codeit-fs-15/images/40/caa3cf81d47f-aws-rds-console-6-07-01-engine.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/caa3cf81d47f-aws-rds-console-6-07-01-engine.png",
+   "bytes": 77510,
+   "sha1": "caa3cf81d47f4ed6eff2e19740c268d60715aa7f"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-rds-console-6-07-02-instance-storage",
+   "image_path": "codeit-fs-15/images/40/55a9cabf262d-aws-rds-console-6-07-02-instance-storage.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/55a9cabf262d-aws-rds-console-6-07-02-instance-storage.png",
+   "bytes": 63373,
+   "sha1": "55a9cabf262d641c4bdb7e7c929181d9bea63b9d"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-rds-console-6-07-03-connectivity",
+   "image_path": "codeit-fs-15/images/40/6490649af5fb-aws-rds-console-6-07-03-connectivity.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6490649af5fb-aws-rds-console-6-07-03-connectivity.png",
+   "bytes": 136644,
+   "sha1": "6490649af5fb7913f1bd69110579f406bbdede10"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-rds-console-6-07-04-additional",
+   "image_path": "codeit-fs-15/images/40/904b1986c5f2-aws-rds-console-6-07-04-additional.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/904b1986c5f2-aws-rds-console-6-07-04-additional.png",
+   "bytes": 78014,
+   "sha1": "904b1986c5f27afdc22aa9c2ea3d30a502855f98"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-s3-console-7-05-bpa-four",
+   "image_path": "codeit-fs-15/images/40/a3d5f1c58ac9-aws-s3-console-7-05-bpa-four.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a3d5f1c58ac9-aws-s3-console-7-05-bpa-four.png",
+   "bytes": 141384,
+   "sha1": "a3d5f1c58ac9701d68f07de9009c4d91a8bf7dc4"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-s3-console-7-07-02b-created",
+   "image_path": "codeit-fs-15/images/40/9250f656f4d3-aws-s3-console-7-07-02b-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9250f656f4d3-aws-s3-console-7-07-02b-created.png",
+   "bytes": 69979,
+   "sha1": "9250f656f4d329bedbcbd4a26809dd7ef51a5097"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-s3-console-7-07-02c-bucket-list",
+   "image_path": "codeit-fs-15/images/40/1328caa8c6fb-aws-s3-console-7-07-02c-bucket-list.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1328caa8c6fb-aws-s3-console-7-07-02c-bucket-list.png",
+   "bytes": 52460,
+   "sha1": "1328caa8c6fbbc886e0ccaeb83e4ca436efa71e6"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-s3-console-7-07-03b-upload-success",
+   "image_path": "codeit-fs-15/images/40/584f196538c4-aws-s3-console-7-07-03b-upload-success.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/584f196538c4-aws-s3-console-7-07-03b-upload-success.png",
+   "bytes": 50855,
+   "sha1": "584f196538c47c5248a8a64c9bfbe3d62ef276e1"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/4-15a Pulumi로 배포한 VPC 네트워크.png",
+   "image_path": "codeit-fs-15/images/40/e6b0d4b9d86d-4-15a-pulumi-vpc-network.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e6b0d4b9d86d-4-15a-pulumi-vpc-network.png",
+   "bytes": 377605,
+   "sha1": "e6b0d4b9d86d31d81c06d7e140700da0f648c807"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/5-12a Pulumi로 EC2까지 배포한 구성.png",
+   "image_path": "codeit-fs-15/images/40/64696beed3a1-5-12a-pulumi-ec2.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/64696beed3a1-5-12a-pulumi-ec2.png",
+   "bytes": 457818,
+   "sha1": "64696beed3a18848c8419f8abf98557839b70f49"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/6-09a Pulumi로 프라이빗 RDS까지 배포한 구성.png",
+   "image_path": "codeit-fs-15/images/40/a91edd6b1dc2-6-09a-pulumi-private-rds.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a91edd6b1dc2-6-09a-pulumi-private-rds.png",
+   "bytes": 544191,
+   "sha1": "a91edd6b1dc2b2d88fbabcf06ea3e1d6f36d35c9"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/7-08a Pulumi로 만든 S3 버킷.png",
+   "image_path": "codeit-fs-15/images/40/9fca710c6fad-7-08a-pulumi-s3-bucket.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9fca710c6fad-7-08a-pulumi-s3-bucket.png",
+   "bytes": 271535,
+   "sha1": "9fca710c6fade9b2222dff61c51f1b9294334103"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/7-09a EC2가 S3에 접근하도록 배포한 구성.png",
+   "image_path": "codeit-fs-15/images/40/cbadb813466b-7-09a-pulumi-ec2-s3-access.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/cbadb813466b-7-09a-pulumi-ec2-s3-access.png",
+   "bytes": 508920,
+   "sha1": "cbadb813466bc8e73db8800770393f64363ddb95"
   }
  ]
 }
