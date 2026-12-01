@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2022,
+ "count": 2023,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14159,6 +14159,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f96e6c2fb0f7-4-01a-overall-architecture-ch7.png",
    "bytes": 528235,
    "sha1": "f96e6c2fb0f7ae48c2422af6289d39984cffeb26"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-01/pulumi-4-15-destroy-deleted-stack-rm-notice",
+   "image_path": "codeit-fs-15/images/40/6728ff7edc77-pulumi-4-15-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6728ff7edc77-pulumi-4-15-destroy-deleted.png",
+   "bytes": 169467,
+   "sha1": "6728ff7edc771846fa5bb60541e5a13c89dda98b"
   }
  ]
 }
