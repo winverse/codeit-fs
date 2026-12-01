@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2023,
+ "count": 2037,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14166,6 +14166,104 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6728ff7edc77-pulumi-4-15-destroy-deleted.png",
    "bytes": 169467,
    "sha1": "6728ff7edc771846fa5bb60541e5a13c89dda98b"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-01e 네트워크 영역과 호스트 영역.png",
+   "image_path": "codeit-fs-15/images/40/b7e0395041cc-2-01e-network-and-host-portions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b7e0395041cc-2-01e-network-and-host-portions.png",
+   "bytes": 186206,
+   "sha1": "b7e0395041cc65490ea9372f537a572bb44a6dba"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 4장.png",
+   "image_path": "codeit-fs-15/images/40/faec3a40dda3-4-01a-overall-architecture-ch4.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/faec3a40dda3-4-01a-overall-architecture-ch4.png",
+   "bytes": 552531,
+   "sha1": "faec3a40dda374d837552c2a58defe0914d865a0"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 5장.png",
+   "image_path": "codeit-fs-15/images/40/033494b58da3-4-01a-overall-architecture-ch5.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/033494b58da3-4-01a-overall-architecture-ch5.png",
+   "bytes": 553515,
+   "sha1": "033494b58da3fb7094477473b4fbae22e1edddc7"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 6장.png",
+   "image_path": "codeit-fs-15/images/40/9c62d1ff2eaa-4-01a-overall-architecture-ch6.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9c62d1ff2eaa-4-01a-overall-architecture-ch6.png",
+   "bytes": 537226,
+   "sha1": "9c62d1ff2eaa25ace4e143661f33a21cc63fbfaa"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-29/삽화/4-01a 4~7장 전체 구성 7장.png",
+   "image_path": "codeit-fs-15/images/40/7b6c21d7bd31-4-01a-overall-architecture-ch7.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7b6c21d7bd31-4-01a-overall-architecture-ch7.png",
+   "bytes": 528267,
+   "sha1": "7b6c21d7bd31ca1b64c25941d26f9afe438b76bb"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/4-13e 보안 그룹까지 만든 VPC.png",
+   "image_path": "codeit-fs-15/images/40/9a853e403d99-4-13e-security-group-added.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9a853e403d99-4-13e-security-group-added.png",
+   "bytes": 454080,
+   "sha1": "9a853e403d99540607e764508b1900fb50e4e334"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/4-15a Pulumi로 배포한 VPC 네트워크.png",
+   "image_path": "codeit-fs-15/images/40/2baa62bb7017-4-15a-pulumi-vpc-network.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2baa62bb7017-4-15a-pulumi-vpc-network.png",
+   "bytes": 398441,
+   "sha1": "2baa62bb7017f2275d17807699766aa0bbfdc14b"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-06-01-default-vpc-mask-fix-2026-12-01",
+   "image_path": "codeit-fs-15/images/40/4841179a683b-aws-vpc-2-06-01-default-vpc.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/4841179a683b-aws-vpc-2-06-01-default-vpc.png",
+   "bytes": 112183,
+   "sha1": "4841179a683b08f3674711f26cd1c006addab0f6"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-09-01-vpc-dns-settings-mask-fix-2026-12-01",
+   "image_path": "codeit-fs-15/images/40/1591b7704397-aws-vpc-2-09-01-vpc-dns-settings.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1591b7704397-aws-vpc-2-09-01-vpc-dns-settings.png",
+   "bytes": 87706,
+   "sha1": "1591b770439748e25888178d1714c3a1c11b628f"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-console-4-02-02-vpc-dns-before-mask-fix-2026-12-01",
+   "image_path": "codeit-fs-15/images/40/a2df4e08d02b-aws-vpc-console-4-02-02-vpc-dns-before.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a2df4e08d02b-aws-vpc-console-4-02-02-vpc-dns-before.png",
+   "bytes": 96652,
+   "sha1": "a2df4e08d02b5a5157030dbbc134cf32f989770e"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-console-4-02-12-private-subnet-rt-mask-fix-2026-12-01",
+   "image_path": "codeit-fs-15/images/40/fb3267fcef03-aws-vpc-console-4-02-12-private-subnet-rt.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fb3267fcef03-aws-vpc-console-4-02-12-private-subnet-rt.png",
+   "bytes": 99389,
+   "sha1": "fb3267fcef0358675d76327cd723776d6e16b827"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-vpc-console-4-15-02-subnets-mask-fix-2026-12-01",
+   "image_path": "codeit-fs-15/images/40/1da382a9d659-aws-vpc-console-4-15-02-subnets.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1da382a9d659-aws-vpc-console-4-15-02-subnets.png",
+   "bytes": 150925,
+   "sha1": "1da382a9d659fc66fe5b36e459d8aa918039ba30"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-vpc-console-4-15-03-route-tables-mask-fix-2026-12-01",
+   "image_path": "codeit-fs-15/images/40/51cc5c46f455-aws-vpc-console-4-15-03-route-tables.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/51cc5c46f455-aws-vpc-console-4-15-03-route-tables.png",
+   "bytes": 126015,
+   "sha1": "51cc5c46f455084c1d6e9fa77f91e9cb6d67d969"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-vpc-console-4-15-04-igw-mask-fix-2026-12-01",
+   "image_path": "codeit-fs-15/images/40/9949e02c5ca9-aws-vpc-console-4-15-04-igw.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9949e02c5ca9-aws-vpc-console-4-15-04-igw.png",
+   "bytes": 114647,
+   "sha1": "9949e02c5ca9baf29dfb01d4d15de7a8f23a9f01"
   }
  ]
 }
