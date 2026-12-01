@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2037,
+ "count": 2038,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14264,6 +14264,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9949e02c5ca9-aws-vpc-console-4-15-04-igw.png",
    "bytes": 114647,
    "sha1": "9949e02c5ca9baf29dfb01d4d15de7a8f23a9f01"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/2-05b 인바운드 규칙과 아웃바운드 규칙.png",
+   "image_path": "codeit-fs-15/images/40/f3333b90005c-2-05b-inbound-outbound-rules.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f3333b90005c-2-05b-inbound-outbound-rules.png",
+   "bytes": 80665,
+   "sha1": "f3333b90005ca87430e4ade9d430748b58b5d651"
   }
  ]
 }
