@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2057,
+ "count": 2058,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14404,6 +14404,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/51fe0fe17e9d-6-09a-pulumi-private-rds.png",
    "bytes": 535672,
    "sha1": "51fe0fe17e9d446401ae2df0e2cf62d6bb9ccaab"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-ec2-console-5-09-05-summary-cancel#crop=0,0,410,398",
+   "image_path": "codeit-fs-15/images/40/98cea2043617-5-01-console-launch-summary.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/98cea2043617-5-01-console-launch-summary.png",
+   "bytes": 25469,
+   "sha1": "98cea2043617cba34cd5477bbf2340b97b86ee94"
   }
  ]
 }
