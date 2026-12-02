@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2038,
+ "count": 2057,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14271,6 +14271,139 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f3333b90005c-2-05b-inbound-outbound-rules.png",
    "bytes": 80665,
    "sha1": "f3333b90005ca87430e4ade9d430748b58b5d651"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/6-09-destroy-deleted.png",
+   "image_path": "codeit-fs-15/images/40/16756a6f0d62-pulumi-6-09-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/16756a6f0d62-pulumi-6-09-destroy-deleted.png",
+   "bytes": 295040,
+   "sha1": "16756a6f0d621ba0ad7134b99007783818af6e52"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/5-12-destroy-deleted.png",
+   "image_path": "codeit-fs-15/images/40/e02bd2e58a20-pulumi-5-12-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e02bd2e58a20-pulumi-5-12-destroy-deleted.png",
+   "bytes": 237061,
+   "sha1": "e02bd2e58a20108130465bb006923770457d9697"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/6-09-psql-version.png",
+   "image_path": "codeit-fs-15/images/40/74632a61ea3f-pulumi-6-09-psql-version.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/74632a61ea3f-pulumi-6-09-psql-version.png",
+   "bytes": 109628,
+   "sha1": "74632a61ea3f3988f1515622e778eb62c5b92c70"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/6-09-databases-masked.png",
+   "image_path": "codeit-fs-15/images/40/100f92da08cc-aws-rds-6-06-01-databases-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/100f92da08cc-aws-rds-6-06-01-databases-masked.png",
+   "bytes": 57793,
+   "sha1": "100f92da08cce24e185f7ab61309707c184ec19c"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/5-12-up-created.png",
+   "image_path": "codeit-fs-15/images/40/5c8ce643f872-pulumi-5-12-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5c8ce643f872-pulumi-5-12-up-created.png",
+   "bytes": 196256,
+   "sha1": "5c8ce643f87207d749388d467c81f0c87b77c875"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/2b05136c6bb7-5-05-console-create-key-pair.png",
+   "image_path": "codeit-fs-15/images/40/a5a8f102418f-5-05-console-create-key-pair.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a5a8f102418f-5-05-console-create-key-pair.png",
+   "bytes": 48512,
+   "sha1": "a5a8f102418fae4dc2048b866daf6bdb5c1eaa7d"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/3206ca642fd6-aws-ec2-console-5-09-01-ami-type.png",
+   "image_path": "codeit-fs-15/images/40/a2c976fac6c9-aws-ec2-console-5-09-01-ami-type.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a2c976fac6c9-aws-ec2-console-5-09-01-ami-type.png",
+   "bytes": 161852,
+   "sha1": "a2c976fac6c9310d7f027c3fe1fd6f9bfda9bfd0"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/59503e387cf5-5-04-console-storage-root.png",
+   "image_path": "codeit-fs-15/images/40/10563270baeb-5-04-console-storage-root.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/10563270baeb-5-04-console-storage-root.png",
+   "bytes": 55521,
+   "sha1": "10563270baeb549de26e56cfe064a21d8e216a66"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/bd6686a6992d-5-04-console-storage-notation.png",
+   "image_path": "codeit-fs-15/images/40/48d550fe84ee-5-04-console-storage-notation.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/48d550fe84ee-5-04-console-storage-notation.png",
+   "bytes": 55566,
+   "sha1": "48d550fe84eea9f180ba728d186f6d9e5da18d2e"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/c31cf9e77004-aws-ec2-console-5-09-02-key-pair.png",
+   "image_path": "codeit-fs-15/images/40/39fbe82ea025-aws-ec2-console-5-09-02-key-pair.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/39fbe82ea025-aws-ec2-console-5-09-02-key-pair.png",
+   "bytes": 20597,
+   "sha1": "39fbe82ea02532eda24d5804bfc57ddb13417c77"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/c64319de6523-5-06-console-subnet-auto-assign-ip.png",
+   "image_path": "codeit-fs-15/images/40/084795189ee7-5-06-console-subnet-auto-assign-ip.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/084795189ee7-5-06-console-subnet-auto-assign-ip.png",
+   "bytes": 126070,
+   "sha1": "084795189ee762dff0ba43092761f6146cd45354"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-02/pulumi-7-09-destroy-deleted-stack-rm-notice",
+   "image_path": "codeit-fs-15/images/40/7a9f9ef1fbbb-pulumi-7-09-destroy-deleted.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/7a9f9ef1fbbb-pulumi-7-09-destroy-deleted.png",
+   "bytes": 304807,
+   "sha1": "7a9f9ef1fbbb08d15a5d908233917c95cbfe7c87"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-02a 가상화 계층과 관리 책임.png",
+   "image_path": "codeit-fs-15/images/40/3d3b61bbba2a-5-02a-virtualization-layer-and-management-responsibility.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3d3b61bbba2a-5-02a-virtualization-layer-and-management-responsibility.png",
+   "bytes": 158165,
+   "sha1": "3d3b61bbba2a9d589f614671c1104cf1005c1ab6"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/5-09a 중지와 종료 뒤 남는 요금.png",
+   "image_path": "codeit-fs-15/images/40/d2842c7053ae-5-09a-charges-left-after-stop-and-terminate.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/d2842c7053ae-5-09a-charges-left-after-stop-and-terminate.png",
+   "bytes": 277378,
+   "sha1": "d2842c7053ae5be35660be4a6dbfbdb8f70690f8"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/5-12a Pulumi로 EC2까지 배포한 구성.png",
+   "image_path": "codeit-fs-15/images/40/cf627fb64a12-5-12a-pulumi-ec2.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/cf627fb64a12-5-12a-pulumi-ec2.png",
+   "bytes": 453005,
+   "sha1": "cf627fb64a129fb94dbdde935c049e328003ee04"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-01a EC2에 PostgreSQL을 직접 설치할 때.png",
+   "image_path": "codeit-fs-15/images/40/2b050e475e65-6-01a-postgresql-installed-on-ec2.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2b050e475e65-6-01a-postgresql-installed-on-ec2.png",
+   "bytes": 204098,
+   "sha1": "2b050e475e6566949bd3135cbde122a2719e018a"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-01b Amazon RDS를 쓸 때.png",
+   "image_path": "codeit-fs-15/images/40/52c13662817d-6-01b-using-amazon-rds.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/52c13662817d-6-01b-using-amazon-rds.png",
+   "bytes": 264126,
+   "sha1": "52c13662817da9744f5b7b29da77af4828e732a8"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-03a EC2는 서브넷 하나, RDS는 서브넷 묶음.png",
+   "image_path": "codeit-fs-15/images/40/b48c991f232f-6-03a-ec2-one-subnet-rds-group-ko.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b48c991f232f-6-03a-ec2-one-subnet-rds-group-ko.png",
+   "bytes": 174513,
+   "sha1": "b48c991f232f7c66d189c0ac7d634f5286c75f17"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/6-09a Pulumi로 프라이빗 RDS까지 배포한 구성.png",
+   "image_path": "codeit-fs-15/images/40/51fe0fe17e9d-6-09a-pulumi-private-rds.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/51fe0fe17e9d-6-09a-pulumi-private-rds.png",
+   "bytes": 535672,
+   "sha1": "51fe0fe17e9d446401ae2df0e2cf62d6bb9ccaab"
   }
  ]
 }
