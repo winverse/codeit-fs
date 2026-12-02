@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2058,
+ "count": 2060,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14411,6 +14411,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/98cea2043617-5-01-console-launch-summary.png",
    "bytes": 25469,
    "sha1": "98cea2043617cba34cd5477bbf2340b97b86ee94"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-01b Amazon RDS를 쓸 때.png",
+   "image_path": "codeit-fs-15/images/40/bf8f74417090-6-01b-using-amazon-rds.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bf8f74417090-6-01b-using-amazon-rds.png",
+   "bytes": 271412,
+   "sha1": "bf8f7441709063a6a3cdd7119352b39c1ded4ffc"
+  },
+  {
+   "source_path": "crop://codeit-fs-15/images/40/ef047ef94b19-aws-original-095-masked.png#830,0,1660,162",
+   "image_path": "codeit-fs-15/images/40/837d6edfbca1-aws-original-095-masked.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/837d6edfbca1-aws-original-095-masked.png",
+   "bytes": 19448,
+   "sha1": "837d6edfbca15bd22cc3dcdf097878de195f41f5"
   }
  ]
 }
