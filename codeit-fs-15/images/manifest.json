@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2093,
+ "count": 2100,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14656,6 +14656,55 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/56c1ec86c783-7-06a-presigned-url-flow.png",
    "bytes": 205694,
    "sha1": "56c1ec86c783365bff6e1808fe407d8278dbf3f1"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-04/6-01-console-additional-config",
+   "image_path": "codeit-fs-15/images/40/cdbb1a7b4d65-6-01-console-additional-config.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/cdbb1a7b4d65-6-01-console-additional-config.png",
+   "bytes": 12299,
+   "sha1": "cdbb1a7b4d65a9f9d1893a22648b0e868535c826"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-04/6-01-console-backup",
+   "image_path": "codeit-fs-15/images/40/a4069d8b3191-6-01-console-backup.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a4069d8b3191-6-01-console-backup.png",
+   "bytes": 43325,
+   "sha1": "a4069d8b3191233e1dae7042b6abc56983c0ea49"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-04/6-01-console-minor-upgrade",
+   "image_path": "codeit-fs-15/images/40/a8607177c50e-6-01-console-minor-upgrade.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a8607177c50e-6-01-console-minor-upgrade.png",
+   "bytes": 45685,
+   "sha1": "a8607177c50e05b1a7c9378864c64b12ebfa06bd"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-04/6-02-console-instance-class",
+   "image_path": "codeit-fs-15/images/40/540eefe97d1e-6-02-console-instance-class.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/540eefe97d1e-6-02-console-instance-class.png",
+   "bytes": 38755,
+   "sha1": "540eefe97d1e5347edf36d5344015e5464c8d048"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-01d S3 Standard와 EBS의 복제 범위.png",
+   "image_path": "codeit-fs-15/images/40/193a98ad3ffb-7-01d-s3-standard-vs-ebs-replication-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/193a98ad3ffb-7-01d-s3-standard-vs-ebs-replication-scope.png",
+   "bytes": 249388,
+   "sha1": "193a98ad3ffb11fd267cc9e4e6ecf7dd239ee1ae"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-03b 가용 영역 하나가 소실될 때 Standard와 One Zone-IA.png",
+   "image_path": "codeit-fs-15/images/40/53c5c5fde56e-7-03b-az-loss-standard-ia-vs-one-zone-ia.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/53c5c5fde56e-7-03b-az-loss-standard-ia-vs-one-zone-ia.png",
+   "bytes": 250604,
+   "sha1": "53c5c5fde56eb1707e7b333201dc777032f96c37"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/7-03 S3 스토리지 클래스 고르기.png",
+   "image_path": "codeit-fs-15/images/40/cac42a4acbff-7-03-choosing-s3-storage-class.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/cac42a4acbff-7-03-choosing-s3-storage-class.png",
+   "bytes": 378437,
+   "sha1": "cac42a4acbffcf89c9178c3c2ff37ec97067c215"
   }
  ]
 }
