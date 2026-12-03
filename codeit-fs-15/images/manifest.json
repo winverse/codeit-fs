@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2062,
+ "count": 2066,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14439,6 +14439,34 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5cb70e3b0e8b-pulumi-7-09-s3.png",
    "bytes": 136144,
    "sha1": "5cb70e3b0e8b9fc2465695ee4ba1b57a600872b6"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-03/pulumi-7-08-up-created",
+   "image_path": "codeit-fs-15/images/40/8c83ec3585f5-pulumi-7-08-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/8c83ec3585f5-pulumi-7-08-up-created.png",
+   "bytes": 87040,
+   "sha1": "8c83ec3585f5ea7f5177ba1b322b3669c1d0c94b"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-03/pulumi-7-08-versions",
+   "image_path": "codeit-fs-15/images/40/831077ea138c-pulumi-7-08-versions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/831077ea138c-pulumi-7-08-versions.png",
+   "bytes": 212562,
+   "sha1": "831077ea138c903b1645c59b30e950b6b90c0d01"
+  },
+  {
+   "source_path": "capture://console.aws.amazon.com@2026-12-03/aws-s3-7-08-object-versions",
+   "image_path": "codeit-fs-15/images/40/03e2664be874-aws-s3-7-08-object-versions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/03e2664be874-aws-s3-7-08-object-versions.png",
+   "bytes": 65570,
+   "sha1": "03e2664be87435b707b7944d4d5f4cc6ccd36ea8"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-03/pulumi-7-09-up-created",
+   "image_path": "codeit-fs-15/images/40/5601665e55af-pulumi-7-09-up-created.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/5601665e55af-pulumi-7-09-up-created.png",
+   "bytes": 208667,
+   "sha1": "5601665e55afe9f20053966eb9405df1870122c3"
   }
  ]
 }
