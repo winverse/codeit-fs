@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2081,
+ "count": 2084,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14572,6 +14572,27 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/22ae86ba59c9-pulumi-6-09-pf-close.png",
    "bytes": 106603,
    "sha1": "22ae86ba59c90060b346b9023deb00187b2ee31c"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-25/삽화/6-04a 목적이 다른 두 경로.png",
+   "image_path": "codeit-fs-15/images/40/6d12777ed351-6-04a-two-paths-with-different-purposes.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/6d12777ed351-6-04a-two-paths-with-different-purposes.png",
+   "bytes": 240337,
+   "sha1": "6d12777ed351891918ec6a70f08d76424a1fe790"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/6-04c 포트 포워딩 터널을 만드는 세 연결.png",
+   "image_path": "codeit-fs-15/images/40/bc7c4d0b4625-6-04c-port-forwarding-three-connections.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/bc7c4d0b4625-6-04c-port-forwarding-three-connections.png",
+   "bytes": 382693,
+   "sha1": "bc7c4d0b4625b623661dfa279161478596e9866a"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/6-04f 데이터베이스 클라이언트가 있는 곳.png",
+   "image_path": "codeit-fs-15/images/40/1a1f9560d00d-6-04f-db-client-location.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1a1f9560d00d-6-04f-db-client-location.png",
+   "bytes": 289861,
+   "sha1": "1a1f9560d00d29ef582c6fc0d6fcb59031e87f4a"
   }
  ]
 }
