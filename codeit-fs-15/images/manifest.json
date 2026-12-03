@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2078,
+ "count": 2081,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14551,6 +14551,27 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/45b9ba5bd1c5-aws-rds-console-6-07-additional-appdb.png",
    "bytes": 130584,
    "sha1": "45b9ba5bd1c533082fe9e16cdd29caecd678ed25"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-04/pulumi-6-09-pf-start",
+   "image_path": "codeit-fs-15/images/40/2cf9a18fc4fd-pulumi-6-09-pf-start.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2cf9a18fc4fd-pulumi-6-09-pf-start.png",
+   "bytes": 79918,
+   "sha1": "2cf9a18fc4fd0bcac4f4a8723ae43b9154140799"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-04/pulumi-6-09-pf-psql",
+   "image_path": "codeit-fs-15/images/40/ca5cedddb4b7-pulumi-6-09-pf-psql.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ca5cedddb4b7-pulumi-6-09-pf-psql.png",
+   "bytes": 81801,
+   "sha1": "ca5cedddb4b7736d67e81fd6324819b33feeed2d"
+  },
+  {
+   "source_path": "capture://terminal@2026-12-04/pulumi-6-09-pf-close",
+   "image_path": "codeit-fs-15/images/40/22ae86ba59c9-pulumi-6-09-pf-close.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/22ae86ba59c9-pulumi-6-09-pf-close.png",
+   "bytes": 106603,
+   "sha1": "22ae86ba59c90060b346b9023deb00187b2ee31c"
   }
  ]
 }
