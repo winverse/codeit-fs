@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2072,
+ "count": 2075,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14509,6 +14509,27 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/3a25b3ec29c6-pulumi-6-09-psql-version-aarch64.png",
    "bytes": 96007,
    "sha1": "3a25b3ec29c65ffb689919f82b815ca1350c0050"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/6-04f 데이터베이스 클라이언트가 있는 곳.png",
+   "image_path": "codeit-fs-15/images/40/a3f5f4130a91-6-04f-db-client-location.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a3f5f4130a91-6-04f-db-client-location.png",
+   "bytes": 289859,
+   "sha1": "a3f5f4130a918b21016e2d5f256375740154d585"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/6-04e 로컬 포트를 입구로 하는 터널.png",
+   "image_path": "codeit-fs-15/images/40/f0efed309cb1-6-04e-local-port-tunnel.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/f0efed309cb1-6-04e-local-port-tunnel.png",
+   "bytes": 173776,
+   "sha1": "f0efed309cb17388998b248a904ac083abbd5727"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/6-04c 포트 포워딩 터널을 만드는 세 연결.png",
+   "image_path": "codeit-fs-15/images/40/b96bafdfc284-6-04c-port-forwarding-three-connections.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b96bafdfc284-6-04c-port-forwarding-three-connections.png",
+   "bytes": 369099,
+   "sha1": "b96bafdfc28422871c221250cb5c285931203082"
   }
  ]
 }
