@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2115,
+ "count": 2099,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -13300,62 +13300,6 @@
    "sha1": "2115a73a8a2d2275fdccf243b8a2f7bf69e9b4ab"
   },
   {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-01-bucket-name",
-   "image_path": "codeit-fs-15/images/40/be8df0019547-aws-s3-console-7-07-01-bucket-name.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/be8df0019547-aws-s3-console-7-07-01-bucket-name.png",
-   "bytes": 98098,
-   "sha1": "be8df001954747ceebe8cc753e43b1db6f19a5af"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-02-bpa-versioning",
-   "image_path": "codeit-fs-15/images/40/fea143ea6e72-aws-s3-console-7-07-02-bpa-versioning.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/fea143ea6e72-aws-s3-console-7-07-02-bpa-versioning.png",
-   "bytes": 173099,
-   "sha1": "fea143ea6e72114f4be689f28b5ac108fac2772c"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-03-upload",
-   "image_path": "codeit-fs-15/images/40/a6193c86545d-aws-s3-console-7-07-03-upload.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a6193c86545d-aws-s3-console-7-07-03-upload.png",
-   "bytes": 73941,
-   "sha1": "a6193c86545de01d99ee88d9174e5699e1d00e33"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-04a-object-overview",
-   "image_path": "codeit-fs-15/images/40/a99377539d4b-aws-s3-console-7-07-04a-object-overview.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/a99377539d4b-aws-s3-console-7-07-04a-object-overview.png",
-   "bytes": 109270,
-   "sha1": "a99377539d4bbd5b2cb789f1c6ec7e44a2545e4a"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-04b-object-overview",
-   "image_path": "codeit-fs-15/images/40/91ea40107e3f-aws-s3-console-7-07-04b-object-overview.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/91ea40107e3f-aws-s3-console-7-07-04b-object-overview.png",
-   "bytes": 20718,
-   "sha1": "91ea40107e3fa2d2bd19f144b498b40f63686192"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-05-access-denied",
-   "image_path": "codeit-fs-15/images/40/92698902b89b-aws-s3-console-7-07-05-access-denied.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/92698902b89b-aws-s3-console-7-07-05-access-denied.png",
-   "bytes": 31633,
-   "sha1": "92698902b89be39749bf5b9147d0960944e58c70"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-06-delete-object",
-   "image_path": "codeit-fs-15/images/40/2fd496800173-aws-s3-console-7-07-06-delete-object.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/2fd496800173-aws-s3-console-7-07-06-delete-object.png",
-   "bytes": 60069,
-   "sha1": "2fd49680017376e5745e7d951758c90a0395f4cc"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-s3-console-7-07-07-delete-bucket",
-   "image_path": "codeit-fs-15/images/40/31c13df83a6e-aws-s3-console-7-07-07-delete-bucket.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/31c13df83a6e-aws-s3-console-7-07-07-delete-bucket.png",
-   "bytes": 63096,
-   "sha1": "31c13df83a6e5bf59750c222cbffc43251a66c2a"
-  },
-  {
    "source_path": "capture://console.aws.amazon.com@2026-11-29/aws-vpc-2-06-01-default-vpc",
    "image_path": "codeit-fs-15/images/40/ed0f418ad500-aws-vpc-2-06-01-default-vpc.png",
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/ed0f418ad500-aws-vpc-2-06-01-default-vpc.png",
@@ -14077,27 +14021,6 @@
    "sha1": "a3d5f1c58ac9701d68f07de9009c4d91a8bf7dc4"
   },
   {
-   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-s3-console-7-07-02b-created",
-   "image_path": "codeit-fs-15/images/40/9250f656f4d3-aws-s3-console-7-07-02b-created.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/9250f656f4d3-aws-s3-console-7-07-02b-created.png",
-   "bytes": 69979,
-   "sha1": "9250f656f4d329bedbcbd4a26809dd7ef51a5097"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-s3-console-7-07-02c-bucket-list",
-   "image_path": "codeit-fs-15/images/40/1328caa8c6fb-aws-s3-console-7-07-02c-bucket-list.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1328caa8c6fb-aws-s3-console-7-07-02c-bucket-list.png",
-   "bytes": 52460,
-   "sha1": "1328caa8c6fbbc886e0ccaeb83e4ca436efa71e6"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-12-01/aws-s3-console-7-07-03b-upload-success",
-   "image_path": "codeit-fs-15/images/40/584f196538c4-aws-s3-console-7-07-03b-upload-success.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/584f196538c4-aws-s3-console-7-07-03b-upload-success.png",
-   "bytes": 50855,
-   "sha1": "584f196538c47c5248a8a64c9bfbe3d62ef276e1"
-  },
-  {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-11-30/삽화/4-15a Pulumi로 배포한 VPC 네트워크.png",
    "image_path": "codeit-fs-15/images/40/e6b0d4b9d86d-4-15a-pulumi-vpc-network.png",
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/e6b0d4b9d86d-4-15a-pulumi-vpc-network.png",
@@ -14614,41 +14537,6 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b388de7812ec-aws-s3-console-presign-dialog.png",
    "bytes": 112576,
    "sha1": "b388de7812ecdd1ca58363d3df27afb76dfde6af"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-12-04/aws-s3-console-presign-menu",
-   "image_path": "codeit-fs-15/images/40/0550008fc13e-aws-s3-console-presign-menu.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/0550008fc13e-aws-s3-console-presign-menu.png",
-   "bytes": 113586,
-   "sha1": "0550008fc13e805939c84cbd32a6b77213802c4f"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-12-04/aws-s3-console-presign-dialog-2min",
-   "image_path": "codeit-fs-15/images/40/32b371be1921-aws-s3-console-presign-dialog-2min.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/32b371be1921-aws-s3-console-presign-dialog-2min.png",
-   "bytes": 136425,
-   "sha1": "32b371be19218c0727537317d51da2d6a1649667"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-12-04/aws-s3-console-presign-created",
-   "image_path": "codeit-fs-15/images/40/1e625161025d-aws-s3-console-presign-created.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/1e625161025d-aws-s3-console-presign-created.png",
-   "bytes": 40814,
-   "sha1": "1e625161025d11f35615fafdd8e246a46d84b428"
-  },
-  {
-   "source_path": "capture://console.aws.amazon.com@2026-12-04/aws-s3-console-presign-expired",
-   "image_path": "codeit-fs-15/images/40/b32cbb45e1b0-aws-s3-console-presign-expired.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/b32cbb45e1b0-aws-s3-console-presign-expired.png",
-   "bytes": 47297,
-   "sha1": "b32cbb45e1b05cf81c54d2782a96ddab15abd611"
-  },
-  {
-   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/7-06a 미리 서명된 URL로 객체 하나를 잠깐 여는 흐름.png",
-   "image_path": "codeit-fs-15/images/40/17acf30ebf9f-7-06a-presigned-url-flow.png",
-   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/17acf30ebf9f-7-06a-presigned-url-flow.png",
-   "bytes": 205367,
-   "sha1": "17acf30ebf9f455230c957a08fa416dd20065b98"
   },
   {
    "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/7-06a 미리 서명된 URL로 객체 하나를 잠깐 여는 흐름.png",
