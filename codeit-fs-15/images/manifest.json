@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2092,
+ "count": 2093,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14649,6 +14649,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/17acf30ebf9f-7-06a-presigned-url-flow.png",
    "bytes": 205367,
    "sha1": "17acf30ebf9f455230c957a08fa416dd20065b98"
+  },
+  {
+   "source_path": "courses/40.클라우드와 AWS 기본기/검증/2026-12-04/삽화/7-06a 미리 서명된 URL로 객체 하나를 잠깐 여는 흐름.png",
+   "image_path": "codeit-fs-15/images/40/56c1ec86c783-7-06a-presigned-url-flow.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/40/56c1ec86c783-7-06a-presigned-url-flow.png",
+   "bytes": 205694,
+   "sha1": "56c1ec86c783365bff6e1808fe407d8278dbf3f1"
   }
  ]
 }
