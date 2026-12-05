@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2192,
+ "count": 2198,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15349,6 +15349,48 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/016548c6d8b6-2-05a-fixture-value-only-centered.png",
    "bytes": 110414,
    "sha1": "016548c6d8b60a0aee5840397cf8f65fcc8455a8"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/7-01a HTTP 통합 테스트가 가리는 상태 기본값 결함.png",
+   "image_path": "codeit-fs-15/images/41/5eb5593efc09-7-01a-integration-test-hides-status-default-bug-wide.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5eb5593efc09-7-01a-integration-test-hides-status-default-bug-wide.png",
+   "bytes": 331908,
+   "sha1": "5eb5593efc09b3dd668c59730b73f4945ff0c7f4"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/7-01b E2E 테스트가 드러내는 상태 기본값 결함.png",
+   "image_path": "codeit-fs-15/images/41/f1df682aa969-7-01b-e2e-test-reveals-status-default-bug-wide.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/f1df682aa969-7-01b-e2e-test-reveals-status-default-bug-wide.png",
+   "bytes": 312000,
+   "sha1": "f1df682aa969bddaacbf1131457f43d794d7cba5"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-05 서비스가 넘긴 인자를 호출 기록으로 확인하는 길.png",
+   "image_path": "codeit-fs-15/images/41/48211ad0c5fe-2-05-call-record-argument-check-compact.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/48211ad0c5fe-2-05-call-record-argument-check-compact.png",
+   "bytes": 427691,
+   "sha1": "48211ad0c5fe44cbf2e7f530ddb05d1d27d3ea1e"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-05 mockResolvedValue로 정한 값이 테스트와 서비스를 오가는 길.png",
+   "image_path": "codeit-fs-15/images/41/89fdc8863187-2-05-mock-resolved-value-path-compact.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/89fdc8863187-2-05-mock-resolved-value-path-compact.png",
+   "bytes": 427366,
+   "sha1": "89fdc88631871de9d0589c2e877adc2dc2aa5441"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-01d describe 본문에서 만든 stub을 함께 쓰는 테스트.png",
+   "image_path": "codeit-fs-15/images/41/7e369cc92f5b-3-01d-tests-share-stub-from-describe-body-wide.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/7e369cc92f5b-3-01d-tests-share-stub-from-describe-body-wide.png",
+   "bytes": 318740,
+   "sha1": "7e369cc92f5b9e056d139a5e623c835bd72b5cf4"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-01e beforeEach에서 테스트마다 만드는 stub.png",
+   "image_path": "codeit-fs-15/images/41/2cebff0a150f-3-01e-beforeeach-makes-stub-per-test-wide.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/2cebff0a150f-3-01e-beforeeach-makes-stub-per-test-wide.png",
+   "bytes": 342681,
+   "sha1": "2cebff0a150f54d5eb32fdb8b69d59b29e9eac3b"
   }
  ]
 }
