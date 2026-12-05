@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2138,
+ "count": 2146,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14971,6 +14971,62 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/ade7218c99a6-7-01-status-default-bug-integration-vs-e2e.png",
    "bytes": 496604,
    "sha1": "ade7218c99a6ab32b98f215aaf2d8379f5823a5b"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-07 조건이 다르면 테스트를 나눈다.png",
+   "image_path": "codeit-fs-15/images/41/f7951f6961b2-2-07-split-tests-by-condition.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/f7951f6961b2-2-07-split-tests-by-condition.png",
+   "bytes": 339193,
+   "sha1": "f7951f6961b251855378488358e02d57d7a45334"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-05 서비스 테스트 코드의 흐름과 의존성 주입.png",
+   "image_path": "codeit-fs-15/images/41/c0a3c325e3bd-2-05-di-constructor-vs-direct-new.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/c0a3c325e3bd-2-05-di-constructor-vs-direct-new.png",
+   "bytes": 269642,
+   "sha1": "c0a3c325e3bde98c636b103ec56999e321878715"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03 mock이 남긴 호출 기록을 확인하는 순서.png",
+   "image_path": "codeit-fs-15/images/41/816003c71335-2-03-mock-call-record-sequence.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/816003c71335-2-03-mock-call-record-sequence.png",
+   "bytes": 240698,
+   "sha1": "816003c71335aba4a6443668b85131dfe58b7149"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/6-03 clearMocks와 restoreMocks가 테스트 전에 하는 일.png",
+   "image_path": "codeit-fs-15/images/41/56afb853c85c-3-03-clearmocks-and-restoremocks-before-each-test.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/56afb853c85c-3-03-clearmocks-and-restoremocks-before-each-test.png",
+   "bytes": 288469,
+   "sha1": "56afb853c85c63518f62e30debbbf1c4a2ba8331"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-01 describe 본문과 테스트마다 실행되는 코드.png",
+   "image_path": "codeit-fs-15/images/41/9cde179d8bcc-3-01-describe-body-and-code-run-per-test.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/9cde179d8bcc-3-01-describe-body-and-code-run-per-test.png",
+   "bytes": 430871,
+   "sha1": "9cde179d8bcc708456955aa3641b2dac7b62eb0c"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03 stub과 mock이 값을 주고받는 방향.png",
+   "image_path": "codeit-fs-15/images/41/b288f138002b-2-03-stub-mock-direction.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/b288f138002b-2-03-stub-mock-direction.png",
+   "bytes": 443277,
+   "sha1": "b288f138002b4e08b68dd25fd232277b6b8d1f32"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02 실제 앱과 테스트 앱의 객체 연결.png",
+   "image_path": "codeit-fs-15/images/41/64d924843a2f-4-02-real-app-vs-test-app-object-wiring.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/64d924843a2f-4-02-real-app-vs-test-app-object-wiring.png",
+   "bytes": 724789,
+   "sha1": "64d924843a2f351475a3e70fe491a37769153b7d"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/5-03 실제 db와 deep mock 대역의 호출 사슬.png",
+   "image_path": "codeit-fs-15/images/41/2780c6ac574c-5-03-deep-mock-call-chain.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/2780c6ac574c-5-03-deep-mock-call-chain.png",
+   "bytes": 528199,
+   "sha1": "2780c6ac574c160a251095f57377a56acbd0ab5a"
   }
  ]
 }
