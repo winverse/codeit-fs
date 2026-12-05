@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2156,
+ "count": 2163,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15097,6 +15097,55 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/18aa6243b2f8-2-07b-disallowed-status-change-test.png",
    "bytes": 130007,
    "sha1": "18aa6243b2f81669c31e6a3a8f5f60e04aaf0914"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-04a 개발 데이터베이스에 연결한 E2E 테스트.png",
+   "image_path": "codeit-fs-15/images/41/54ad07510b12-1-04a-e2e-on-dev-database.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/54ad07510b12-1-04a-e2e-on-dev-database.png",
+   "bytes": 251901,
+   "sha1": "54ad07510b122669aad01498f83720cb7b4dcca5"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-04b 테스트 데이터베이스에 연결한 E2E 테스트.png",
+   "image_path": "codeit-fs-15/images/41/f29cb6e793af-1-04b-e2e-on-test-database.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/f29cb6e793af-1-04b-e2e-on-test-database.png",
+   "bytes": 257234,
+   "sha1": "f29cb6e793af00229140f66d4a025ee64dae0c41"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-06a 검증문이 비교한 두 값.png",
+   "image_path": "codeit-fs-15/images/41/9b60c5cadcea-1-06a-two-values-compared-by-expect.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/9b60c5cadcea-1-06a-two-values-compared-by-expect.png",
+   "bytes": 184341,
+   "sha1": "9b60c5cadcea68ecee7a9eee0ffcd106a9d2a3e4"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-06b 실패 메시지의 두 값.png",
+   "image_path": "codeit-fs-15/images/41/c9ecf1734c2d-1-06b-two-values-in-failure-message.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/c9ecf1734c2d-1-06b-two-values-in-failure-message.png",
+   "bytes": 118854,
+   "sha1": "c9ecf1734c2d941c447b49e2eaf737797631b35f"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-01a 준비 단계.png",
+   "image_path": "codeit-fs-15/images/41/e29f0d3a8316-2-01a-arrange-stage.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/e29f0d3a8316-2-01a-arrange-stage.png",
+   "bytes": 322075,
+   "sha1": "e29f0d3a8316dc586059c1f3ee16e69813b45625"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-01b 실행 단계.png",
+   "image_path": "codeit-fs-15/images/41/5fd9d615101a-2-01b-act-stage.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5fd9d615101a-2-01b-act-stage.png",
+   "bytes": 324935,
+   "sha1": "5fd9d615101aa1a1ce7dc7bf829e1535ea7e0f47"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-01c 검증 단계.png",
+   "image_path": "codeit-fs-15/images/41/37649285aabf-2-01c-assert-stage.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/37649285aabf-2-01c-assert-stage.png",
+   "bytes": 325062,
+   "sha1": "37649285aabff87e74d7e693bdd9a4bb5ebab2af"
   }
  ]
 }
