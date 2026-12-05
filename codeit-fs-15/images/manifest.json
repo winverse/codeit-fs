@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2132,
+ "count": 2133,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14929,6 +14929,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/80b5f3c8d557-2-07-split-tests-by-condition.png",
    "bytes": 339202,
    "sha1": "80b5f3c8d557e2022503acdbf47d72b06ae02d0b"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-01 describe 본문과 테스트마다 실행되는 코드.png",
+   "image_path": "codeit-fs-15/images/41/b64695faa1b8-3-01-describe-body-and-code-run-per-test.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/b64695faa1b8-3-01-describe-body-and-code-run-per-test.png",
+   "bytes": 443571,
+   "sha1": "b64695faa1b834ab88e829ef0f4af768f0783259"
   }
  ]
 }
