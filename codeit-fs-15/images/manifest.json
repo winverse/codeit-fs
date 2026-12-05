@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2112,
+ "count": 2113,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14789,6 +14789,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/4ce8e9ea924e-1-01-same-mistake-checked-by-test-code.png",
    "bytes": 327194,
    "sha1": "4ce8e9ea924e289f28bb6443d87249e02a5db4e1"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-01 같은 실수를 테스트 코드로 확인할 때.png",
+   "image_path": "codeit-fs-15/images/41/5435306cdb9f-1-01-same-mistake-checked-by-test-code-pnpm-test.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5435306cdb9f-1-01-same-mistake-checked-by-test-code-pnpm-test.png",
+   "bytes": 342464,
+   "sha1": "5435306cdb9f884010a4fac8d7821141667901c7"
   }
  ]
 }
