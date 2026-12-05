@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2172,
+ "count": 2181,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15209,6 +15209,69 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/2612653259c3-2-04e-missing-update-type-error.png",
    "bytes": 213818,
    "sha1": "2612653259c35db26b33e9ae8655bd1792b109bf"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02a 실제 앱의 객체 연결.png",
+   "image_path": "codeit-fs-15/images/41/b41694a089ed-4-02a-real-app-object-wiring.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/b41694a089ed-4-02a-real-app-object-wiring.png",
+   "bytes": 352746,
+   "sha1": "b41694a089edebd954bb10c25b51c3085cea4e0f"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02b 테스트 앱의 객체 연결.png",
+   "image_path": "codeit-fs-15/images/41/ff371ffa63f5-4-02b-test-app-object-wiring.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/ff371ffa63f5-4-02b-test-app-object-wiring.png",
+   "bytes": 340710,
+   "sha1": "ff371ffa63f5dfde705c485f637a3746cba09d7f"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02c 테스트가 돌려받는 app과 tripRepository.png",
+   "image_path": "codeit-fs-15/images/41/10086b520216-4-02c-test-receives-app-and-trip-repository.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/10086b520216-4-02c-test-receives-app-and-trip-repository.png",
+   "bytes": 180069,
+   "sha1": "10086b5202165b849040765251bbcceadfbc913a"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/5-03a 실제 db의 호출 사슬.png",
+   "image_path": "codeit-fs-15/images/41/0363ee2b1fa3-5-03a-real-db-call-chain.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/0363ee2b1fa3-5-03a-real-db-call-chain.png",
+   "bytes": 193288,
+   "sha1": "0363ee2b1fa3e93e58b4609ac53716ea076a2dac"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/5-03b deep mock 대역의 호출 사슬.png",
+   "image_path": "codeit-fs-15/images/41/56489d200e0b-5-03b-deep-mock-call-chain.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/56489d200e0b-5-03b-deep-mock-call-chain.png",
+   "bytes": 460316,
+   "sha1": "56489d200e0b6f3bc858795d513a9ba95fc668f7"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/7-01a HTTP 통합 테스트가 가리는 상태 기본값 결함.png",
+   "image_path": "codeit-fs-15/images/41/4412d1c2f858-7-01a-integration-test-hides-status-default-bug.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/4412d1c2f858-7-01a-integration-test-hides-status-default-bug.png",
+   "bytes": 327100,
+   "sha1": "4412d1c2f858ad19e9410a4ea6d94581c3201ac5"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/7-01b E2E 테스트가 드러내는 상태 기본값 결함.png",
+   "image_path": "codeit-fs-15/images/41/de8489799554-7-01b-e2e-test-reveals-status-default-bug.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/de8489799554-7-01b-e2e-test-reveals-status-default-bug.png",
+   "bytes": 311678,
+   "sha1": "de8489799554a55f16c713e9d9abe1730c99bec0"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/9-02a 400으로 끝나는 잘못된 본문 요청.png",
+   "image_path": "codeit-fs-15/images/41/5cbf15360328-9-02a-invalid-body-ends-in-400.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5cbf15360328-9-02a-invalid-body-ends-in-400.png",
+   "bytes": 260497,
+   "sha1": "5cbf153603286be9e1a5ae60b51a6bf36806bf7e"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/9-02b 409로 끝나는 허용되지 않은 상태 변경 요청.png",
+   "image_path": "codeit-fs-15/images/41/ec801507ce57-9-02b-disallowed-status-change-ends-in-409.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/ec801507ce57-9-02b-disallowed-status-change-ends-in-409.png",
+   "bytes": 265249,
+   "sha1": "ec801507ce5727277f5ab8c1d3b5e8485d20eec9"
   }
  ]
 }
