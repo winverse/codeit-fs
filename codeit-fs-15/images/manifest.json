@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2120,
+ "count": 2124,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14845,6 +14845,34 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/96f6501e3340-2-01-arrange-act-assert-stages.png",
    "bytes": 342717,
    "sha1": "96f6501e334052eb0dc84dd37cec7a10eeb80045"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03 서버 실행과 서비스 단위 테스트의 리포지토리.png",
+   "image_path": "codeit-fs-15/images/41/0dce15e90a54-2-03-server-vs-unit-test-repository.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/0dce15e90a54-2-03-server-vs-unit-test-repository.png",
+   "bytes": 217298,
+   "sha1": "0dce15e90a54ce6b70d35227d64f1b638567cca9"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03 stub이 돌려줄 값을 정하는 순서.png",
+   "image_path": "codeit-fs-15/images/41/a4e8db76dcdf-2-03-stub-return-sequence.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/a4e8db76dcdf-2-03-stub-return-sequence.png",
+   "bytes": 262732,
+   "sha1": "a4e8db76dcdf695589e6539db973543773ec5205"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03 mock이 남긴 호출 기록을 확인하는 순서.png",
+   "image_path": "codeit-fs-15/images/41/117571be5516-2-03-mock-call-record-sequence.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/117571be5516-2-03-mock-call-record-sequence.png",
+   "bytes": 220202,
+   "sha1": "117571be55166cd0d2c8038cb33151edcd5779e9"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-11-29/삽화/2-03 stub과 mock이 값을 주고받는 방향.png",
+   "image_path": "codeit-fs-15/images/41/3deaccedef3b-2-03-stub-mock-direction.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/3deaccedef3b-2-03-stub-mock-direction.png",
+   "bytes": 430502,
+   "sha1": "3deaccedef3bb6a11c74074c1c37218bcd67bd70"
   }
  ]
 }
