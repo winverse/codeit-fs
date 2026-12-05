@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2133,
+ "count": 2135,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14936,6 +14936,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/b64695faa1b8-3-01-describe-body-and-code-run-per-test.png",
    "bytes": 443571,
    "sha1": "b64695faa1b834ab88e829ef0f4af768f0783259"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/6-03 restoreMocks가 테스트 사이에 되돌리는 spy 구현.png",
+   "image_path": "codeit-fs-15/images/41/a1624e69e1b0-6-03-restoremocks-restores-spy-between-tests.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/a1624e69e1b0-6-03-restoremocks-restores-spy-between-tests.png",
+   "bytes": 322390,
+   "sha1": "a1624e69e1b0ae9fb793d4746502322afcff1987"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/6-03 clearMocks와 restoreMocks가 테스트 전에 하는 일.png",
+   "image_path": "codeit-fs-15/images/41/bce9079e3814-6-03-clearmocks-and-restoremocks-before-each-test.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/bce9079e3814-6-03-clearmocks-and-restoremocks-before-each-test.png",
+   "bytes": 280195,
+   "sha1": "bce9079e3814993abb109705637cd9d0bc6be8de"
   }
  ]
 }
