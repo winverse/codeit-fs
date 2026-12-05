@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2163,
+ "count": 2172,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15146,6 +15146,69 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/37649285aabf-2-01c-assert-stage.png",
    "bytes": 325062,
    "sha1": "37649285aabff87e74d7e693bdd9a4bb5ebab2af"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03a 서버를 실행할 때 constructor에 넘기는 리포지토리.png",
+   "image_path": "codeit-fs-15/images/41/ed40026271a1-2-03a-server-run-real-repository.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/ed40026271a1-2-03a-server-run-real-repository.png",
+   "bytes": 218984,
+   "sha1": "ed40026271a12728c4d6bd16e4197deba560bad4"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03b 서비스 단위 테스트에서 constructor에 넘기는 테스트 더블.png",
+   "image_path": "codeit-fs-15/images/41/bd9ac37a675a-2-03b-unit-test-double-in-slot.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/bd9ac37a675a-2-03b-unit-test-double-in-slot.png",
+   "bytes": 226860,
+   "sha1": "bd9ac37a675a4683dd2f38b29ae87d3f16850c18"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03c mock function을 stub으로 쓸 때.png",
+   "image_path": "codeit-fs-15/images/41/642c1937d32a-2-03c-mock-function-as-stub.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/642c1937d32a-2-03c-mock-function-as-stub.png",
+   "bytes": 164499,
+   "sha1": "642c1937d32acb0af20369038da69ad6dd63e6ce"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-03d mock function을 mock으로 쓸 때.png",
+   "image_path": "codeit-fs-15/images/41/5022ccbce23f-2-03d-mock-function-as-mock.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5022ccbce23f-2-03d-mock-function-as-mock.png",
+   "bytes": 155962,
+   "sha1": "5022ccbce23f4174667724fec5302e430a0f6957"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-04a 첫 줄 export class가 하는 일.png",
+   "image_path": "codeit-fs-15/images/41/318fd171e18b-2-04a-export-class-line.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/318fd171e18b-2-04a-export-class-line.png",
+   "bytes": 171439,
+   "sha1": "318fd171e18bd693649539338a8509597b302a1b"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-04b 둘째 줄 extends로 private 멤버를 물려받은 stub 클래스.png",
+   "image_path": "codeit-fs-15/images/41/ee5719cd3cc2-2-04b-extends-inherits-private-members.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/ee5719cd3cc2-2-04b-extends-inherits-private-members.png",
+   "bytes": 283608,
+   "sha1": "ee5719cd3cc25557f765b5ee7607380fb45060c5"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-04c private 멤버가 없는 일반 객체.png",
+   "image_path": "codeit-fs-15/images/41/2a5fca4d63d9-2-04c-plain-object-no-private-members.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/2a5fca4d63d9-2-04c-plain-object-no-private-members.png",
+   "bytes": 310571,
+   "sha1": "2a5fca4d63d9be4090a5a841f942037426f2bb7b"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-04d 셋째 줄 implements가 네 메서드 자리를 검사함.png",
+   "image_path": "codeit-fs-15/images/41/e3e5a05c4a6f-2-04d-implements-checks-four-methods.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/e3e5a05c4a6f-2-04d-implements-checks-four-methods.png",
+   "bytes": 193218,
+   "sha1": "e3e5a05c4a6f184ac02ac23bd12c67118f733d68"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-04e update를 덮어쓰지 않은 stub의 타입 검사 오류.png",
+   "image_path": "codeit-fs-15/images/41/2612653259c3-2-04e-missing-update-type-error.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/2612653259c3-2-04e-missing-update-type-error.png",
+   "bytes": 213818,
+   "sha1": "2612653259c35db26b33e9ae8655bd1792b109bf"
   }
  ]
 }
