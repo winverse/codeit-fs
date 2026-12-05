@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2147,
+ "count": 2150,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15034,6 +15034,27 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/a7a358553ff7-5-01-three-ways-to-replace-repository.png",
    "bytes": 492979,
    "sha1": "a7a358553ff792a432fbef8c50d6fac2cb2030ce"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/5-01a 리포지토리 자리에 stub을 넘길 때.png",
+   "image_path": "codeit-fs-15/images/41/4cbef86510ec-5-01a-stub-in-repository-slot.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/4cbef86510ec-5-01a-stub-in-repository-slot.png",
+   "bytes": 296397,
+   "sha1": "4cbef86510ec55637f2f750c5c3c9b5d6b00d9dd"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/5-01b db 자리에 실제 db를 넘길 때.png",
+   "image_path": "codeit-fs-15/images/41/e63b71ee0fa9-5-01b-real-db-in-db-slot.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/e63b71ee0fa9-5-01b-real-db-in-db-slot.png",
+   "bytes": 247419,
+   "sha1": "e63b71ee0fa96a26bbdf1a1ba9f272f8952b1ffd"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/5-01c db 자리에 db 대역을 넘길 때.png",
+   "image_path": "codeit-fs-15/images/41/5c368dbc36a5-5-01c-db-double-in-db-slot.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5c368dbc36a5-5-01c-db-double-in-db-slot.png",
+   "bytes": 253025,
+   "sha1": "5c368dbc36a564a1d751343170400a2325efbf38"
   }
  ]
 }
