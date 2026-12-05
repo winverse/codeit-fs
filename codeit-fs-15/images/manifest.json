@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2135,
+ "count": 2137,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14950,6 +14950,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/bce9079e3814-6-03-clearmocks-and-restoremocks-before-each-test.png",
    "bytes": 280195,
    "sha1": "bce9079e3814993abb109705637cd9d0bc6be8de"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02 테스트 앱이 테스트에서 하는 일.png",
+   "image_path": "codeit-fs-15/images/41/b28152fb30ee-4-02-what-the-test-app-does-in-a-test.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/b28152fb30ee-4-02-what-the-test-app-does-in-a-test.png",
+   "bytes": 291471,
+   "sha1": "b28152fb30eef2e533df636db09849bf63f1f1a6"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02 실제 앱과 테스트 앱의 객체 연결.png",
+   "image_path": "codeit-fs-15/images/41/a8f023244aa4-4-02-real-app-vs-test-app-object-wiring.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/a8f023244aa4-4-02-real-app-vs-test-app-object-wiring.png",
+   "bytes": 696398,
+   "sha1": "a8f023244aa464d7c67686059be118952c5f9703"
   }
  ]
 }
