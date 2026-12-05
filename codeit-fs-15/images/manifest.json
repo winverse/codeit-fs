@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2130,
+ "count": 2132,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14915,6 +14915,20 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/14caa98227ee-2-05-call-record-argument-check.png",
    "bytes": 446177,
    "sha1": "14caa98227ee2894f8026606a7857fdda356e91d"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-07 한 번의 실행과 두 검증문.png",
+   "image_path": "codeit-fs-15/images/41/5270efb58c32-2-07-one-behavior-two-assertions.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5270efb58c32-2-07-one-behavior-two-assertions.png",
+   "bytes": 426029,
+   "sha1": "5270efb58c32f9eb39f496b401af48d340aa2736"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-07 조건이 다르면 테스트를 나눈다.png",
+   "image_path": "codeit-fs-15/images/41/80b5f3c8d557-2-07-split-tests-by-condition.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/80b5f3c8d557-2-07-split-tests-by-condition.png",
+   "bytes": 339202,
+   "sha1": "80b5f3c8d557e2022503acdbf47d72b06ae02d0b"
   }
  ]
 }
