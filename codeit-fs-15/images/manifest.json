@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2113,
+ "count": 2116,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14796,6 +14796,27 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5435306cdb9f-1-01-same-mistake-checked-by-test-code-pnpm-test.png",
    "bytes": 342464,
    "sha1": "5435306cdb9f884010a4fac8d7821141667901c7"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-02 단위 테스트의 실행 범위.png",
+   "image_path": "codeit-fs-15/images/41/1ae556eb9c01-1-02-unit-test-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/1ae556eb9c01-1-02-unit-test-scope.png",
+   "bytes": 244817,
+   "sha1": "1ae556eb9c01ed408d1464b0310205b5af68e18a"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-02 통합 테스트의 실행 범위.png",
+   "image_path": "codeit-fs-15/images/41/58aa89c9157c-1-02-integration-test-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/58aa89c9157c-1-02-integration-test-scope.png",
+   "bytes": 239980,
+   "sha1": "58aa89c9157c2bf84648a92af61c961afb2d85fe"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-02 E2E 테스트의 실행 범위.png",
+   "image_path": "codeit-fs-15/images/41/90b4fad5a46a-1-02-e2e-test-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/90b4fad5a46a-1-02-e2e-test-scope.png",
+   "bytes": 204394,
+   "sha1": "90b4fad5a46ae76953356392ddd09a750871f65a"
   }
  ]
 }
