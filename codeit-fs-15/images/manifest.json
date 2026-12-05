@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2127,
+ "count": 2128,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14894,6 +14894,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/2acb7588691a-2-05-fixture-vs-mock-function.png",
    "bytes": 255846,
    "sha1": "2acb7588691a41da28a3d0c003884a294bab5423"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/2-05 서비스 테스트 코드의 흐름과 의존성 주입.png",
+   "image_path": "codeit-fs-15/images/41/a712e866479c-2-05-test-flow-and-di.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/a712e866479c-2-05-test-flow-and-di.png",
+   "bytes": 350961,
+   "sha1": "a712e866479c5c7e92b4619faaa7b3f76088a684"
   }
  ]
 }
