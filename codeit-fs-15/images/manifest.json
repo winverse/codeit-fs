@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2117,
+ "count": 2118,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14824,6 +14824,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/51e24ef13f14-1-04-dev-and-test-database.png",
    "bytes": 293570,
    "sha1": "51e24ef13f142cd277dba1ed6237cf5f4b1cd6ba"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-06 기대하는 값과 실제 값.png",
+   "image_path": "codeit-fs-15/images/41/0c94a163271c-1-06-expected-and-received.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/0c94a163271c-1-06-expected-and-received.png",
+   "bytes": 287605,
+   "sha1": "0c94a163271c14eef07c09a36a989911fa230754"
   }
  ]
 }
