@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2103,
+ "count": 2108,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -14726,6 +14726,41 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/3c155b7d8f3e-5-03-400-409-failure-paths.png",
    "bytes": 500773,
    "sha1": "3c155b7d8f3e6ae65424145e5640bb38a78a1254"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/1-02 단위·통합·E2E 테스트의 실행 범위.png",
+   "image_path": "codeit-fs-15/images/41/0b43fe54df17-1-02-unit-integration-e2e-scope.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/0b43fe54df17-1-02-unit-integration-e2e-scope.png",
+   "bytes": 563768,
+   "sha1": "0b43fe54df17106d49283d26f76316c9b8758cfd"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-01 테스트 사이에 남는 호출 기록과 반환값.png",
+   "image_path": "codeit-fs-15/images/41/b19e662740ad-3-01-call-history-and-return-value-between-tests.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/b19e662740ad-3-01-call-history-and-return-value-between-tests.png",
+   "bytes": 437836,
+   "sha1": "b19e662740add4043f94866ac8e3f4fe5ae81075"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02 통합 테스트 앱의 객체 연결.png",
+   "image_path": "codeit-fs-15/images/41/7a8618748430-4-02-test-app-object-wiring.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/7a8618748430-4-02-test-app-object-wiring.png",
+   "bytes": 321335,
+   "sha1": "7a861874843082170e5438a5dc44723616c94f0e"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-11-29/삽화/5-03 400과 409로 끝나는 두 실패 경로.png",
+   "image_path": "codeit-fs-15/images/41/dcc1edd06f0c-5-03-400-409-failure-paths.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/dcc1edd06f0c-5-03-400-409-failure-paths.png",
+   "bytes": 507378,
+   "sha1": "dcc1edd06f0c984ae184e91c1076fe81ba7b160e"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-11-29/삽화/8-01 통합 테스트가 놓치고 E2E 테스트가 잡는 memo 결함.png",
+   "image_path": "codeit-fs-15/images/41/464175309bc8-8-01-memo-bug-integration-vs-e2e.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/464175309bc8-8-01-memo-bug-integration-vs-e2e.png",
+   "bytes": 518732,
+   "sha1": "464175309bc813ba55d9bc03266a9f0af50230c8"
   }
  ]
 }
