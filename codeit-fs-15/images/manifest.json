@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2202,
+ "count": 2203,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15419,6 +15419,13 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/c23c0c580376-8-03d-vscode-vitest-e2e-test-results.png",
    "bytes": 65717,
    "sha1": "c23c0c580376b3fab73802437c1a04e2823601ef"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/4-02a 실제 앱의 객체 연결.png",
+   "image_path": "codeit-fs-15/images/41/237483ac177e-4-02a-real-app-object-wiring.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/237483ac177e-4-02a-real-app-object-wiring.png",
+   "bytes": 360452,
+   "sha1": "237483ac177e92d3ac03e33ebf7fea5cfe85205e"
   }
  ]
 }
