@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2198,
+ "count": 2202,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15391,6 +15391,34 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/2cebff0a150f-3-01e-beforeeach-makes-stub-per-test-wide.png",
    "bytes": 342681,
    "sha1": "2cebff0a150f54d5eb32fdb8b69d59b29e9eac3b"
+  },
+  {
+   "source_path": "capture://vscode@2026-12-06/8-03a-vscode-vitest-extension-search",
+   "image_path": "codeit-fs-15/images/41/7cda4c95ade5-8-03a-vscode-vitest-extension-search.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/7cda4c95ade5-8-03a-vscode-vitest-extension-search.png",
+   "bytes": 67839,
+   "sha1": "7cda4c95ade55da95e324cc27e070446cce2200a"
+  },
+  {
+   "source_path": "capture://vscode@2026-12-06/8-03b-vscode-vitest-test-explorer",
+   "image_path": "codeit-fs-15/images/41/8691d225b797-8-03b-vscode-vitest-test-explorer.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/8691d225b797-8-03b-vscode-vitest-test-explorer.png",
+   "bytes": 48505,
+   "sha1": "8691d225b797e8d123af51ce0a75c741df8035b1"
+  },
+  {
+   "source_path": "capture://vscode@2026-12-06/8-03c-vscode-vitest-editor-failure",
+   "image_path": "codeit-fs-15/images/41/3c83db30f427-8-03c-vscode-vitest-editor-failure.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/3c83db30f427-8-03c-vscode-vitest-editor-failure.png",
+   "bytes": 107852,
+   "sha1": "3c83db30f427d52a842f060b087bc08e1070f330"
+  },
+  {
+   "source_path": "capture://vscode@2026-12-06/8-03d-vscode-vitest-e2e-test-results",
+   "image_path": "codeit-fs-15/images/41/c23c0c580376-8-03d-vscode-vitest-e2e-test-results.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/c23c0c580376-8-03d-vscode-vitest-e2e-test-results.png",
+   "bytes": 65717,
+   "sha1": "c23c0c580376b3fab73802437c1a04e2823601ef"
   }
  ]
 }
