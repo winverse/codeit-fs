@@ -4,7 +4,7 @@
  "generated_at": "2026-10-06T08:33:18.000Z",
  "scope": "codeit-fs-15 course images 01-28, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42",
  "base_raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/",
- "count": 2204,
+ "count": 2210,
  "files": [
   {
    "source_path": "courses/01.프로그래밍 시작하기/01 프로그래밍 시작하기/스크린샷_2025-10-14_15.27.05.png",
@@ -15433,6 +15433,48 @@
    "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/10cf63a1a92a-2-07-one-behavior-two-assertions.png",
    "bytes": 431285,
    "sha1": "10cf63a1a92ab2d9bae2ebec908feaffa1fb5b37"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-01d describe 본문에서 만든 stub을 함께 쓰는 테스트.png",
+   "image_path": "codeit-fs-15/images/41/8f5cff1a8c80-3-01d-tests-share-stub-from-describe-body-full-name.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/8f5cff1a8c80-3-01d-tests-share-stub-from-describe-body-full-name.png",
+   "bytes": 381334,
+   "sha1": "8f5cff1a8c8026edf3057a00dee1ba36959cbd55"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-01e beforeEach에서 테스트마다 만드는 stub.png",
+   "image_path": "codeit-fs-15/images/41/b3ec4790ce45-3-01e-beforeeach-makes-stub-per-test-full-name.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/b3ec4790ce45-3-01e-beforeeach-makes-stub-per-test-full-name.png",
+   "bytes": 398315,
+   "sha1": "b3ec4790ce45c55e9fdd10e239fcb6f519ea28f5"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-03a restoreMocks가 없을 때 남는 spy 구현.png",
+   "image_path": "codeit-fs-15/images/41/5fb40667fc4f-3-03a-spy-implementation-left-without-restoremocks-changed-impl.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/5fb40667fc4f-3-03a-spy-implementation-left-without-restoremocks-changed-impl.png",
+   "bytes": 235844,
+   "sha1": "5fb40667fc4fa29fe0d9eb4b2aa9a8839a60e4a0"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-03b restoreMocks가 되돌린 spy 구현.png",
+   "image_path": "codeit-fs-15/images/41/f1f9f9d06046-3-03b-restoremocks-restored-spy-implementation-changed-impl.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/f1f9f9d06046-3-03b-restoremocks-restored-spy-implementation-changed-impl.png",
+   "bytes": 260829,
+   "sha1": "f1f9f9d060467502ba872298d15a070814fdd64b"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-03c clearMocks가 지우는 spy 호출 기록.png",
+   "image_path": "codeit-fs-15/images/41/4d6f3e3185ba-3-03c-clearmocks-clears-spy-call-history-changed-impl.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/4d6f3e3185ba-3-03c-clearmocks-clears-spy-call-history-changed-impl.png",
+   "bytes": 202449,
+   "sha1": "4d6f3e3185ba1c4a82c9f7860f15759575ddab81"
+  },
+  {
+   "source_path": "courses/42.Express에서 Jest로 테스트하기/검증/2026-12-05/삽화/3-03d restoreMocks가 되돌리는 spy 구현.png",
+   "image_path": "codeit-fs-15/images/41/76013fa1f7c6-3-03d-restoremocks-restores-spy-implementation-changed-impl.png",
+   "raw_url": "https://raw.githubusercontent.com/winverse/codeit-fs/main/codeit-fs-15/images/41/76013fa1f7c6-3-03d-restoremocks-restores-spy-implementation-changed-impl.png",
+   "bytes": 201255,
+   "sha1": "76013fa1f7c6627533f68a34f41ac67f697deee9"
   }
  ]
 }
